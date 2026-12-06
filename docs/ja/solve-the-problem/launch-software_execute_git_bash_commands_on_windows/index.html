@@ -7,25 +7,25 @@
 	<script>(function(d,e){d[e]=d[e].replace("no-js","js");})(document.documentElement,"className");</script>
 	<meta name="description" content="PowerShellからGit Bashコマンドを直接実行する">
 		<meta property="og:url" content="https://btklab.github.io/ja/solve-the-problem/launch-software_execute_git_bash_commands_on_windows/">
-  <meta property="og:site_name" content="BtkLab&#39;s PowerShell Notes">
-  <meta property="og:title" content="Launch-Software &#34;Windows上でLinuxコマンドを実行する&#34;">
-  <meta property="og:description" content="PowerShellからGit Bashコマンドを直接実行する">
-  <meta property="og:locale" content="ja_jp">
-  <meta property="og:type" content="article">
-    <meta property="article:section" content="solve-the-problem">
-    <meta property="article:published_time" content="2025-06-15T00:00:00+00:00">
-    <meta property="article:modified_time" content="2025-06-28T00:00:00+00:00">
-    <meta property="article:tag" content="Noun/Software">
-    <meta property="article:tag" content="Name/PowerShell">
-    <meta property="article:tag" content="Name/Pwsh-Sketches">
-    <meta property="article:tag" content="Name/Git">
-    <meta property="article:tag" content="Name/Linux">
-    <meta property="article:tag" content="Verb/Launch">
+	<meta property="og:site_name" content="BtkLab&#39;s PowerShell Notes">
+	<meta property="og:title" content="Launch-Software &#34;Windows上でLinuxコマンドを実行する&#34;">
+	<meta property="og:description" content="PowerShellからGit Bashコマンドを直接実行する">
+	<meta property="og:locale" content="ja_jp">
+	<meta property="og:type" content="article">
+		<meta property="article:section" content="solve-the-problem">
+		<meta property="article:published_time" content="2025-06-15T00:00:00+00:00">
+		<meta property="article:modified_time" content="2025-06-28T00:00:00+00:00">
+		<meta property="article:tag" content="Noun/Software">
+		<meta property="article:tag" content="Name/PowerShell">
+		<meta property="article:tag" content="Name/Pwsh-Sketches">
+		<meta property="article:tag" content="Name/Git">
+		<meta property="article:tag" content="Name/Linux">
+		<meta property="article:tag" content="Verb/Launch">
 
 		
-  <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="Launch-Software &#34;Windows上でLinuxコマンドを実行する&#34;">
-  <meta name="twitter:description" content="PowerShellからGit Bashコマンドを直接実行する">
+	<meta name="twitter:card" content="summary">
+	<meta name="twitter:title" content="Launch-Software &#34;Windows上でLinuxコマンドを実行する&#34;">
+	<meta name="twitter:description" content="PowerShellからGit Bashコマンドを直接実行する">
 
 	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 	<link rel="dns-prefetch" href="//fonts.googleapis.com">
@@ -189,63 +189,63 @@
 <p>Windows環境でLinuxコマンドを利用する際の一般的な課題を整理する。</p>
 <p><strong>表：Windows環境でのLinuxコマンド利用に関する不満・問題点</strong></p>
 <table>
-  <thead>
-      <tr>
-          <th style="text-align: left">分類</th>
-          <th style="text-align: left">不満・問題点</th>
-          <th style="text-align: left">対応方針</th>
-      </tr>
-  </thead>
-  <tbody>
-      <tr>
-          <td style="text-align: left"><strong>起動の手間</strong></td>
-          <td style="text-align: left">Git Bashを別途起動する必要がある。</td>
-          <td style="text-align: left">PowerShellから直接実行できるようにしたい。</td>
-      </tr>
-      <tr>
-          <td style="text-align: left"><strong>コマンドパスの管理</strong></td>
-          <td style="text-align: left">Git Bashのコマンドの実行ファイルパスを意識する必要がある。覚えていられない。</td>
-          <td style="text-align: left">パス解決を自動化して、シンプルなコマンド実行を可能にする。</td>
-      </tr>
-      <tr>
-          <td style="text-align: left"><strong>シェルの切り替え</strong></td>
-          <td style="text-align: left">PowerShellとGit Bashの間でシェルの切り替えが必要になり、思考が中断される。集中できない。</td>
-          <td style="text-align: left">統一されたPowerShell環境内でコマンドを実行できるようにする。</td>
-      </tr>
-      <tr>
-          <td style="text-align: left"><strong>出力の扱い</strong></td>
-          <td style="text-align: left">Git Bashコマンドの出力をPowerShellでスムーズに扱いにくい場合がある。</td>
-          <td style="text-align: left">標準入出力をPowerShellのパイプラインで扱えるようにしたい。</td>
-      </tr>
-  </tbody>
+	<thead>
+			<tr>
+					<th style="text-align: left">分類</th>
+					<th style="text-align: left">不満・問題点</th>
+					<th style="text-align: left">対応方針</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td style="text-align: left"><strong>起動の手間</strong></td>
+					<td style="text-align: left">Git Bashを別途起動する必要がある。</td>
+					<td style="text-align: left">PowerShellから直接実行できるようにしたい。</td>
+			</tr>
+			<tr>
+					<td style="text-align: left"><strong>コマンドパスの管理</strong></td>
+					<td style="text-align: left">Git Bashのコマンドの実行ファイルパスを意識する必要がある。覚えていられない。</td>
+					<td style="text-align: left">パス解決を自動化して、シンプルなコマンド実行を可能にする。</td>
+			</tr>
+			<tr>
+					<td style="text-align: left"><strong>シェルの切り替え</strong></td>
+					<td style="text-align: left">PowerShellとGit Bashの間でシェルの切り替えが必要になり、思考が中断される。集中できない。</td>
+					<td style="text-align: left">統一されたPowerShell環境内でコマンドを実行できるようにする。</td>
+			</tr>
+			<tr>
+					<td style="text-align: left"><strong>出力の扱い</strong></td>
+					<td style="text-align: left">Git Bashコマンドの出力をPowerShellでスムーズに扱いにくい場合がある。</td>
+					<td style="text-align: left">標準入出力をPowerShellのパイプラインで扱えるようにしたい。</td>
+			</tr>
+	</tbody>
 </table>
 <h3 id="devising-a-plan">2. 計画をたてる</h3>
 <p>PowerShellからGit Bashコマンドを直接実行するためのスクリプトの実装方針を立てる。</p>
 <table>
-  <thead>
-      <tr>
-          <th style="text-align: left">課題</th>
-          <th style="text-align: left">対策計画</th>
-      </tr>
-  </thead>
-  <tbody>
-      <tr>
-          <td style="text-align: left"><strong>起動の迅速化</strong></td>
-          <td style="text-align: left">PowerShell関数としてGit Bashコマンドを呼び出すラッパーを作る。</td>
-      </tr>
-      <tr>
-          <td style="text-align: left"><strong>パスの抽象化</strong></td>
-          <td style="text-align: left">Git for Windowsのインストールパスを自動検出するか、設定で指定できるようにする。</td>
-      </tr>
-      <tr>
-          <td style="text-align: left"><strong>シームレスな統合</strong></td>
-          <td style="text-align: left">Git Bashコマンドの引数をそのまま渡して、結果をPowerShellのストリームに返す。</td>
-      </tr>
-      <tr>
-          <td style="text-align: left"><strong>PowerShellとの連携</strong></td>
-          <td style="text-align: left">パイプラインを経由した入出力（標準入出力）に対応する。</td>
-      </tr>
-  </tbody>
+	<thead>
+			<tr>
+					<th style="text-align: left">課題</th>
+					<th style="text-align: left">対策計画</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td style="text-align: left"><strong>起動の迅速化</strong></td>
+					<td style="text-align: left">PowerShell関数としてGit Bashコマンドを呼び出すラッパーを作る。</td>
+			</tr>
+			<tr>
+					<td style="text-align: left"><strong>パスの抽象化</strong></td>
+					<td style="text-align: left">Git for Windowsのインストールパスを自動検出するか、設定で指定できるようにする。</td>
+			</tr>
+			<tr>
+					<td style="text-align: left"><strong>シームレスな統合</strong></td>
+					<td style="text-align: left">Git Bashコマンドの引数をそのまま渡して、結果をPowerShellのストリームに返す。</td>
+			</tr>
+			<tr>
+					<td style="text-align: left"><strong>PowerShellとの連携</strong></td>
+					<td style="text-align: left">パイプラインを経由した入出力（標準入出力）に対応する。</td>
+			</tr>
+	</tbody>
 </table>
 <p><strong>Note:</strong> 今回は、Git Bashコマンドの出力はPowerShellオブジェクトとして扱うようにはせず、テキストとしてそのまま出力する。（たくさんあるGit BashコマンドのすべてをPowerShellオブジェクトとして扱う変換を実装するのは、ぼくには荷が重いためだ。）</p>
 <h3 id="carrying-out-the-plan">3. 計画を実行する</h3>
@@ -512,36 +512,36 @@
 <p>これらの課題はおおよそ満たされて、<a href="https://github.com/btklab/pwsh-sketches/blob/main/src/Invoke-GitBash_function.ps1" target="_blank">Invoke-GitBash</a>
 コマンドは、Windows上でLinuxコマンドを多用するぼくのようなユーザーにとって、非常に有用なツールとなっている。</p>
 <table>
-  <thead>
-      <tr>
-          <th style="text-align: left">課題</th>
-          <th style="text-align: left">結果</th>
-          <th style="text-align: left">評価</th>
-      </tr>
-  </thead>
-  <tbody>
-      <tr>
-          <td style="text-align: left"><strong>起動の手間</strong></td>
-          <td style="text-align: left">PowerShellから直接Git Bashコマンドを実行可能だ。</td>
-          <td style="text-align: left">✅</td>
-      </tr>
-      <tr>
-          <td style="text-align: left"><strong>コマンドパスの管理</strong></td>
-          <td style="text-align: left"><a href="https://github.com/btklab/pwsh-sketches/blob/main/src/Invoke-GitBash_function.ps1" target="_blank">Invoke-GitBash</a>
+	<thead>
+			<tr>
+					<th style="text-align: left">課題</th>
+					<th style="text-align: left">結果</th>
+					<th style="text-align: left">評価</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td style="text-align: left"><strong>起動の手間</strong></td>
+					<td style="text-align: left">PowerShellから直接Git Bashコマンドを実行可能だ。</td>
+					<td style="text-align: left">✅</td>
+			</tr>
+			<tr>
+					<td style="text-align: left"><strong>コマンドパスの管理</strong></td>
+					<td style="text-align: left"><a href="https://github.com/btklab/pwsh-sketches/blob/main/src/Invoke-GitBash_function.ps1" target="_blank">Invoke-GitBash</a>
 がGit Bashの実行パスを解決してくれるから、ぼくは意識しなくていい。</td>
-          <td style="text-align: left">✅</td>
-      </tr>
-      <tr>
-          <td style="text-align: left"><strong>シェルの切り替え</strong></td>
-          <td style="text-align: left">PowerShell環境内で完結するから、シェルの切り替えが不要だ。</td>
-          <td style="text-align: left">✅</td>
-      </tr>
-      <tr>
-          <td style="text-align: left"><strong>出力の扱い</strong></td>
-          <td style="text-align: left">Git BashコマンドとPowerShellの入出力はパイプラインで受け渡しできる。</td>
-          <td style="text-align: left">✅</td>
-      </tr>
-  </tbody>
+					<td style="text-align: left">✅</td>
+			</tr>
+			<tr>
+					<td style="text-align: left"><strong>シェルの切り替え</strong></td>
+					<td style="text-align: left">PowerShell環境内で完結するから、シェルの切り替えが不要だ。</td>
+					<td style="text-align: left">✅</td>
+			</tr>
+			<tr>
+					<td style="text-align: left"><strong>出力の扱い</strong></td>
+					<td style="text-align: left">Git BashコマンドとPowerShellの入出力はパイプラインで受け渡しできる。</td>
+					<td style="text-align: left">✅</td>
+			</tr>
+	</tbody>
 </table>
 <h2 id="terms">用語</h2>
 <p>読者の理解と学習をより深めるための、リンクやショートカットを活用した効率化の観点でのいくつかの技術用語：</p>

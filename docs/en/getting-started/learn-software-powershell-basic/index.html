@@ -7,23 +7,23 @@
 	<script>(function(d,e){d[e]=d[e].replace("no-js","js");})(document.documentElement,"className");</script>
 	<meta name="description" content="Learn the basic operations of the shell (command-line interface).">
 		<meta property="og:url" content="https://btklab.github.io/en/getting-started/learn-software-powershell-basic/">
-  <meta property="og:site_name" content="BtkLab&#39;s PowerShell Notes">
-  <meta property="og:title" content="Learn-Software &#34;PowerShell&#34; -Basic">
-  <meta property="og:description" content="Learn the basic operations of the shell (command-line interface).">
-  <meta property="og:locale" content="en_us">
-  <meta property="og:type" content="article">
-    <meta property="article:section" content="getting-started">
-    <meta property="article:published_time" content="2025-02-16T00:00:00+00:00">
-    <meta property="article:modified_time" content="2025-06-07T00:00:00+00:00">
-    <meta property="article:tag" content="Verb/Learn">
-    <meta property="article:tag" content="Noun/Software">
-    <meta property="article:tag" content="Name/PowerShell">
-    <meta property="article:tag" content="Opt/Basic">
+	<meta property="og:site_name" content="BtkLab&#39;s PowerShell Notes">
+	<meta property="og:title" content="Learn-Software &#34;PowerShell&#34; -Basic">
+	<meta property="og:description" content="Learn the basic operations of the shell (command-line interface).">
+	<meta property="og:locale" content="en_us">
+	<meta property="og:type" content="article">
+		<meta property="article:section" content="getting-started">
+		<meta property="article:published_time" content="2025-02-16T00:00:00+00:00">
+		<meta property="article:modified_time" content="2025-06-07T00:00:00+00:00">
+		<meta property="article:tag" content="Verb/Learn">
+		<meta property="article:tag" content="Noun/Software">
+		<meta property="article:tag" content="Name/PowerShell">
+		<meta property="article:tag" content="Opt/Basic">
 
 		
-  <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="Learn-Software &#34;PowerShell&#34; -Basic">
-  <meta name="twitter:description" content="Learn the basic operations of the shell (command-line interface).">
+	<meta name="twitter:card" content="summary">
+	<meta name="twitter:title" content="Learn-Software &#34;PowerShell&#34; -Basic">
+	<meta name="twitter:description" content="Learn the basic operations of the shell (command-line interface).">
 
 	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 	<link rel="dns-prefetch" href="//fonts.googleapis.com">
@@ -359,28 +359,28 @@
 </span></span></code></pre></div><h2 id="everyday-operation">Daily Command Operations</h2>
 <p>For me, daily computer operations involve working with the filesystem (files and directories). The following shows the workflow with the corresponding commands. The same operations can be done visually using Explorer and mouse clicks, without using the CLI (command line interface).</p>
 <table>
-  <thead>
-      <tr>
-          <th style="text-align: left">Operation</th>
-          <th style="text-align: left">Command (Alias)</th>
-      </tr>
-  </thead>
-  <tbody>
-      <tr>
-          <td style="text-align: left">1. Move directories</td>
-          <td style="text-align: left"><a href="#cd">cd</a>
+	<thead>
+			<tr>
+					<th style="text-align: left">Operation</th>
+					<th style="text-align: left">Command (Alias)</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td style="text-align: left">1. Move directories</td>
+					<td style="text-align: left"><a href="#cd">cd</a>
 , <a href="#pushd">pushd</a>
 , <a href="#popd">popd</a>
 </td>
-      </tr>
-      <tr>
-          <td style="text-align: left">2. List files in a directory</td>
-          <td style="text-align: left"><a href="#ls">ls</a>
+			</tr>
+			<tr>
+					<td style="text-align: left">2. List files in a directory</td>
+					<td style="text-align: left"><a href="#ls">ls</a>
 </td>
-      </tr>
-      <tr>
-          <td style="text-align: left">3. Open, Create, Move, Copy, Delete, Rename files</td>
-          <td style="text-align: left"><a href="#ii">ii</a>
+			</tr>
+			<tr>
+					<td style="text-align: left">3. Open, Create, Move, Copy, Delete, Rename files</td>
+					<td style="text-align: left"><a href="#ii">ii</a>
 , <a href="#mkdir">mkdir</a>
 , <a href="#ni">ni</a>
 , <a href="#mv">mv</a>
@@ -388,47 +388,47 @@
 , <a href="#rm">rm</a>
 , <a href="#ren">ren</a>
 </td>
-      </tr>
-      <tr>
-          <td style="text-align: left">4. Edit, Save, and Close files</td>
-          <td style="text-align: left">through the appropriate application</td>
-      </tr>
-  </tbody>
+			</tr>
+			<tr>
+					<td style="text-align: left">4. Edit, Save, and Close files</td>
+					<td style="text-align: left">through the appropriate application</td>
+			</tr>
+	</tbody>
 </table>
 <p>Examples of actual operations. Using aliases, TAB completion, and command history to reduce input work:</p>
 <table>
-  <thead>
-      <tr>
-          <th style="text-align: left">Operation</th>
-          <th style="text-align: left">Command</th>
-      </tr>
-  </thead>
-  <tbody>
-      <tr>
-          <td style="text-align: left">1. List files in a directory<br />（ → As a result, the file we were looking for was not found. 😢）</td>
-          <td style="text-align: left"><code>ls path/to/the/directory</code></td>
-      </tr>
-      <tr>
-          <td style="text-align: left">2. List files in another directory<br />（ → As a result, we find the file we want. 🙄）</td>
-          <td style="text-align: left"><code>ls path/to/the/another/directory</code></td>
-      </tr>
-      <tr>
-          <td style="text-align: left">3. Move to the directory</td>
-          <td style="text-align: left"><code>pushd path/to/the/another/directory</code> <br />or<br /> <code>cd path/to/the/another/directory</code></td>
-      </tr>
-      <tr>
-          <td style="text-align: left">4. Open the file</td>
-          <td style="text-align: left"><code>ii file.xlsx</code></td>
-      </tr>
-      <tr>
-          <td style="text-align: left">5. Edit, save, and close the file</td>
-          <td style="text-align: left">through the appropriate application</td>
-      </tr>
-      <tr>
-          <td style="text-align: left">6. Return to the previous directory</td>
-          <td style="text-align: left"><code>popd</code> <br />or<br /> <code>cd -</code></td>
-      </tr>
-  </tbody>
+	<thead>
+			<tr>
+					<th style="text-align: left">Operation</th>
+					<th style="text-align: left">Command</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td style="text-align: left">1. List files in a directory<br />（ → As a result, the file we were looking for was not found. 😢）</td>
+					<td style="text-align: left"><code>ls path/to/the/directory</code></td>
+			</tr>
+			<tr>
+					<td style="text-align: left">2. List files in another directory<br />（ → As a result, we find the file we want. 🙄）</td>
+					<td style="text-align: left"><code>ls path/to/the/another/directory</code></td>
+			</tr>
+			<tr>
+					<td style="text-align: left">3. Move to the directory</td>
+					<td style="text-align: left"><code>pushd path/to/the/another/directory</code> <br />or<br /> <code>cd path/to/the/another/directory</code></td>
+			</tr>
+			<tr>
+					<td style="text-align: left">4. Open the file</td>
+					<td style="text-align: left"><code>ii file.xlsx</code></td>
+			</tr>
+			<tr>
+					<td style="text-align: left">5. Edit, save, and close the file</td>
+					<td style="text-align: left">through the appropriate application</td>
+			</tr>
+			<tr>
+					<td style="text-align: left">6. Return to the previous directory</td>
+					<td style="text-align: left"><code>popd</code> <br />or<br /> <code>cd -</code></td>
+			</tr>
+	</tbody>
 </table>
 <p>Each command is explained in detail below. For more detailed information, run <code>man &lt;command&gt; -Online</code>.
 The <a href="#ii">ii</a>
@@ -437,112 +437,112 @@ The <a href="#ii">ii</a>
 Once you are familiar with the <a href="#ii">ii</a>
 　command, you will be able to operate frequently used folders and files <strong>without having to move from the current directory</strong>:</p>
 <table>
-  <thead>
-      <tr>
-          <th style="text-align: left">Operation</th>
-          <th style="text-align: left">Command</th>
-      </tr>
-  </thead>
-  <tbody>
-      <tr>
-          <td style="text-align: left">1. Open the file (or directory)</td>
-          <td style="text-align: left"><code>ii path/to/file.xlsx</code></td>
-      </tr>
-      <tr>
-          <td style="text-align: left">2. Edit, save, and close the file</td>
-          <td style="text-align: left">through the appropriate application</td>
-      </tr>
-  </tbody>
+	<thead>
+			<tr>
+					<th style="text-align: left">Operation</th>
+					<th style="text-align: left">Command</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td style="text-align: left">1. Open the file (or directory)</td>
+					<td style="text-align: left"><code>ii path/to/file.xlsx</code></td>
+			</tr>
+			<tr>
+					<td style="text-align: left">2. Edit, save, and close the file</td>
+					<td style="text-align: left">through the appropriate application</td>
+			</tr>
+	</tbody>
 </table>
 <h3 id="ls">ls (Get-ChildItem)</h3>
 <p><strong>Synopsis</strong>: Lists the files and folders in the current directory.</p>
 <table>
-  <thead>
-      <tr>
-          <th style="text-align: left">Param</th>
-          <th style="text-align: left">Command</th>
-          <th style="text-align: left">Note</th>
-      </tr>
-  </thead>
-  <tbody>
-      <tr>
-          <td style="text-align: left"><strong>Help</strong></td>
-          <td style="text-align: left"><a href="https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.management/get-childitem" target="_blank"><code>man ls -Online</code></a>
+	<thead>
+			<tr>
+					<th style="text-align: left">Param</th>
+					<th style="text-align: left">Command</th>
+					<th style="text-align: left">Note</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td style="text-align: left"><strong>Help</strong></td>
+					<td style="text-align: left"><a href="https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.management/get-childitem" target="_blank"><code>man ls -Online</code></a>
 </td>
-          <td style="text-align: left"></td>
-      </tr>
-      <tr>
-          <td style="text-align: left"><strong>Example</strong></td>
-          <td style="text-align: left"><code>ls</code></td>
-          <td style="text-align: left">Lists file and folder information in the current directory.</td>
-      </tr>
-      <tr>
-          <td style="text-align: left"><strong>Example</strong></td>
-          <td style="text-align: left"><code>ls -Name</code></td>
-          <td style="text-align: left">Displays only file and folder names in the current directory.</td>
-      </tr>
-      <tr>
-          <td style="text-align: left"><strong>Example</strong></td>
-          <td style="text-align: left"><code>ls *.txt</code></td>
-          <td style="text-align: left">Lists files named <code>*.txt</code>.</td>
-      </tr>
-      <tr>
-          <td style="text-align: left"><strong>Example</strong></td>
-          <td style="text-align: left"><code>ls *.txt -Recurse</code></td>
-          <td style="text-align: left">Lists files named <code>*.txt</code> and recursively searches subdirectories.</td>
-      </tr>
-      <tr>
-          <td style="text-align: left"><strong>Example</strong></td>
-          <td style="text-align: left">Get-ChildItem | Select-Object -ExpandProperty FullName</td>
-          <td style="text-align: left">Gets the full path of files and directories in the current directory as strings.</td>
-      </tr>
-  </tbody>
+					<td style="text-align: left"></td>
+			</tr>
+			<tr>
+					<td style="text-align: left"><strong>Example</strong></td>
+					<td style="text-align: left"><code>ls</code></td>
+					<td style="text-align: left">Lists file and folder information in the current directory.</td>
+			</tr>
+			<tr>
+					<td style="text-align: left"><strong>Example</strong></td>
+					<td style="text-align: left"><code>ls -Name</code></td>
+					<td style="text-align: left">Displays only file and folder names in the current directory.</td>
+			</tr>
+			<tr>
+					<td style="text-align: left"><strong>Example</strong></td>
+					<td style="text-align: left"><code>ls *.txt</code></td>
+					<td style="text-align: left">Lists files named <code>*.txt</code>.</td>
+			</tr>
+			<tr>
+					<td style="text-align: left"><strong>Example</strong></td>
+					<td style="text-align: left"><code>ls *.txt -Recurse</code></td>
+					<td style="text-align: left">Lists files named <code>*.txt</code> and recursively searches subdirectories.</td>
+			</tr>
+			<tr>
+					<td style="text-align: left"><strong>Example</strong></td>
+					<td style="text-align: left">Get-ChildItem | Select-Object -ExpandProperty FullName</td>
+					<td style="text-align: left">Gets the full path of files and directories in the current directory as strings.</td>
+			</tr>
+	</tbody>
 </table>
 <p>→ <a href="#everyday-operation">Back</a>
 : Daily Command Operations Table</p>
 <h3 id="cd">cd (Set-Location)</h3>
 <p><strong>Synopsis</strong>: Moves to the specified directory.</p>
 <table>
-  <thead>
-      <tr>
-          <th style="text-align: left">Param</th>
-          <th style="text-align: left">Command</th>
-          <th style="text-align: left">Note</th>
-      </tr>
-  </thead>
-  <tbody>
-      <tr>
-          <td style="text-align: left"><strong>Help</strong></td>
-          <td style="text-align: left"><a href="https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.management/set-location" target="_blank"><code>man cd -Online</code></a>
+	<thead>
+			<tr>
+					<th style="text-align: left">Param</th>
+					<th style="text-align: left">Command</th>
+					<th style="text-align: left">Note</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td style="text-align: left"><strong>Help</strong></td>
+					<td style="text-align: left"><a href="https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.management/set-location" target="_blank"><code>man cd -Online</code></a>
 </td>
-          <td style="text-align: left"></td>
-      </tr>
-      <tr>
-          <td style="text-align: left"><strong>Example</strong></td>
-          <td style="text-align: left"><code>cd</code>, <code>cd ~</code></td>
-          <td style="text-align: left">Moves to the home directory.</td>
-      </tr>
-      <tr>
-          <td style="text-align: left"><strong>Example</strong></td>
-          <td style="text-align: left"><code>cd C:/Users/btklab/</code></td>
-          <td style="text-align: left">Absolute path: Moves to the home directory of user <code>btklab</code>.</td>
-      </tr>
-      <tr>
-          <td style="text-align: left"><strong>Example</strong></td>
-          <td style="text-align: left"><code>cd ./</code></td>
-          <td style="text-align: left">Relative path: Stays in the current directory (does not move).</td>
-      </tr>
-      <tr>
-          <td style="text-align: left"><strong>Example</strong></td>
-          <td style="text-align: left"><code>cd ../</code></td>
-          <td style="text-align: left">Relative path: Moves to the parent directory.</td>
-      </tr>
-      <tr>
-          <td style="text-align: left"><strong>Example</strong></td>
-          <td style="text-align: left"><code>cd -</code></td>
-          <td style="text-align: left">Moves back to the previous directory.</td>
-      </tr>
-  </tbody>
+					<td style="text-align: left"></td>
+			</tr>
+			<tr>
+					<td style="text-align: left"><strong>Example</strong></td>
+					<td style="text-align: left"><code>cd</code>, <code>cd ~</code></td>
+					<td style="text-align: left">Moves to the home directory.</td>
+			</tr>
+			<tr>
+					<td style="text-align: left"><strong>Example</strong></td>
+					<td style="text-align: left"><code>cd C:/Users/btklab/</code></td>
+					<td style="text-align: left">Absolute path: Moves to the home directory of user <code>btklab</code>.</td>
+			</tr>
+			<tr>
+					<td style="text-align: left"><strong>Example</strong></td>
+					<td style="text-align: left"><code>cd ./</code></td>
+					<td style="text-align: left">Relative path: Stays in the current directory (does not move).</td>
+			</tr>
+			<tr>
+					<td style="text-align: left"><strong>Example</strong></td>
+					<td style="text-align: left"><code>cd ../</code></td>
+					<td style="text-align: left">Relative path: Moves to the parent directory.</td>
+			</tr>
+			<tr>
+					<td style="text-align: left"><strong>Example</strong></td>
+					<td style="text-align: left"><code>cd -</code></td>
+					<td style="text-align: left">Moves back to the previous directory.</td>
+			</tr>
+	</tbody>
 </table>
 <p>→ <a href="#everyday-operation">Back</a>
 : Daily Command Operations Table</p>
@@ -551,31 +551,31 @@ Once you are familiar with the <a href="#ii">ii</a>
  followed by <a href="https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.management/pop-location" target="_blank"><code>popd</code></a>
 , you can return to the current location (the location registered at the top of the stack).</p>
 <table>
-  <thead>
-      <tr>
-          <th style="text-align: left">Param</th>
-          <th style="text-align: left">Command</th>
-          <th style="text-align: left">Note</th>
-      </tr>
-  </thead>
-  <tbody>
-      <tr>
-          <td style="text-align: left"><strong>Help</strong></td>
-          <td style="text-align: left"><a href="https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.management/push-location" target="_blank"><code>man pushd -Online</code></a>
+	<thead>
+			<tr>
+					<th style="text-align: left">Param</th>
+					<th style="text-align: left">Command</th>
+					<th style="text-align: left">Note</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td style="text-align: left"><strong>Help</strong></td>
+					<td style="text-align: left"><a href="https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.management/push-location" target="_blank"><code>man pushd -Online</code></a>
 </td>
-          <td style="text-align: left"></td>
-      </tr>
-      <tr>
-          <td style="text-align: left"><strong>Example</strong></td>
-          <td style="text-align: left"><code>cd ~ ; pushd C:/Users/</code></td>
-          <td style="text-align: left">Absolute path: Moves from the home directory to the <code>Users</code> directory.</td>
-      </tr>
-      <tr>
-          <td style="text-align: left"><strong>Example</strong></td>
-          <td style="text-align: left"><code>popd</code></td>
-          <td style="text-align: left">Moves back to the home directory (the location before the <code>Users</code> directory).</td>
-      </tr>
-  </tbody>
+					<td style="text-align: left"></td>
+			</tr>
+			<tr>
+					<td style="text-align: left"><strong>Example</strong></td>
+					<td style="text-align: left"><code>cd ~ ; pushd C:/Users/</code></td>
+					<td style="text-align: left">Absolute path: Moves from the home directory to the <code>Users</code> directory.</td>
+			</tr>
+			<tr>
+					<td style="text-align: left"><strong>Example</strong></td>
+					<td style="text-align: left"><code>popd</code></td>
+					<td style="text-align: left">Moves back to the home directory (the location before the <code>Users</code> directory).</td>
+			</tr>
+	</tbody>
 </table>
 <p>→ <a href="#everyday-operation">Back</a>
 : Daily Command Operations Table</p>
@@ -583,67 +583,67 @@ Once you are familiar with the <a href="#ii">ii</a>
 <p><strong>Synopsis</strong>: Returns to the last location pushed onto the stack by <a href="https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.management/push-location" target="_blank"><code>pushd</code></a>
 .</p>
 <table>
-  <thead>
-      <tr>
-          <th style="text-align: left">Param</th>
-          <th style="text-align: left">Command</th>
-          <th style="text-align: left">Note</th>
-      </tr>
-  </thead>
-  <tbody>
-      <tr>
-          <td style="text-align: left"><strong>Help</strong></td>
-          <td style="text-align: left"><a href="https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.management/pop-location" target="_blank"><code>man popd -Online</code></a>
+	<thead>
+			<tr>
+					<th style="text-align: left">Param</th>
+					<th style="text-align: left">Command</th>
+					<th style="text-align: left">Note</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td style="text-align: left"><strong>Help</strong></td>
+					<td style="text-align: left"><a href="https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.management/pop-location" target="_blank"><code>man popd -Online</code></a>
 </td>
-          <td style="text-align: left"></td>
-      </tr>
-      <tr>
-          <td style="text-align: left"><strong>Example</strong></td>
-          <td style="text-align: left"><code>cd ~ ; pushd C:/Users/</code></td>
-          <td style="text-align: left">Absolute path: Moves from the home directory to the <code>Users</code> directory.</td>
-      </tr>
-      <tr>
-          <td style="text-align: left"><strong>Example</strong></td>
-          <td style="text-align: left"><code>popd</code></td>
-          <td style="text-align: left">Moves back to the home directory (the location before the <code>Users</code> directory).</td>
-      </tr>
-  </tbody>
+					<td style="text-align: left"></td>
+			</tr>
+			<tr>
+					<td style="text-align: left"><strong>Example</strong></td>
+					<td style="text-align: left"><code>cd ~ ; pushd C:/Users/</code></td>
+					<td style="text-align: left">Absolute path: Moves from the home directory to the <code>Users</code> directory.</td>
+			</tr>
+			<tr>
+					<td style="text-align: left"><strong>Example</strong></td>
+					<td style="text-align: left"><code>popd</code></td>
+					<td style="text-align: left">Moves back to the home directory (the location before the <code>Users</code> directory).</td>
+			</tr>
+	</tbody>
 </table>
 <p>→ <a href="#everyday-operation">Back</a>
 : Daily Command Operations Table</p>
 <h3 id="ii">ii (Invoke-Item)</h3>
 <p><strong>Synopsis</strong>: Opens files or folders with the associated application.</p>
 <table>
-  <thead>
-      <tr>
-          <th style="text-align: left">Param</th>
-          <th style="text-align: left">Command</th>
-          <th style="text-align: left">Note</th>
-      </tr>
-  </thead>
-  <tbody>
-      <tr>
-          <td style="text-align: left"><strong>Help</strong></td>
-          <td style="text-align: left"><a href="https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.management/invoke-item" target="_blank"><code>man ii -Online</code></a>
+	<thead>
+			<tr>
+					<th style="text-align: left">Param</th>
+					<th style="text-align: left">Command</th>
+					<th style="text-align: left">Note</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td style="text-align: left"><strong>Help</strong></td>
+					<td style="text-align: left"><a href="https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.management/invoke-item" target="_blank"><code>man ii -Online</code></a>
 </td>
-          <td style="text-align: left"></td>
-      </tr>
-      <tr>
-          <td style="text-align: left"><strong>Example</strong></td>
-          <td style="text-align: left"><code>ii .</code></td>
-          <td style="text-align: left">Opens the current directory in the explorer.</td>
-      </tr>
-      <tr>
-          <td style="text-align: left"><strong>Example</strong></td>
-          <td style="text-align: left"><code>ii a.txt</code></td>
-          <td style="text-align: left">Opens the file <code>a.txt</code> in the text editor.</td>
-      </tr>
-      <tr>
-          <td style="text-align: left"><strong>Example</strong></td>
-          <td style="text-align: left"><code>ii a.xlsx</code></td>
-          <td style="text-align: left">Opens the file <code>a.xlsx</code> in Excel.</td>
-      </tr>
-  </tbody>
+					<td style="text-align: left"></td>
+			</tr>
+			<tr>
+					<td style="text-align: left"><strong>Example</strong></td>
+					<td style="text-align: left"><code>ii .</code></td>
+					<td style="text-align: left">Opens the current directory in the explorer.</td>
+			</tr>
+			<tr>
+					<td style="text-align: left"><strong>Example</strong></td>
+					<td style="text-align: left"><code>ii a.txt</code></td>
+					<td style="text-align: left">Opens the file <code>a.txt</code> in the text editor.</td>
+			</tr>
+			<tr>
+					<td style="text-align: left"><strong>Example</strong></td>
+					<td style="text-align: left"><code>ii a.xlsx</code></td>
+					<td style="text-align: left">Opens the file <code>a.xlsx</code> in Excel.</td>
+			</tr>
+	</tbody>
 </table>
 <dl>
 <dt>Tips</dt>
@@ -661,229 +661,229 @@ Once you are familiar with the <a href="#ii">ii</a>
 <h3 id="mkdir">mkdir (New-Item)</h3>
 <p><strong>Synopsis</strong>: Creates a new directory (folder).</p>
 <table>
-  <thead>
-      <tr>
-          <th style="text-align: left">Param</th>
-          <th style="text-align: left">Command</th>
-          <th style="text-align: left">Note</th>
-      </tr>
-  </thead>
-  <tbody>
-      <tr>
-          <td style="text-align: left"><strong>Help</strong></td>
-          <td style="text-align: left"><a href="https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.management/new-item" target="_blank"><code>man mkdir -Online</code></a>
+	<thead>
+			<tr>
+					<th style="text-align: left">Param</th>
+					<th style="text-align: left">Command</th>
+					<th style="text-align: left">Note</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td style="text-align: left"><strong>Help</strong></td>
+					<td style="text-align: left"><a href="https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.management/new-item" target="_blank"><code>man mkdir -Online</code></a>
 </td>
-          <td style="text-align: left"></td>
-      </tr>
-      <tr>
-          <td style="text-align: left"><strong>Example</strong></td>
-          <td style="text-align: left"><code>mkdir &quot;newdir&quot;</code></td>
-          <td style="text-align: left">Creates a new directory <code>newdir</code> in the current directory.</td>
-      </tr>
-      <tr>
-          <td style="text-align: left"><strong>Example</strong></td>
-          <td style="text-align: left"><code>New-Item -Path . -Name &quot;newdir&quot; -ItemType &quot;directory&quot;</code></td>
-          <td style="text-align: left">Same as above.</td>
-      </tr>
-  </tbody>
+					<td style="text-align: left"></td>
+			</tr>
+			<tr>
+					<td style="text-align: left"><strong>Example</strong></td>
+					<td style="text-align: left"><code>mkdir &quot;newdir&quot;</code></td>
+					<td style="text-align: left">Creates a new directory <code>newdir</code> in the current directory.</td>
+			</tr>
+			<tr>
+					<td style="text-align: left"><strong>Example</strong></td>
+					<td style="text-align: left"><code>New-Item -Path . -Name &quot;newdir&quot; -ItemType &quot;directory&quot;</code></td>
+					<td style="text-align: left">Same as above.</td>
+			</tr>
+	</tbody>
 </table>
 <p>→ <a href="#everyday-operation">Back</a>
 : Daily Command Operations Table</p>
 <h3 id="ni">ni (New-Item)</h3>
 <p><strong>Synopsis</strong>: Creates a new directory or file.</p>
 <table>
-  <thead>
-      <tr>
-          <th style="text-align: left">Param</th>
-          <th style="text-align: left">Command</th>
-          <th style="text-align: left">Note</th>
-      </tr>
-  </thead>
-  <tbody>
-      <tr>
-          <td style="text-align: left"><strong>Help</strong></td>
-          <td style="text-align: left"><a href="https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.management/new-item" target="_blank"><code>man ni -Online</code></a>
+	<thead>
+			<tr>
+					<th style="text-align: left">Param</th>
+					<th style="text-align: left">Command</th>
+					<th style="text-align: left">Note</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td style="text-align: left"><strong>Help</strong></td>
+					<td style="text-align: left"><a href="https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.management/new-item" target="_blank"><code>man ni -Online</code></a>
 </td>
-          <td style="text-align: left"></td>
-      </tr>
-      <tr>
-          <td style="text-align: left"><strong>Example</strong></td>
-          <td style="text-align: left"><code>ni -Path . -Name &quot;a.txt&quot; -ItemType &quot;file&quot;</code></td>
-          <td style="text-align: left">Creates an empty file <code>a.txt</code> in the current directory.</td>
-      </tr>
-      <tr>
-          <td style="text-align: left"><strong>Example</strong></td>
-          <td style="text-align: left"><code>New-Item -Path . -Name &quot;a.txt&quot; -ItemType &quot;file&quot;</code></td>
-          <td style="text-align: left">Same as above.</td>
-      </tr>
-  </tbody>
+					<td style="text-align: left"></td>
+			</tr>
+			<tr>
+					<td style="text-align: left"><strong>Example</strong></td>
+					<td style="text-align: left"><code>ni -Path . -Name &quot;a.txt&quot; -ItemType &quot;file&quot;</code></td>
+					<td style="text-align: left">Creates an empty file <code>a.txt</code> in the current directory.</td>
+			</tr>
+			<tr>
+					<td style="text-align: left"><strong>Example</strong></td>
+					<td style="text-align: left"><code>New-Item -Path . -Name &quot;a.txt&quot; -ItemType &quot;file&quot;</code></td>
+					<td style="text-align: left">Same as above.</td>
+			</tr>
+	</tbody>
 </table>
 <p>→ <a href="#everyday-operation">Back</a>
 : Daily Command Operations Table</p>
 <h3 id="mv">mv (Move-Item)</h3>
 <p><strong>Synopsis</strong>: Moves or renames a file or folder. Adding the <code>-WhatIf</code> switch allows you to confirm the operation without actually executing it.</p>
 <table>
-  <thead>
-      <tr>
-          <th style="text-align: left">Param</th>
-          <th style="text-align: left">Command</th>
-          <th style="text-align: left">Note</th>
-      </tr>
-  </thead>
-  <tbody>
-      <tr>
-          <td style="text-align: left"><strong>Help</strong></td>
-          <td style="text-align: left"><a href="https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.management/move-item" target="_blank"><code>man mv -Online</code></a>
+	<thead>
+			<tr>
+					<th style="text-align: left">Param</th>
+					<th style="text-align: left">Command</th>
+					<th style="text-align: left">Note</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td style="text-align: left"><strong>Help</strong></td>
+					<td style="text-align: left"><a href="https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.management/move-item" target="_blank"><code>man mv -Online</code></a>
 </td>
-          <td style="text-align: left"></td>
-      </tr>
-      <tr>
-          <td style="text-align: left"><strong>Example</strong></td>
-          <td style="text-align: left"><code>mv C:/a.txt E:/Temp/b.txt</code></td>
-          <td style="text-align: left">Renames the file <code>a.txt</code> and moves it from the <code>C:</code> drive to the <code>E:/Temp</code> directory, changing its name to <code>b.txt</code>.</td>
-      </tr>
-      <tr>
-          <td style="text-align: left"><strong>Example</strong></td>
-          <td style="text-align: left"><code>mv -Path C:/a.txt -Destination E:/Temp/b.txt</code></td>
-          <td style="text-align: left">Same as above.</td>
-      </tr>
-      <tr>
-          <td style="text-align: left"><strong>Example</strong></td>
-          <td style="text-align: left">ls a.txt | mv -Destination E:/Temp/</td>
-          <td style="text-align: left">Moves the file <code>a.txt</code> from the current directory to the <code>E:/Temp</code> directory. In this case, explicitly specify the <code>-Destination</code> option.</td>
-      </tr>
-  </tbody>
+					<td style="text-align: left"></td>
+			</tr>
+			<tr>
+					<td style="text-align: left"><strong>Example</strong></td>
+					<td style="text-align: left"><code>mv C:/a.txt E:/Temp/b.txt</code></td>
+					<td style="text-align: left">Renames the file <code>a.txt</code> and moves it from the <code>C:</code> drive to the <code>E:/Temp</code> directory, changing its name to <code>b.txt</code>.</td>
+			</tr>
+			<tr>
+					<td style="text-align: left"><strong>Example</strong></td>
+					<td style="text-align: left"><code>mv -Path C:/a.txt -Destination E:/Temp/b.txt</code></td>
+					<td style="text-align: left">Same as above.</td>
+			</tr>
+			<tr>
+					<td style="text-align: left"><strong>Example</strong></td>
+					<td style="text-align: left">ls a.txt | mv -Destination E:/Temp/</td>
+					<td style="text-align: left">Moves the file <code>a.txt</code> from the current directory to the <code>E:/Temp</code> directory. In this case, explicitly specify the <code>-Destination</code> option.</td>
+			</tr>
+	</tbody>
 </table>
 <h3 id="cp">cp (Copy-Item)</h3>
 <p><strong>Synopsis</strong>: Copies files or folders. The original file is not deleted. By adding the <code>-WhatIf</code> switch, you can verify the action without executing it.</p>
 <table>
-  <thead>
-      <tr>
-          <th style="text-align: left">Param</th>
-          <th style="text-align: left">Command</th>
-          <th style="text-align: left">Note</th>
-      </tr>
-  </thead>
-  <tbody>
-      <tr>
-          <td style="text-align: left"><strong>Help</strong></td>
-          <td style="text-align: left"><a href="https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.management/copy-item" target="_blank"><code>man cp -Online</code></a>
+	<thead>
+			<tr>
+					<th style="text-align: left">Param</th>
+					<th style="text-align: left">Command</th>
+					<th style="text-align: left">Note</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td style="text-align: left"><strong>Help</strong></td>
+					<td style="text-align: left"><a href="https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.management/copy-item" target="_blank"><code>man cp -Online</code></a>
 </td>
-          <td></td>
-      </tr>
-      <tr>
-          <td style="text-align: left"><strong>Example</strong></td>
-          <td style="text-align: left"><code>cp ./a.txt ../hoge</code></td>
-          <td style="text-align: left">File copy: Copies the file <code>a.txt</code> from the current directory to the directory <code>hoge</code> one level up.</td>
-      </tr>
-      <tr>
-          <td style="text-align: left"><strong>Example</strong></td>
-          <td style="text-align: left"><code>cp -Path ./a.txt -Destination ../hoge</code></td>
-          <td style="text-align: left">Same as above.</td>
-      </tr>
-      <tr>
-          <td style="text-align: left"><strong>Example</strong></td>
-          <td style="text-align: left"><code>cp -Path &quot;C:/hoge&quot; -Destination &quot;C:/fuga&quot; -Recurse</code></td>
-          <td style="text-align: left">Directory copy: Copies the directory <code>C:/hoge</code> and its contents to the directory <code>C:/fuga</code>.</td>
-      </tr>
-      <tr>
-          <td style="text-align: left"><strong>Example</strong></td>
-          <td style="text-align: left">ls a.txt | cp -Destination E:/Temp/</td>
-          <td style="text-align: left">Copies the file <code>a.txt</code> from the current directory to the <code>E:/Temp</code> directory. In this case, explicitly use the <code>-Destination</code> option. An error is returned if the item does not exist.</td>
-      </tr>
-  </tbody>
+					<td></td>
+			</tr>
+			<tr>
+					<td style="text-align: left"><strong>Example</strong></td>
+					<td style="text-align: left"><code>cp ./a.txt ../hoge</code></td>
+					<td style="text-align: left">File copy: Copies the file <code>a.txt</code> from the current directory to the directory <code>hoge</code> one level up.</td>
+			</tr>
+			<tr>
+					<td style="text-align: left"><strong>Example</strong></td>
+					<td style="text-align: left"><code>cp -Path ./a.txt -Destination ../hoge</code></td>
+					<td style="text-align: left">Same as above.</td>
+			</tr>
+			<tr>
+					<td style="text-align: left"><strong>Example</strong></td>
+					<td style="text-align: left"><code>cp -Path &quot;C:/hoge&quot; -Destination &quot;C:/fuga&quot; -Recurse</code></td>
+					<td style="text-align: left">Directory copy: Copies the directory <code>C:/hoge</code> and its contents to the directory <code>C:/fuga</code>.</td>
+			</tr>
+			<tr>
+					<td style="text-align: left"><strong>Example</strong></td>
+					<td style="text-align: left">ls a.txt | cp -Destination E:/Temp/</td>
+					<td style="text-align: left">Copies the file <code>a.txt</code> from the current directory to the <code>E:/Temp</code> directory. In this case, explicitly use the <code>-Destination</code> option. An error is returned if the item does not exist.</td>
+			</tr>
+	</tbody>
 </table>
 <p>→ <a href="#everyday-operation">Back</a>
 : Table of everyday command operations</p>
 <h3 id="rm">rm (Remove-Item)</h3>
 <p><strong>Synopsis</strong>: Deletes files or directories. If the specified item does not exist, it returns an error and does not execute. Note that deleted items are not moved to the &ldquo;Recycle Bin&rdquo; and cannot be restored. By adding the <code>-WhatIf</code> switch, you can verify the action without executing it.</p>
 <table>
-  <thead>
-      <tr>
-          <th style="text-align: left">Param</th>
-          <th style="text-align: left">Command</th>
-          <th style="text-align: left">Note</th>
-      </tr>
-  </thead>
-  <tbody>
-      <tr>
-          <td style="text-align: left"><strong>Help</strong></td>
-          <td style="text-align: left"><a href="https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.management/remove-item" target="_blank"><code>man rm -Online</code></a>
+	<thead>
+			<tr>
+					<th style="text-align: left">Param</th>
+					<th style="text-align: left">Command</th>
+					<th style="text-align: left">Note</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td style="text-align: left"><strong>Help</strong></td>
+					<td style="text-align: left"><a href="https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.management/remove-item" target="_blank"><code>man rm -Online</code></a>
 </td>
-          <td style="text-align: left"></td>
-      </tr>
-      <tr>
-          <td style="text-align: left"><strong>Example</strong></td>
-          <td style="text-align: left"><code>rm a.txt</code></td>
-          <td style="text-align: left">Deletes the file <code>a.txt</code> from the current directory.</td>
-      </tr>
-      <tr>
-          <td style="text-align: left"><strong>Example</strong></td>
-          <td style="text-align: left">ls a.txt | rm</td>
-          <td style="text-align: left">Same as above.</td>
-      </tr>
-      <tr>
-          <td style="text-align: left"><strong>Example</strong></td>
-          <td style="text-align: left"><code>Remove-Item -Path a.txt</code></td>
-          <td style="text-align: left">Same as above.</td>
-      </tr>
-      <tr>
-          <td style="text-align: left"><strong>Example</strong></td>
-          <td style="text-align: left"><code>rm *.txt</code></td>
-          <td style="text-align: left">Deletes one or more files with the <code>.txt</code> extension from the current directory.</td>
-      </tr>
-      <tr>
-          <td style="text-align: left"><strong>Example</strong></td>
-          <td style="text-align: left">ls *.cache -Recurse | rm</td>
-          <td style="text-align: left">Deletes one or more files with the <code>.cache</code> extension from the current directory and subdirectories.</td>
-      </tr>
-      <tr>
-          <td style="text-align: left"><strong>Example</strong></td>
-          <td style="text-align: left"><code>Remove-Item a.md -WhatIf</code></td>
-          <td style="text-align: left">Dry run: The result is output to the console without actually executing it.</td>
-      </tr>
-  </tbody>
+					<td style="text-align: left"></td>
+			</tr>
+			<tr>
+					<td style="text-align: left"><strong>Example</strong></td>
+					<td style="text-align: left"><code>rm a.txt</code></td>
+					<td style="text-align: left">Deletes the file <code>a.txt</code> from the current directory.</td>
+			</tr>
+			<tr>
+					<td style="text-align: left"><strong>Example</strong></td>
+					<td style="text-align: left">ls a.txt | rm</td>
+					<td style="text-align: left">Same as above.</td>
+			</tr>
+			<tr>
+					<td style="text-align: left"><strong>Example</strong></td>
+					<td style="text-align: left"><code>Remove-Item -Path a.txt</code></td>
+					<td style="text-align: left">Same as above.</td>
+			</tr>
+			<tr>
+					<td style="text-align: left"><strong>Example</strong></td>
+					<td style="text-align: left"><code>rm *.txt</code></td>
+					<td style="text-align: left">Deletes one or more files with the <code>.txt</code> extension from the current directory.</td>
+			</tr>
+			<tr>
+					<td style="text-align: left"><strong>Example</strong></td>
+					<td style="text-align: left">ls *.cache -Recurse | rm</td>
+					<td style="text-align: left">Deletes one or more files with the <code>.cache</code> extension from the current directory and subdirectories.</td>
+			</tr>
+			<tr>
+					<td style="text-align: left"><strong>Example</strong></td>
+					<td style="text-align: left"><code>Remove-Item a.md -WhatIf</code></td>
+					<td style="text-align: left">Dry run: The result is output to the console without actually executing it.</td>
+			</tr>
+	</tbody>
 </table>
 <p>→ <a href="#everyday-operation">Back</a>
 : Table of everyday command operations</p>
 <h3 id="ren">ren (Rename-Item)</h3>
 <p><strong>Synopsis</strong>: Renames files or folders. By adding the <code>-WhatIf</code> switch, you can verify the action without executing it.</p>
 <table>
-  <thead>
-      <tr>
-          <th style="text-align: left">Param</th>
-          <th style="text-align: left">Command</th>
-          <th style="text-align: left">Note</th>
-      </tr>
-  </thead>
-  <tbody>
-      <tr>
-          <td style="text-align: left"><strong>Help</strong></td>
-          <td style="text-align: left"><a href="https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.management/rename-item" target="_blank"><code>man ren -Online</code></a>
+	<thead>
+			<tr>
+					<th style="text-align: left">Param</th>
+					<th style="text-align: left">Command</th>
+					<th style="text-align: left">Note</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td style="text-align: left"><strong>Help</strong></td>
+					<td style="text-align: left"><a href="https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.management/rename-item" target="_blank"><code>man ren -Online</code></a>
 </td>
-          <td style="text-align: left"></td>
-      </tr>
-      <tr>
-          <td style="text-align: left"><strong>Example</strong></td>
-          <td style="text-align: left"><code>ren &quot;./a.txt&quot; &quot;b.txt&quot;</code></td>
-          <td style="text-align: left">File rename: Renames the file <code>a.txt</code> in the current directory to <code>b.txt</code>.</td>
-      </tr>
-      <tr>
-          <td style="text-align: left"><strong>Example</strong></td>
-          <td style="text-align: left"><code>ren -Path &quot;./a.txt&quot; -NewName &quot;b.txt&quot;</code></td>
-          <td style="text-align: left">Same as above.</td>
-      </tr>
-      <tr>
-          <td style="text-align: left"><strong>Example</strong></td>
-          <td style="text-align: left"><code>Rename-Item -Path &quot;./a.txt&quot; -NewName &quot;b.txt&quot;</code></td>
-          <td style="text-align: left">Same as above.</td>
-      </tr>
-      <tr>
-          <td style="text-align: left"><strong>Example</strong></td>
-          <td style="text-align: left">Get-ChildItem *.txt | Rename-Item -NewName { $_.Name -replace &lsquo;.txt&rsquo;,&rsquo;.log&rsquo; }</td>
-          <td style="text-align: left">Batch rename of multiple files: Renames the extension of files with the <code>.txt</code> extension in the current directory to <code>.log</code>.</td>
-      </tr>
-  </tbody>
+					<td style="text-align: left"></td>
+			</tr>
+			<tr>
+					<td style="text-align: left"><strong>Example</strong></td>
+					<td style="text-align: left"><code>ren &quot;./a.txt&quot; &quot;b.txt&quot;</code></td>
+					<td style="text-align: left">File rename: Renames the file <code>a.txt</code> in the current directory to <code>b.txt</code>.</td>
+			</tr>
+			<tr>
+					<td style="text-align: left"><strong>Example</strong></td>
+					<td style="text-align: left"><code>ren -Path &quot;./a.txt&quot; -NewName &quot;b.txt&quot;</code></td>
+					<td style="text-align: left">Same as above.</td>
+			</tr>
+			<tr>
+					<td style="text-align: left"><strong>Example</strong></td>
+					<td style="text-align: left"><code>Rename-Item -Path &quot;./a.txt&quot; -NewName &quot;b.txt&quot;</code></td>
+					<td style="text-align: left">Same as above.</td>
+			</tr>
+			<tr>
+					<td style="text-align: left"><strong>Example</strong></td>
+					<td style="text-align: left">Get-ChildItem *.txt | Rename-Item -NewName { $_.Name -replace &lsquo;.txt&rsquo;,&rsquo;.log&rsquo; }</td>
+					<td style="text-align: left">Batch rename of multiple files: Renames the extension of files with the <code>.txt</code> extension in the current directory to <code>.log</code>.</td>
+			</tr>
+	</tbody>
 </table>
 <p>→ <a href="#everyday-operation">Back</a>
 : Table of everyday command operations</p>
@@ -892,265 +892,265 @@ Once you are familiar with the <a href="#ii">ii</a>
 &rdquo;.</p>
 <h3 id="step-1-understanding-the-basics-of-powershell">Step 1: Understanding the Basics of PowerShell</h3>
 <table>
-  <thead>
-      <tr>
-          <th style="text-align: left">Check</th>
-          <th style="text-align: left">Item</th>
-          <th style="text-align: left">Link</th>
-      </tr>
-  </thead>
-  <tbody>
-      <tr>
-          <td style="text-align: left"><input type="checkbox" name="checkbox" value="html"></td>
-          <td style="text-align: left">Able to explain what PowerShell is</td>
-          <td style="text-align: left"><a href="https://learn.microsoft.com/en-us/powershell/scripting/learn/ps101/01-getting-started" target="_blank">Getting Started with PowerShell</a>
+	<thead>
+			<tr>
+					<th style="text-align: left">Check</th>
+					<th style="text-align: left">Item</th>
+					<th style="text-align: left">Link</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td style="text-align: left"><input type="checkbox" name="checkbox" value="html"></td>
+					<td style="text-align: left">Able to explain what PowerShell is</td>
+					<td style="text-align: left"><a href="https://learn.microsoft.com/en-us/powershell/scripting/learn/ps101/01-getting-started" target="_blank">Getting Started with PowerShell</a>
 </td>
-      </tr>
-      <tr>
-          <td style="text-align: left"><input type="checkbox" name="checkbox" value="html"></td>
-          <td style="text-align: left">Able to launch PowerShell and enter commands</td>
-          <td style="text-align: left"><a href="https://learn.microsoft.com/en-us/powershell/scripting/learn/ps101/01-getting-started" target="_blank">Getting Started with PowerShell</a>
+			</tr>
+			<tr>
+					<td style="text-align: left"><input type="checkbox" name="checkbox" value="html"></td>
+					<td style="text-align: left">Able to launch PowerShell and enter commands</td>
+					<td style="text-align: left"><a href="https://learn.microsoft.com/en-us/powershell/scripting/learn/ps101/01-getting-started" target="_blank">Getting Started with PowerShell</a>
 </td>
-      </tr>
-      <tr>
-          <td style="text-align: left"><input type="checkbox" name="checkbox" value="html"></td>
-          <td style="text-align: left">Able to look up cmdlet information using <code>Get-Help</code></td>
-          <td style="text-align: left"><a href="https://learn.microsoft.com/en-us/powershell/scripting/learn/ps101/02-help-system" target="_blank">Using the Help System</a>
+			</tr>
+			<tr>
+					<td style="text-align: left"><input type="checkbox" name="checkbox" value="html"></td>
+					<td style="text-align: left">Able to look up cmdlet information using <code>Get-Help</code></td>
+					<td style="text-align: left"><a href="https://learn.microsoft.com/en-us/powershell/scripting/learn/ps101/02-help-system" target="_blank">Using the Help System</a>
 </td>
-      </tr>
-      <tr>
-          <td style="text-align: left"><input type="checkbox" name="checkbox" value="html"></td>
-          <td style="text-align: left">Able to connect commands using the pipeline (|)</td>
-          <td style="text-align: left"><a href="https://learn.microsoft.com/en-us/powershell/scripting/learn/ps101/04-pipelines" target="_blank">Pipelines in PowerShell</a>
+			</tr>
+			<tr>
+					<td style="text-align: left"><input type="checkbox" name="checkbox" value="html"></td>
+					<td style="text-align: left">Able to connect commands using the pipeline (|)</td>
+					<td style="text-align: left"><a href="https://learn.microsoft.com/en-us/powershell/scripting/learn/ps101/04-pipelines" target="_blank">Pipelines in PowerShell</a>
 </td>
-      </tr>
-  </tbody>
+			</tr>
+	</tbody>
 </table>
 <h3 id="step-2-text-processing-and-data-manipulation">Step 2: Text Processing and Data Manipulation</h3>
 <table>
-  <thead>
-      <tr>
-          <th style="text-align: left">Check</th>
-          <th style="text-align: left">Item</th>
-          <th style="text-align: left">Link</th>
-      </tr>
-  </thead>
-  <tbody>
-      <tr>
-          <td style="text-align: left"><input type="checkbox" name="checkbox" value="html"></td>
-          <td style="text-align: left">Able to create and manipulate arrays and lists</td>
-          <td style="text-align: left"><a href="https://learn.microsoft.com/en-us/powershell/scripting/learn/deep-dives/everything-about-arrays" target="_blank">Everything About Arrays</a>
+	<thead>
+			<tr>
+					<th style="text-align: left">Check</th>
+					<th style="text-align: left">Item</th>
+					<th style="text-align: left">Link</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td style="text-align: left"><input type="checkbox" name="checkbox" value="html"></td>
+					<td style="text-align: left">Able to create and manipulate arrays and lists</td>
+					<td style="text-align: left"><a href="https://learn.microsoft.com/en-us/powershell/scripting/learn/deep-dives/everything-about-arrays" target="_blank">Everything About Arrays</a>
 </td>
-      </tr>
-      <tr>
-          <td style="text-align: left"><input type="checkbox" name="checkbox" value="html"></td>
-          <td style="text-align: left">Able to import and export data from CSV files</td>
-          <td style="text-align: left"><a href="https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.utility/import-csv" target="_blank">Import-Csv</a>
+			</tr>
+			<tr>
+					<td style="text-align: left"><input type="checkbox" name="checkbox" value="html"></td>
+					<td style="text-align: left">Able to import and export data from CSV files</td>
+					<td style="text-align: left"><a href="https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.utility/import-csv" target="_blank">Import-Csv</a>
 , <a href="https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.utility/export-csv" target="_blank">Export-Csv</a>
 , <a href="https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.utility/convertfrom-csv" target="_blank">ConvertFrom-Csv</a>
 , <a href="https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.utility/convertto-csv" target="_blank">ConvertTo-Csv</a>
 </td>
-      </tr>
-      <tr>
-          <td style="text-align: left"><input type="checkbox" name="checkbox" value="html"></td>
-          <td style="text-align: left">Able to read and write JSON and XML files</td>
-          <td style="text-align: left"><a href="https://learn.microsoft.com/en-us/training/modules/import-data-different-formats-for-use-scripts/" target="_blank">Import Data from Different Formats</a>
+			</tr>
+			<tr>
+					<td style="text-align: left"><input type="checkbox" name="checkbox" value="html"></td>
+					<td style="text-align: left">Able to read and write JSON and XML files</td>
+					<td style="text-align: left"><a href="https://learn.microsoft.com/en-us/training/modules/import-data-different-formats-for-use-scripts/" target="_blank">Import Data from Different Formats</a>
 </td>
-      </tr>
-  </tbody>
+			</tr>
+	</tbody>
 </table>
 <h4 id="step-21-understanding-the-use-of-quotation-marks">Step 2.1: Understanding the Use of Quotation Marks</h4>
 <table>
-  <thead>
-      <tr>
-          <th style="text-align: left">Check</th>
-          <th style="text-align: left">Item</th>
-          <th style="text-align: left">Link</th>
-      </tr>
-  </thead>
-  <tbody>
-      <tr>
-          <td style="text-align: left"><input type="checkbox" name="checkbox" value="html"></td>
-          <td style="text-align: left">Able to understand and appropriately use the differences between single and double quotes</td>
-          <td style="text-align: left"><a href="https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_quoting_rules" target="_blank">About Quoting Rules</a>
+	<thead>
+			<tr>
+					<th style="text-align: left">Check</th>
+					<th style="text-align: left">Item</th>
+					<th style="text-align: left">Link</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td style="text-align: left"><input type="checkbox" name="checkbox" value="html"></td>
+					<td style="text-align: left">Able to understand and appropriately use the differences between single and double quotes</td>
+					<td style="text-align: left"><a href="https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_quoting_rules" target="_blank">About Quoting Rules</a>
 </td>
-      </tr>
-      <tr>
-          <td style="text-align: left"><input type="checkbox" name="checkbox" value="html"></td>
-          <td style="text-align: left">Able to escape characters using the backquote</td>
-          <td style="text-align: left"><a href="https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_quoting_rules" target="_blank">About Quoting Rules</a>
+			</tr>
+			<tr>
+					<td style="text-align: left"><input type="checkbox" name="checkbox" value="html"></td>
+					<td style="text-align: left">Able to escape characters using the backquote</td>
+					<td style="text-align: left"><a href="https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_quoting_rules" target="_blank">About Quoting Rules</a>
 </td>
-      </tr>
-      <tr>
-          <td style="text-align: left"><input type="checkbox" name="checkbox" value="html"></td>
-          <td style="text-align: left">Able to handle multi-line strings using here-strings</td>
-          <td style="text-align: left"><a href="https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_quoting_rules" target="_blank">About Quoting Rules</a>
+			</tr>
+			<tr>
+					<td style="text-align: left"><input type="checkbox" name="checkbox" value="html"></td>
+					<td style="text-align: left">Able to handle multi-line strings using here-strings</td>
+					<td style="text-align: left"><a href="https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_quoting_rules" target="_blank">About Quoting Rules</a>
 </td>
-      </tr>
-  </tbody>
+			</tr>
+	</tbody>
 </table>
 <h4 id="step-22-mastering-regular-expressions-regex">Step 2.2: Mastering Regular Expressions (Regex)</h4>
 <table>
-  <thead>
-      <tr>
-          <th style="text-align: left">Check</th>
-          <th style="text-align: left">Item</th>
-          <th style="text-align: left">Link</th>
-      </tr>
-  </thead>
-  <tbody>
-      <tr>
-          <td style="text-align: left"><input type="checkbox" name="checkbox" value="html"></td>
-          <td style="text-align: left">Able to perform pattern matching using the <code>-match</code> operator</td>
-          <td style="text-align: left"><a href="https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_regular_expressions" target="_blank">About Regular Expressions</a>
+	<thead>
+			<tr>
+					<th style="text-align: left">Check</th>
+					<th style="text-align: left">Item</th>
+					<th style="text-align: left">Link</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td style="text-align: left"><input type="checkbox" name="checkbox" value="html"></td>
+					<td style="text-align: left">Able to perform pattern matching using the <code>-match</code> operator</td>
+					<td style="text-align: left"><a href="https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_regular_expressions" target="_blank">About Regular Expressions</a>
 </td>
-      </tr>
-      <tr>
-          <td style="text-align: left"><input type="checkbox" name="checkbox" value="html"></td>
-          <td style="text-align: left">Able to replace parts of a string using the <code>-replace</code> operator</td>
-          <td style="text-align: left"><a href="https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_regular_expressions" target="_blank">About Regular Expressions</a>
+			</tr>
+			<tr>
+					<td style="text-align: left"><input type="checkbox" name="checkbox" value="html"></td>
+					<td style="text-align: left">Able to replace parts of a string using the <code>-replace</code> operator</td>
+					<td style="text-align: left"><a href="https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_regular_expressions" target="_blank">About Regular Expressions</a>
 </td>
-      </tr>
-      <tr>
-          <td style="text-align: left"><input type="checkbox" name="checkbox" value="html"></td>
-          <td style="text-align: left">Able to perform complex search and replace operations using the <code>[regex]</code> class</td>
-          <td style="text-align: left"><a href="https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_regular_expressions" target="_blank">About Regular Expressions</a>
+			</tr>
+			<tr>
+					<td style="text-align: left"><input type="checkbox" name="checkbox" value="html"></td>
+					<td style="text-align: left">Able to perform complex search and replace operations using the <code>[regex]</code> class</td>
+					<td style="text-align: left"><a href="https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_regular_expressions" target="_blank">About Regular Expressions</a>
 </td>
-      </tr>
-  </tbody>
+			</tr>
+	</tbody>
 </table>
 <h4 id="step-23-parsing-text-string-processing">Step 2.3: Parsing Text (String Processing)</h4>
 <h5 id="part-1-string-class-and-basic-text-search">[Part 1] String Class and Basic Text Search</h5>
 <table>
-  <thead>
-      <tr>
-          <th style="text-align: left">Check</th>
-          <th style="text-align: left">Item</th>
-          <th style="text-align: left">Link</th>
-      </tr>
-  </thead>
-  <tbody>
-      <tr>
-          <td style="text-align: left"><input type="checkbox" name="checkbox" value="html"></td>
-          <td style="text-align: left">Able to use useful methods of the <code>String</code> class</td>
-          <td style="text-align: left"><a href="https://devblogs.microsoft.com/powershell/parsing-text-with-powershell-1-3/" target="_blank">Parsing Text with PowerShell (1/3)</a>
+	<thead>
+			<tr>
+					<th style="text-align: left">Check</th>
+					<th style="text-align: left">Item</th>
+					<th style="text-align: left">Link</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td style="text-align: left"><input type="checkbox" name="checkbox" value="html"></td>
+					<td style="text-align: left">Able to use useful methods of the <code>String</code> class</td>
+					<td style="text-align: left"><a href="https://devblogs.microsoft.com/powershell/parsing-text-with-powershell-1-3/" target="_blank">Parsing Text with PowerShell (1/3)</a>
 </td>
-      </tr>
-      <tr>
-          <td style="text-align: left"><input type="checkbox" name="checkbox" value="html"></td>
-          <td style="text-align: left">Understands the basics of regular expressions</td>
-          <td style="text-align: left"><a href="https://devblogs.microsoft.com/powershell/parsing-text-with-powershell-1-3/" target="_blank">Parsing Text with PowerShell (1/3)</a>
+			</tr>
+			<tr>
+					<td style="text-align: left"><input type="checkbox" name="checkbox" value="html"></td>
+					<td style="text-align: left">Understands the basics of regular expressions</td>
+					<td style="text-align: left"><a href="https://devblogs.microsoft.com/powershell/parsing-text-with-powershell-1-3/" target="_blank">Parsing Text with PowerShell (1/3)</a>
 </td>
-      </tr>
-      <tr>
-          <td style="text-align: left"><input type="checkbox" name="checkbox" value="html"></td>
-          <td style="text-align: left">Able to search text using the <code>Select-String</code> cmdlet</td>
-          <td style="text-align: left"><a href="https://devblogs.microsoft.com/powershell/parsing-text-with-powershell-1-3/" target="_blank">Parsing Text with PowerShell (1/3)</a>
+			</tr>
+			<tr>
+					<td style="text-align: left"><input type="checkbox" name="checkbox" value="html"></td>
+					<td style="text-align: left">Able to search text using the <code>Select-String</code> cmdlet</td>
+					<td style="text-align: left"><a href="https://devblogs.microsoft.com/powershell/parsing-text-with-powershell-1-3/" target="_blank">Parsing Text with PowerShell (1/3)</a>
 </td>
-      </tr>
-  </tbody>
+			</tr>
+	</tbody>
 </table>
 <h5 id="part-2-powershell-style-parsing-techniques">[Part 2] PowerShell-Style Parsing Techniques</h5>
 <table>
-  <thead>
-      <tr>
-          <th style="text-align: left">Check</th>
-          <th style="text-align: left">Item</th>
-          <th style="text-align: left">Link</th>
-      </tr>
-  </thead>
-  <tbody>
-      <tr>
-          <td style="text-align: left"><input type="checkbox" name="checkbox" value="html"></td>
-          <td style="text-align: left">Able to split strings using the <code>-split</code> operator</td>
-          <td style="text-align: left"><a href="https://devblogs.microsoft.com/powershell/parsing-text-with-powershell-2-3/" target="_blank">Parsing Text with PowerShell (2/3)</a>
+	<thead>
+			<tr>
+					<th style="text-align: left">Check</th>
+					<th style="text-align: left">Item</th>
+					<th style="text-align: left">Link</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td style="text-align: left"><input type="checkbox" name="checkbox" value="html"></td>
+					<td style="text-align: left">Able to split strings using the <code>-split</code> operator</td>
+					<td style="text-align: left"><a href="https://devblogs.microsoft.com/powershell/parsing-text-with-powershell-2-3/" target="_blank">Parsing Text with PowerShell (2/3)</a>
 </td>
-      </tr>
-      <tr>
-          <td style="text-align: left"><input type="checkbox" name="checkbox" value="html"></td>
-          <td style="text-align: left">Able to perform regex matching using the <code>-match</code> operator</td>
-          <td style="text-align: left"><a href="https://devblogs.microsoft.com/powershell/parsing-text-with-powershell-2-3/" target="_blank">Parsing Text with PowerShell (2/3)</a>
+			</tr>
+			<tr>
+					<td style="text-align: left"><input type="checkbox" name="checkbox" value="html"></td>
+					<td style="text-align: left">Able to perform regex matching using the <code>-match</code> operator</td>
+					<td style="text-align: left"><a href="https://devblogs.microsoft.com/powershell/parsing-text-with-powershell-2-3/" target="_blank">Parsing Text with PowerShell (2/3)</a>
 </td>
-      </tr>
-      <tr>
-          <td style="text-align: left"><input type="checkbox" name="checkbox" value="html"></td>
-          <td style="text-align: left">Able to perform pattern matching using the <code>switch</code> statement</td>
-          <td style="text-align: left"><a href="https://devblogs.microsoft.com/powershell/parsing-text-with-powershell-2-3/" target="_blank">Parsing Text with PowerShell (2/3)</a>
+			</tr>
+			<tr>
+					<td style="text-align: left"><input type="checkbox" name="checkbox" value="html"></td>
+					<td style="text-align: left">Able to perform pattern matching using the <code>switch</code> statement</td>
+					<td style="text-align: left"><a href="https://devblogs.microsoft.com/powershell/parsing-text-with-powershell-2-3/" target="_blank">Parsing Text with PowerShell (2/3)</a>
 </td>
-      </tr>
-      <tr>
-          <td style="text-align: left"><input type="checkbox" name="checkbox" value="html"></td>
-          <td style="text-align: left">Able to perform advanced regex operations using the <code>[regex]</code> class</td>
-          <td style="text-align: left"><a href="https://devblogs.microsoft.com/powershell/parsing-text-with-powershell-2-3/" target="_blank">Parsing Text with PowerShell (2/3)</a>
+			</tr>
+			<tr>
+					<td style="text-align: left"><input type="checkbox" name="checkbox" value="html"></td>
+					<td style="text-align: left">Able to perform advanced regex operations using the <code>[regex]</code> class</td>
+					<td style="text-align: left"><a href="https://devblogs.microsoft.com/powershell/parsing-text-with-powershell-2-3/" target="_blank">Parsing Text with PowerShell (2/3)</a>
 </td>
-      </tr>
-  </tbody>
+			</tr>
+	</tbody>
 </table>
 <h5 id="part-3-practical-application-creating-a-parser-using-switch">[Part 3] Practical Application: Creating a Parser Using <code>switch</code></h5>
 <table>
-  <thead>
-      <tr>
-          <th style="text-align: left">Check</th>
-          <th style="text-align: left">Item</th>
-          <th style="text-align: left">Link</th>
-      </tr>
-  </thead>
-  <tbody>
-      <tr>
-          <td style="text-align: left"><input type="checkbox" name="checkbox" value="html"></td>
-          <td style="text-align: left">Able to create a practical parser using the <code>switch</code> statement</td>
-          <td style="text-align: left"><a href="https://devblogs.microsoft.com/powershell/parsing-text-with-powershell-3-3/" target="_blank">Parsing Text with PowerShell (3/3)</a>
+	<thead>
+			<tr>
+					<th style="text-align: left">Check</th>
+					<th style="text-align: left">Item</th>
+					<th style="text-align: left">Link</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td style="text-align: left"><input type="checkbox" name="checkbox" value="html"></td>
+					<td style="text-align: left">Able to create a practical parser using the <code>switch</code> statement</td>
+					<td style="text-align: left"><a href="https://devblogs.microsoft.com/powershell/parsing-text-with-powershell-3-3/" target="_blank">Parsing Text with PowerShell (3/3)</a>
 </td>
-      </tr>
-  </tbody>
+			</tr>
+	</tbody>
 </table>
 <h3 id="step-3-creating-practical-scripts">Step 3: Creating Practical Scripts</h3>
 <table>
-  <thead>
-      <tr>
-          <th style="text-align: left">Check</th>
-          <th style="text-align: left">Item</th>
-          <th style="text-align: left">Link</th>
-      </tr>
-  </thead>
-  <tbody>
-      <tr>
-          <td style="text-align: left"><input type="checkbox" name="checkbox" value="html"></td>
-          <td style="text-align: left">Able to create simple functions</td>
-          <td style="text-align: left"><a href="https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_functions" target="_blank">About Functions</a>
+	<thead>
+			<tr>
+					<th style="text-align: left">Check</th>
+					<th style="text-align: left">Item</th>
+					<th style="text-align: left">Link</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td style="text-align: left"><input type="checkbox" name="checkbox" value="html"></td>
+					<td style="text-align: left">Able to create simple functions</td>
+					<td style="text-align: left"><a href="https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_functions" target="_blank">About Functions</a>
 </td>
-      </tr>
-      <tr>
-          <td style="text-align: left"><input type="checkbox" name="checkbox" value="html"></td>
-          <td style="text-align: left">Able to create function help (comment-based help)</td>
-          <td style="text-align: left"><a href="https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_comment_based_help" target="_blank">About Comment Based Help</a>
+			</tr>
+			<tr>
+					<td style="text-align: left"><input type="checkbox" name="checkbox" value="html"></td>
+					<td style="text-align: left">Able to create function help (comment-based help)</td>
+					<td style="text-align: left"><a href="https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_comment_based_help" target="_blank">About Comment Based Help</a>
 </td>
-      </tr>
-  </tbody>
+			</tr>
+	</tbody>
 </table>
 <h3 id="step-4-deepen-your-knowledge">Step 4: Deepen Your Knowledge</h3>
 <table>
-  <thead>
-      <tr>
-          <th style="text-align: left">Check</th>
-          <th style="text-align: left">Item</th>
-          <th style="text-align: left">Link</th>
-      </tr>
-  </thead>
-  <tbody>
-      <tr>
-          <td style="text-align: left"><input type="checkbox" name="checkbox" value="html"></td>
-          <td style="text-align: left">Understands modules, object manipulation, and error handling</td>
-          <td style="text-align: left"><a href="https://learn.microsoft.com/en-us/powershell/scripting/learn/more-powershell-learning" target="_blank">More PowerShell Learning Resources</a>
+	<thead>
+			<tr>
+					<th style="text-align: left">Check</th>
+					<th style="text-align: left">Item</th>
+					<th style="text-align: left">Link</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td style="text-align: left"><input type="checkbox" name="checkbox" value="html"></td>
+					<td style="text-align: left">Understands modules, object manipulation, and error handling</td>
+					<td style="text-align: left"><a href="https://learn.microsoft.com/en-us/powershell/scripting/learn/more-powershell-learning" target="_blank">More PowerShell Learning Resources</a>
 </td>
-      </tr>
-      <tr>
-          <td style="text-align: left"><input type="checkbox" name="checkbox" value="html"></td>
-          <td style="text-align: left">Able to test PowerShell using Pester</td>
-          <td style="text-align: left"><a href="https://learn.microsoft.com/en-us/shows/testing-powershell-with-pester/" target="_blank">Testing PowerShell with Pester</a>
+			</tr>
+			<tr>
+					<td style="text-align: left"><input type="checkbox" name="checkbox" value="html"></td>
+					<td style="text-align: left">Able to test PowerShell using Pester</td>
+					<td style="text-align: left"><a href="https://learn.microsoft.com/en-us/shows/testing-powershell-with-pester/" target="_blank">Testing PowerShell with Pester</a>
 </td>
-      </tr>
-  </tbody>
+			</tr>
+	</tbody>
 </table>
 <h2 id="terms">Terms</h2>
 <dl>
