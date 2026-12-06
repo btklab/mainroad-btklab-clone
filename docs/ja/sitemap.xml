@@ -6,636 +6,636 @@
     <lastmod>2025-06-28T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
-                hreflang="en-us"
-                href="https://btklab.github.io/en/archives/2025-06/"
-                />
-    <xhtml:link
-                rel="alternate"
                 hreflang="ja-jp"
                 href="https://btklab.github.io/ja/archives/2025-06/"
                 />
-  </url><url>
-    <loc>https://btklab.github.io/ja/archives/</loc>
-    <lastmod>2025-06-28T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en-us"
-                href="https://btklab.github.io/en/archives/"
+                href="https://btklab.github.io/en/archives/2025-06/"
                 />
+  </url><url>
+    <loc>https://btklab.github.io/ja/archives/</loc>
+    <lastmod>2026-12-06T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="ja-jp"
                 href="https://btklab.github.io/ja/archives/"
                 />
-  </url><url>
-    <loc>https://btklab.github.io/ja/</loc>
-    <lastmod>2026-02-08T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en-us"
-                href="https://btklab.github.io/en/"
+                href="https://btklab.github.io/en/archives/"
                 />
+  </url><url>
+    <loc>https://btklab.github.io/ja/</loc>
+    <lastmod>2026-12-06T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="ja-jp"
                 href="https://btklab.github.io/ja/"
                 />
-  </url><url>
-    <loc>https://btklab.github.io/ja/categories/</loc>
-    <lastmod>2025-06-28T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en-us"
-                href="https://btklab.github.io/en/categories/"
+                href="https://btklab.github.io/en/"
                 />
+  </url><url>
+    <loc>https://btklab.github.io/ja/categories/</loc>
+    <lastmod>2026-12-06T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="ja-jp"
                 href="https://btklab.github.io/ja/categories/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en-us"
+                href="https://btklab.github.io/en/categories/"
                 />
   </url><url>
     <loc>https://btklab.github.io/ja/solve-the-problem/launch-software_execute_git_bash_commands_on_windows/</loc>
     <lastmod>2025-06-28T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
-                hreflang="en-us"
-                href="https://btklab.github.io/en/solve-the-problem/launch-software_execute_git_bash_commands_on_windows/"
+                hreflang="ja-jp"
+                href="https://btklab.github.io/ja/solve-the-problem/launch-software_execute_git_bash_commands_on_windows/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="ja-jp"
-                href="https://btklab.github.io/ja/solve-the-problem/launch-software_execute_git_bash_commands_on_windows/"
+                hreflang="en-us"
+                href="https://btklab.github.io/en/solve-the-problem/launch-software_execute_git_bash_commands_on_windows/"
                 />
   </url><url>
     <loc>https://btklab.github.io/ja/tags/name/git/</loc>
     <lastmod>2025-06-28T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
-                hreflang="en-us"
-                href="https://btklab.github.io/en/tags/name/git/"
+                hreflang="ja-jp"
+                href="https://btklab.github.io/ja/tags/name/git/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="ja-jp"
-                href="https://btklab.github.io/ja/tags/name/git/"
+                hreflang="en-us"
+                href="https://btklab.github.io/en/tags/name/git/"
                 />
   </url><url>
     <loc>https://btklab.github.io/ja/tags/name/linux/</loc>
     <lastmod>2025-06-28T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
-                hreflang="en-us"
-                href="https://btklab.github.io/en/tags/name/linux/"
+                hreflang="ja-jp"
+                href="https://btklab.github.io/ja/tags/name/linux/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="ja-jp"
-                href="https://btklab.github.io/ja/tags/name/linux/"
+                hreflang="en-us"
+                href="https://btklab.github.io/en/tags/name/linux/"
                 />
   </url><url>
     <loc>https://btklab.github.io/ja/tags/name/powershell/</loc>
     <lastmod>2025-06-28T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
-                hreflang="en-us"
-                href="https://btklab.github.io/en/tags/name/powershell/"
+                hreflang="ja-jp"
+                href="https://btklab.github.io/ja/tags/name/powershell/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="ja-jp"
-                href="https://btklab.github.io/ja/tags/name/powershell/"
+                hreflang="en-us"
+                href="https://btklab.github.io/en/tags/name/powershell/"
                 />
   </url><url>
     <loc>https://btklab.github.io/ja/tags/name/pwsh-sketches/</loc>
     <lastmod>2025-06-28T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
-                hreflang="en-us"
-                href="https://btklab.github.io/en/tags/name/pwsh-sketches/"
-                />
-    <xhtml:link
-                rel="alternate"
                 hreflang="ja-jp"
                 href="https://btklab.github.io/ja/tags/name/pwsh-sketches/"
                 />
-  </url><url>
-    <loc>https://btklab.github.io/ja/tags/noun/software/</loc>
-    <lastmod>2025-06-28T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en-us"
-                href="https://btklab.github.io/en/tags/noun/software/"
+                href="https://btklab.github.io/en/tags/name/pwsh-sketches/"
                 />
+  </url><url>
+    <loc>https://btklab.github.io/ja/tags/noun/software/</loc>
+    <lastmod>2026-12-06T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="ja-jp"
                 href="https://btklab.github.io/ja/tags/noun/software/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en-us"
+                href="https://btklab.github.io/en/tags/noun/software/"
                 />
   </url><url>
     <loc>https://btklab.github.io/ja/categories/solve-the-problem/</loc>
     <lastmod>2025-06-28T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
-                hreflang="en-us"
-                href="https://btklab.github.io/en/categories/solve-the-problem/"
+                hreflang="ja-jp"
+                href="https://btklab.github.io/ja/categories/solve-the-problem/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="ja-jp"
-                href="https://btklab.github.io/ja/categories/solve-the-problem/"
+                hreflang="en-us"
+                href="https://btklab.github.io/en/categories/solve-the-problem/"
                 />
   </url><url>
     <loc>https://btklab.github.io/ja/solve-the-problem/</loc>
     <lastmod>2025-06-28T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
-                hreflang="en-us"
-                href="https://btklab.github.io/en/solve-the-problem/"
-                />
-    <xhtml:link
-                rel="alternate"
                 hreflang="ja-jp"
                 href="https://btklab.github.io/ja/solve-the-problem/"
                 />
-  </url><url>
-    <loc>https://btklab.github.io/ja/tags/</loc>
-    <lastmod>2025-06-28T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en-us"
-                href="https://btklab.github.io/en/tags/"
+                href="https://btklab.github.io/en/solve-the-problem/"
                 />
+  </url><url>
+    <loc>https://btklab.github.io/ja/tags/</loc>
+    <lastmod>2026-12-06T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="ja-jp"
                 href="https://btklab.github.io/ja/tags/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en-us"
+                href="https://btklab.github.io/en/tags/"
                 />
   </url><url>
     <loc>https://btklab.github.io/ja/tags/type/launcher/</loc>
     <lastmod>2025-06-28T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
-                hreflang="en-us"
-                href="https://btklab.github.io/en/tags/type/launcher/"
+                hreflang="ja-jp"
+                href="https://btklab.github.io/ja/tags/type/launcher/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="ja-jp"
-                href="https://btklab.github.io/ja/tags/type/launcher/"
+                hreflang="en-us"
+                href="https://btklab.github.io/en/tags/type/launcher/"
                 />
   </url><url>
     <loc>https://btklab.github.io/ja/tags/verb/launch/</loc>
     <lastmod>2025-06-28T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
-                hreflang="en-us"
-                href="https://btklab.github.io/en/tags/verb/launch/"
+                hreflang="ja-jp"
+                href="https://btklab.github.io/ja/tags/verb/launch/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="ja-jp"
-                href="https://btklab.github.io/ja/tags/verb/launch/"
+                hreflang="en-us"
+                href="https://btklab.github.io/en/tags/verb/launch/"
                 />
   </url><url>
     <loc>https://btklab.github.io/ja/archives/2025-04/</loc>
     <lastmod>2025-06-15T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
-                hreflang="en-us"
-                href="https://btklab.github.io/en/archives/2025-04/"
-                />
-    <xhtml:link
-                rel="alternate"
                 hreflang="ja-jp"
                 href="https://btklab.github.io/ja/archives/2025-04/"
                 />
-  </url><url>
-    <loc>https://btklab.github.io/ja/categories/getting-started/</loc>
-    <lastmod>2025-06-28T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en-us"
-                href="https://btklab.github.io/en/categories/getting-started/"
+                href="https://btklab.github.io/en/archives/2025-04/"
                 />
+  </url><url>
+    <loc>https://btklab.github.io/ja/categories/getting-started/</loc>
+    <lastmod>2026-12-06T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="ja-jp"
                 href="https://btklab.github.io/ja/categories/getting-started/"
                 />
-  </url><url>
-    <loc>https://btklab.github.io/ja/getting-started/</loc>
-    <lastmod>2025-06-28T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en-us"
-                href="https://btklab.github.io/en/getting-started/"
+                href="https://btklab.github.io/en/categories/getting-started/"
                 />
+  </url><url>
+    <loc>https://btklab.github.io/ja/getting-started/</loc>
+    <lastmod>2026-12-06T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="ja-jp"
                 href="https://btklab.github.io/ja/getting-started/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en-us"
+                href="https://btklab.github.io/en/getting-started/"
                 />
   </url><url>
     <loc>https://btklab.github.io/ja/getting-started/install-software_graphviz/</loc>
     <lastmod>2025-04-21T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
-                hreflang="en-us"
-                href="https://btklab.github.io/en/getting-started/install-software_graphviz/"
+                hreflang="ja-jp"
+                href="https://btklab.github.io/ja/getting-started/install-software_graphviz/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="ja-jp"
-                href="https://btklab.github.io/ja/getting-started/install-software_graphviz/"
+                hreflang="en-us"
+                href="https://btklab.github.io/en/getting-started/install-software_graphviz/"
                 />
   </url><url>
     <loc>https://btklab.github.io/ja/getting-started/install-software_plantuml/</loc>
     <lastmod>2025-04-21T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
-                hreflang="en-us"
-                href="https://btklab.github.io/en/getting-started/install-software_plantuml/"
+                hreflang="ja-jp"
+                href="https://btklab.github.io/ja/getting-started/install-software_plantuml/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="ja-jp"
-                href="https://btklab.github.io/ja/getting-started/install-software_plantuml/"
+                hreflang="en-us"
+                href="https://btklab.github.io/en/getting-started/install-software_plantuml/"
                 />
   </url><url>
     <loc>https://btklab.github.io/ja/tags/name/graphviz/</loc>
     <lastmod>2025-04-21T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
-                hreflang="en-us"
-                href="https://btklab.github.io/en/tags/name/graphviz/"
+                hreflang="ja-jp"
+                href="https://btklab.github.io/ja/tags/name/graphviz/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="ja-jp"
-                href="https://btklab.github.io/ja/tags/name/graphviz/"
+                hreflang="en-us"
+                href="https://btklab.github.io/en/tags/name/graphviz/"
                 />
   </url><url>
     <loc>https://btklab.github.io/ja/tags/name/plantuml/</loc>
     <lastmod>2025-04-21T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
-                hreflang="en-us"
-                href="https://btklab.github.io/en/tags/name/plantuml/"
-                />
-    <xhtml:link
-                rel="alternate"
                 hreflang="ja-jp"
                 href="https://btklab.github.io/ja/tags/name/plantuml/"
                 />
-  </url><url>
-    <loc>https://btklab.github.io/ja/tags/name/winget/</loc>
-    <lastmod>2025-06-28T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en-us"
-                href="https://btklab.github.io/en/tags/name/winget/"
+                href="https://btklab.github.io/en/tags/name/plantuml/"
                 />
+  </url><url>
+    <loc>https://btklab.github.io/ja/tags/name/winget/</loc>
+    <lastmod>2026-12-06T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="ja-jp"
                 href="https://btklab.github.io/ja/tags/name/winget/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en-us"
+                href="https://btklab.github.io/en/tags/name/winget/"
                 />
   </url><url>
     <loc>https://btklab.github.io/ja/tags/type/datavisualization/</loc>
     <lastmod>2025-04-21T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
-                hreflang="en-us"
-                href="https://btklab.github.io/en/tags/type/datavisualization/"
-                />
-    <xhtml:link
-                rel="alternate"
                 hreflang="ja-jp"
                 href="https://btklab.github.io/ja/tags/type/datavisualization/"
                 />
-  </url><url>
-    <loc>https://btklab.github.io/ja/tags/verb/install/</loc>
-    <lastmod>2025-06-28T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en-us"
-                href="https://btklab.github.io/en/tags/verb/install/"
+                href="https://btklab.github.io/en/tags/type/datavisualization/"
                 />
+  </url><url>
+    <loc>https://btklab.github.io/ja/tags/verb/install/</loc>
+    <lastmod>2026-12-06T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="ja-jp"
                 href="https://btklab.github.io/ja/tags/verb/install/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en-us"
+                href="https://btklab.github.io/en/tags/verb/install/"
                 />
   </url><url>
     <loc>https://btklab.github.io/ja/solve-the-problem/launch-software_run_anything_from_a_plain_text_link/</loc>
     <lastmod>2025-06-15T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
-                hreflang="en-us"
-                href="https://btklab.github.io/en/solve-the-problem/launch-software_run_anything_from_a_plain_text_link/"
-                />
-    <xhtml:link
-                rel="alternate"
                 hreflang="ja-jp"
                 href="https://btklab.github.io/ja/solve-the-problem/launch-software_run_anything_from_a_plain_text_link/"
                 />
-  </url><url>
-    <loc>https://btklab.github.io/ja/archives/2025-03/</loc>
-    <lastmod>2025-04-20T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en-us"
-                href="https://btklab.github.io/en/archives/2025-03/"
+                href="https://btklab.github.io/en/solve-the-problem/launch-software_run_anything_from_a_plain_text_link/"
                 />
+  </url><url>
+    <loc>https://btklab.github.io/ja/archives/2025-03/</loc>
+    <lastmod>2026-12-06T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="ja-jp"
                 href="https://btklab.github.io/ja/archives/2025-03/"
                 />
-  </url><url>
-    <loc>https://btklab.github.io/ja/getting-started/install-software-python/</loc>
-    <lastmod>2025-04-20T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en-us"
-                href="https://btklab.github.io/en/getting-started/install-software-python/"
+                href="https://btklab.github.io/en/archives/2025-03/"
                 />
+  </url><url>
+    <loc>https://btklab.github.io/ja/getting-started/install-software-python/</loc>
+    <lastmod>2026-12-06T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="ja-jp"
                 href="https://btklab.github.io/ja/getting-started/install-software-python/"
                 />
-  </url><url>
-    <loc>https://btklab.github.io/ja/tags/name/python/</loc>
-    <lastmod>2025-04-20T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en-us"
-                href="https://btklab.github.io/en/tags/name/python/"
+                href="https://btklab.github.io/en/getting-started/install-software-python/"
                 />
+  </url><url>
+    <loc>https://btklab.github.io/ja/tags/name/python/</loc>
+    <lastmod>2026-12-06T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="ja-jp"
                 href="https://btklab.github.io/ja/tags/name/python/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en-us"
+                href="https://btklab.github.io/en/tags/name/python/"
                 />
   </url><url>
     <loc>https://btklab.github.io/ja/getting-started/install-software-pwsh-sketches/</loc>
     <lastmod>2025-04-20T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
-                hreflang="en-us"
-                href="https://btklab.github.io/en/getting-started/install-software-pwsh-sketches/"
+                hreflang="ja-jp"
+                href="https://btklab.github.io/ja/getting-started/install-software-pwsh-sketches/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="ja-jp"
-                href="https://btklab.github.io/ja/getting-started/install-software-pwsh-sketches/"
+                hreflang="en-us"
+                href="https://btklab.github.io/en/getting-started/install-software-pwsh-sketches/"
                 />
   </url><url>
     <loc>https://btklab.github.io/ja/tags/name/github/</loc>
     <lastmod>2025-04-20T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
-                hreflang="en-us"
-                href="https://btklab.github.io/en/tags/name/github/"
+                hreflang="ja-jp"
+                href="https://btklab.github.io/ja/tags/name/github/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="ja-jp"
-                href="https://btklab.github.io/ja/tags/name/github/"
+                hreflang="en-us"
+                href="https://btklab.github.io/en/tags/name/github/"
                 />
   </url><url>
     <loc>https://btklab.github.io/ja/tags/noun/environment/</loc>
     <lastmod>2025-03-17T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
-                hreflang="en-us"
-                href="https://btklab.github.io/en/tags/noun/environment/"
+                hreflang="ja-jp"
+                href="https://btklab.github.io/ja/tags/noun/environment/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="ja-jp"
-                href="https://btklab.github.io/ja/tags/noun/environment/"
+                hreflang="en-us"
+                href="https://btklab.github.io/en/tags/noun/environment/"
                 />
   </url><url>
     <loc>https://btklab.github.io/ja/getting-started/think-environment-directory-structure/</loc>
     <lastmod>2025-03-17T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
-                hreflang="en-us"
-                href="https://btklab.github.io/en/getting-started/think-environment-directory-structure/"
+                hreflang="ja-jp"
+                href="https://btklab.github.io/ja/getting-started/think-environment-directory-structure/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="ja-jp"
-                href="https://btklab.github.io/ja/getting-started/think-environment-directory-structure/"
+                hreflang="en-us"
+                href="https://btklab.github.io/en/getting-started/think-environment-directory-structure/"
                 />
   </url><url>
     <loc>https://btklab.github.io/ja/tags/verb/think/</loc>
     <lastmod>2025-03-17T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
-                hreflang="en-us"
-                href="https://btklab.github.io/en/tags/verb/think/"
+                hreflang="ja-jp"
+                href="https://btklab.github.io/ja/tags/verb/think/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="ja-jp"
-                href="https://btklab.github.io/ja/tags/verb/think/"
+                hreflang="en-us"
+                href="https://btklab.github.io/en/tags/verb/think/"
                 />
   </url><url>
     <loc>https://btklab.github.io/ja/archives/2025-02/</loc>
     <lastmod>2025-06-28T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
-                hreflang="en-us"
-                href="https://btklab.github.io/en/archives/2025-02/"
+                hreflang="ja-jp"
+                href="https://btklab.github.io/ja/archives/2025-02/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="ja-jp"
-                href="https://btklab.github.io/ja/archives/2025-02/"
+                hreflang="en-us"
+                href="https://btklab.github.io/en/archives/2025-02/"
                 />
   </url><url>
     <loc>https://btklab.github.io/ja/getting-started/install-software-git/</loc>
     <lastmod>2025-06-28T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
-                hreflang="en-us"
-                href="https://btklab.github.io/en/getting-started/install-software-git/"
+                hreflang="ja-jp"
+                href="https://btklab.github.io/ja/getting-started/install-software-git/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="ja-jp"
-                href="https://btklab.github.io/ja/getting-started/install-software-git/"
+                hreflang="en-us"
+                href="https://btklab.github.io/en/getting-started/install-software-git/"
                 />
   </url><url>
     <loc>https://btklab.github.io/ja/getting-started/learn-software-powershell-basic/</loc>
     <lastmod>2025-06-07T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
-                hreflang="en-us"
-                href="https://btklab.github.io/en/getting-started/learn-software-powershell-basic/"
+                hreflang="ja-jp"
+                href="https://btklab.github.io/ja/getting-started/learn-software-powershell-basic/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="ja-jp"
-                href="https://btklab.github.io/ja/getting-started/learn-software-powershell-basic/"
+                hreflang="en-us"
+                href="https://btklab.github.io/en/getting-started/learn-software-powershell-basic/"
                 />
   </url><url>
     <loc>https://btklab.github.io/ja/tags/opt/basic/</loc>
     <lastmod>2025-06-07T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
-                hreflang="en-us"
-                href="https://btklab.github.io/en/tags/opt/basic/"
+                hreflang="ja-jp"
+                href="https://btklab.github.io/ja/tags/opt/basic/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="ja-jp"
-                href="https://btklab.github.io/ja/tags/opt/basic/"
+                hreflang="en-us"
+                href="https://btklab.github.io/en/tags/opt/basic/"
                 />
   </url><url>
     <loc>https://btklab.github.io/ja/tags/verb/learn/</loc>
     <lastmod>2025-06-07T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
-                hreflang="en-us"
-                href="https://btklab.github.io/en/tags/verb/learn/"
+                hreflang="ja-jp"
+                href="https://btklab.github.io/ja/tags/verb/learn/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="ja-jp"
-                href="https://btklab.github.io/ja/tags/verb/learn/"
+                hreflang="en-us"
+                href="https://btklab.github.io/en/tags/verb/learn/"
                 />
   </url><url>
     <loc>https://btklab.github.io/ja/getting-started/launch-software-powershell/</loc>
     <lastmod>2025-06-07T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
-                hreflang="en-us"
-                href="https://btklab.github.io/en/getting-started/launch-software-powershell/"
+                hreflang="ja-jp"
+                href="https://btklab.github.io/ja/getting-started/launch-software-powershell/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="ja-jp"
-                href="https://btklab.github.io/ja/getting-started/launch-software-powershell/"
+                hreflang="en-us"
+                href="https://btklab.github.io/en/getting-started/launch-software-powershell/"
                 />
   </url><url>
     <loc>https://btklab.github.io/ja/getting-started/install-software-windowsterminal/</loc>
     <lastmod>2025-04-20T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
-                hreflang="en-us"
-                href="https://btklab.github.io/en/getting-started/install-software-windowsterminal/"
+                hreflang="ja-jp"
+                href="https://btklab.github.io/ja/getting-started/install-software-windowsterminal/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="ja-jp"
-                href="https://btklab.github.io/ja/getting-started/install-software-windowsterminal/"
+                hreflang="en-us"
+                href="https://btklab.github.io/en/getting-started/install-software-windowsterminal/"
                 />
   </url><url>
     <loc>https://btklab.github.io/ja/tags/name/windows-terminal/</loc>
     <lastmod>2025-04-20T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
-                hreflang="en-us"
-                href="https://btklab.github.io/en/tags/name/windows-terminal/"
+                hreflang="ja-jp"
+                href="https://btklab.github.io/ja/tags/name/windows-terminal/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="ja-jp"
-                href="https://btklab.github.io/ja/tags/name/windows-terminal/"
+                hreflang="en-us"
+                href="https://btklab.github.io/en/tags/name/windows-terminal/"
                 />
   </url><url>
     <loc>https://btklab.github.io/ja/getting-started/learn-software-excel-basic/</loc>
     <lastmod>2025-03-08T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
-                hreflang="en-us"
-                href="https://btklab.github.io/en/getting-started/learn-software-excel-basic/"
+                hreflang="ja-jp"
+                href="https://btklab.github.io/ja/getting-started/learn-software-excel-basic/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="ja-jp"
-                href="https://btklab.github.io/ja/getting-started/learn-software-excel-basic/"
+                hreflang="en-us"
+                href="https://btklab.github.io/en/getting-started/learn-software-excel-basic/"
                 />
   </url><url>
     <loc>https://btklab.github.io/ja/tags/name/excel/</loc>
     <lastmod>2025-03-08T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
-                hreflang="en-us"
-                href="https://btklab.github.io/en/tags/name/excel/"
-                />
-    <xhtml:link
-                rel="alternate"
                 hreflang="ja-jp"
                 href="https://btklab.github.io/ja/tags/name/excel/"
                 />
-  </url><url>
-    <loc>https://btklab.github.io/ja/about/</loc>
-    <lastmod>2026-02-08T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en-us"
-                href="https://btklab.github.io/en/about/"
+                href="https://btklab.github.io/en/tags/name/excel/"
                 />
+  </url><url>
+    <loc>https://btklab.github.io/ja/about/</loc>
+    <lastmod>2026-12-06T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="ja-jp"
                 href="https://btklab.github.io/ja/about/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en-us"
+                href="https://btklab.github.io/en/about/"
                 />
   </url><url>
     <loc>https://btklab.github.io/ja/getting-started/install-software-powershell/</loc>
     <lastmod>2025-04-19T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
-                hreflang="en-us"
-                href="https://btklab.github.io/en/getting-started/install-software-powershell/"
+                hreflang="ja-jp"
+                href="https://btklab.github.io/ja/getting-started/install-software-powershell/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="ja-jp"
-                href="https://btklab.github.io/ja/getting-started/install-software-powershell/"
+                hreflang="en-us"
+                href="https://btklab.github.io/en/getting-started/install-software-powershell/"
                 />
   </url><url>
     <loc>https://btklab.github.io/ja/getting-started/install-software-winget/</loc>
     <lastmod>2025-04-19T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
-                hreflang="en-us"
-                href="https://btklab.github.io/en/getting-started/install-software-winget/"
+                hreflang="ja-jp"
+                href="https://btklab.github.io/ja/getting-started/install-software-winget/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="ja-jp"
-                href="https://btklab.github.io/ja/getting-started/install-software-winget/"
+                hreflang="en-us"
+                href="https://btklab.github.io/en/getting-started/install-software-winget/"
                 />
   </url><url>
     <loc>https://btklab.github.io/ja/contact/</loc>
     <lastmod>2025-02-02T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
-                hreflang="en-us"
-                href="https://btklab.github.io/en/contact/"
+                hreflang="ja-jp"
+                href="https://btklab.github.io/ja/contact/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="ja-jp"
-                href="https://btklab.github.io/ja/contact/"
+                hreflang="en-us"
+                href="https://btklab.github.io/en/contact/"
                 />
   </url><url>
     <loc>https://btklab.github.io/ja/random-thoughts/</loc>
     <xhtml:link
                 rel="alternate"
-                hreflang="en-us"
-                href="https://btklab.github.io/en/random-thoughts/"
+                hreflang="ja-jp"
+                href="https://btklab.github.io/ja/random-thoughts/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="ja-jp"
-                href="https://btklab.github.io/ja/random-thoughts/"
+                hreflang="en-us"
+                href="https://btklab.github.io/en/random-thoughts/"
                 />
   </url>
 </urlset>

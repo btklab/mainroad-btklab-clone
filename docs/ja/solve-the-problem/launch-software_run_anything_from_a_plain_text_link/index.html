@@ -7,24 +7,24 @@
 	<script>(function(d,e){d[e]=d[e].replace("no-js","js");})(document.documentElement,"className");</script>
 	<meta name="description" content="テキストファイルに書かれたリンクからアプリケーションを起動する。">
 		<meta property="og:url" content="https://btklab.github.io/ja/solve-the-problem/launch-software_run_anything_from_a_plain_text_link/">
-  <meta property="og:site_name" content="BtkLab&#39;s PowerShell Notes">
-  <meta property="og:title" content="Launch-Software &#34;プレーンテキストリンクを用いた汎用ランチャーの実装&#34;">
-  <meta property="og:description" content="テキストファイルに書かれたリンクからアプリケーションを起動する。">
-  <meta property="og:locale" content="ja_jp">
-  <meta property="og:type" content="article">
-    <meta property="article:section" content="solve-the-problem">
-    <meta property="article:published_time" content="2025-04-19T00:00:00+00:00">
-    <meta property="article:modified_time" content="2025-06-15T00:00:00+00:00">
-    <meta property="article:tag" content="Noun/Software">
-    <meta property="article:tag" content="Name/PowerShell">
-    <meta property="article:tag" content="Name/Pwsh-Sketches">
-    <meta property="article:tag" content="Verb/Launch">
-    <meta property="article:tag" content="Type/Launcher">
+	<meta property="og:site_name" content="BtkLab&#39;s PowerShell Notes">
+	<meta property="og:title" content="Launch-Software &#34;プレーンテキストリンクを用いた汎用ランチャーの実装&#34;">
+	<meta property="og:description" content="テキストファイルに書かれたリンクからアプリケーションを起動する。">
+	<meta property="og:locale" content="ja_jp">
+	<meta property="og:type" content="article">
+		<meta property="article:section" content="solve-the-problem">
+		<meta property="article:published_time" content="2025-04-19T00:00:00+00:00">
+		<meta property="article:modified_time" content="2025-06-15T00:00:00+00:00">
+		<meta property="article:tag" content="Noun/Software">
+		<meta property="article:tag" content="Name/PowerShell">
+		<meta property="article:tag" content="Name/Pwsh-Sketches">
+		<meta property="article:tag" content="Verb/Launch">
+		<meta property="article:tag" content="Type/Launcher">
 
 		
-  <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="Launch-Software &#34;プレーンテキストリンクを用いた汎用ランチャーの実装&#34;">
-  <meta name="twitter:description" content="テキストファイルに書かれたリンクからアプリケーションを起動する。">
+	<meta name="twitter:card" content="summary">
+	<meta name="twitter:title" content="Launch-Software &#34;プレーンテキストリンクを用いた汎用ランチャーの実装&#34;">
+	<meta name="twitter:description" content="テキストファイルに書かれたリンクからアプリケーションを起動する。">
 
 	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 	<link rel="dns-prefetch" href="//fonts.googleapis.com">
@@ -187,80 +187,80 @@
 Windowsのショートカットファイル（<code>.lnk</code>）について：</p>
 <p><strong>利点・便利な点</strong></p>
 <table>
-  <thead>
-      <tr>
-          <th style="text-align: left">分類</th>
-          <th style="text-align: left">利点</th>
-          <th style="text-align: left">対応方針</th>
-      </tr>
-  </thead>
-  <tbody>
-      <tr>
-          <td style="text-align: left"><strong>起動と配置</strong></td>
-          <td style="text-align: left">・素早くアプリやファイルを起動できる<br>・好きな場所に配置可能<br>・カレントディレクトリから移動せずに起動可能</td>
-          <td style="text-align: left">現行の利点を活かしつつ、テキストファイル管理との連携で即時実行を維持する</td>
-      </tr>
-  </tbody>
+	<thead>
+			<tr>
+					<th style="text-align: left">分類</th>
+					<th style="text-align: left">利点</th>
+					<th style="text-align: left">対応方針</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td style="text-align: left"><strong>起動と配置</strong></td>
+					<td style="text-align: left">・素早くアプリやファイルを起動できる<br>・好きな場所に配置可能<br>・カレントディレクトリから移動せずに起動可能</td>
+					<td style="text-align: left">現行の利点を活かしつつ、テキストファイル管理との連携で即時実行を維持する</td>
+			</tr>
+	</tbody>
 </table>
 <p><strong>不満・問題点</strong></p>
 <table>
-  <thead>
-      <tr>
-          <th style="text-align: left">分類</th>
-          <th style="text-align: left">不満・問題点</th>
-          <th style="text-align: left">対応方針</th>
-      </tr>
-  </thead>
-  <tbody>
-      <tr>
-          <td style="text-align: left"><strong>作成の手間</strong></td>
-          <td style="text-align: left"><code>.lnk</code>ファイルの作成が手間</td>
-          <td style="text-align: left">テキストファイル形式に移行し、リンク作成の簡素化を図る</td>
-      </tr>
-      <tr>
-          <td style="text-align: left"><strong>複数リンクの管理</strong></td>
-          <td style="text-align: left">1つのショートカットファイルに複数リンクを登録できず、一度に複数リンクを起動できない</td>
-          <td style="text-align: left">テキストファイルに複数リンクを記述し、一括起動が可能な仕組みを導入する</td>
-      </tr>
-      <tr>
-          <td style="text-align: left"><strong>バージョン管理</strong></td>
-          <td style="text-align: left">バイナリ形式のため、Gitでの差分管理が困難</td>
-          <td style="text-align: left">テキストベースの管理に切り替え、Gitなどのバージョン管理システムでの差分把握や共有を容易にする</td>
-      </tr>
-      <tr>
-          <td style="text-align: left"><strong>環境依存性</strong></td>
-          <td style="text-align: left"><code>.lnk</code>ファイルはWindows OSに依存する</td>
-          <td style="text-align: left">テキストファイル形式に移行し、OSに依存しないリンク管理を実現する</td>
-      </tr>
-  </tbody>
+	<thead>
+			<tr>
+					<th style="text-align: left">分類</th>
+					<th style="text-align: left">不満・問題点</th>
+					<th style="text-align: left">対応方針</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td style="text-align: left"><strong>作成の手間</strong></td>
+					<td style="text-align: left"><code>.lnk</code>ファイルの作成が手間</td>
+					<td style="text-align: left">テキストファイル形式に移行し、リンク作成の簡素化を図る</td>
+			</tr>
+			<tr>
+					<td style="text-align: left"><strong>複数リンクの管理</strong></td>
+					<td style="text-align: left">1つのショートカットファイルに複数リンクを登録できず、一度に複数リンクを起動できない</td>
+					<td style="text-align: left">テキストファイルに複数リンクを記述し、一括起動が可能な仕組みを導入する</td>
+			</tr>
+			<tr>
+					<td style="text-align: left"><strong>バージョン管理</strong></td>
+					<td style="text-align: left">バイナリ形式のため、Gitでの差分管理が困難</td>
+					<td style="text-align: left">テキストベースの管理に切り替え、Gitなどのバージョン管理システムでの差分把握や共有を容易にする</td>
+			</tr>
+			<tr>
+					<td style="text-align: left"><strong>環境依存性</strong></td>
+					<td style="text-align: left"><code>.lnk</code>ファイルはWindows OSに依存する</td>
+					<td style="text-align: left">テキストファイル形式に移行し、OSに依存しないリンク管理を実現する</td>
+			</tr>
+	</tbody>
 </table>
 <h3 id="devising-a-plan">2. 計画をたてる</h3>
 <p>以下に、テキストファイルでリンクを管理・実行するためのスクリプトの実装方針を示す：</p>
 <table>
-  <thead>
-      <tr>
-          <th style="text-align: left">課題　</th>
-          <th style="text-align: left">対策計画　</th>
-      </tr>
-  </thead>
-  <tbody>
-      <tr>
-          <td style="text-align: left"><strong>起動の迅速さと利便性の維持</strong></td>
-          <td style="text-align: left">ショートカットファイルの利点を保持し、カレントディレクトリから移動せずにアプリやファイルを起動可能な仕組みを構築する</td>
-      </tr>
-      <tr>
-          <td style="text-align: left"><strong>テキストファイル形式の採用</strong></td>
-          <td style="text-align: left">バイナリ形式ではなくテキストファイルでリンク情報を管理し、Gitでの差分管理やバージョン管理を容易にする</td>
-      </tr>
-      <tr>
-          <td style="text-align: left"><strong>複数リンクの一括管理</strong></td>
-          <td style="text-align: left">1つのテキストファイルに複数のリンクを記載し、必要に応じてまとめて起動できる仕組みを提供する</td>
-      </tr>
-      <tr>
-          <td style="text-align: left"><strong>環境依存性の排除と移植性の向上</strong></td>
-          <td style="text-align: left">OS依存のショートカットから脱却し、クロスプラットフォームで運用できるテキストベースのリンク管理を実現する</td>
-      </tr>
-  </tbody>
+	<thead>
+			<tr>
+					<th style="text-align: left">課題　</th>
+					<th style="text-align: left">対策計画　</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td style="text-align: left"><strong>起動の迅速さと利便性の維持</strong></td>
+					<td style="text-align: left">ショートカットファイルの利点を保持し、カレントディレクトリから移動せずにアプリやファイルを起動可能な仕組みを構築する</td>
+			</tr>
+			<tr>
+					<td style="text-align: left"><strong>テキストファイル形式の採用</strong></td>
+					<td style="text-align: left">バイナリ形式ではなくテキストファイルでリンク情報を管理し、Gitでの差分管理やバージョン管理を容易にする</td>
+			</tr>
+			<tr>
+					<td style="text-align: left"><strong>複数リンクの一括管理</strong></td>
+					<td style="text-align: left">1つのテキストファイルに複数のリンクを記載し、必要に応じてまとめて起動できる仕組みを提供する</td>
+			</tr>
+			<tr>
+					<td style="text-align: left"><strong>環境依存性の排除と移植性の向上</strong></td>
+					<td style="text-align: left">OS依存のショートカットから脱却し、クロスプラットフォームで運用できるテキストベースのリンク管理を実現する</td>
+			</tr>
+	</tbody>
 </table>
 <h3 id="carrying-out-the-plan">3. 計画を実行する</h3>
 <h4 id="installation">インストール</h4>
@@ -316,35 +316,35 @@ Windowsのショートカットファイル（<code>.lnk</code>）について�
 <p>これらの課題はおおよそ満たされ、<a href="https://github.com/btklab/pwsh-sketches/blob/main/src/Invoke-Link_function.ps1" target="_blank">Invoke-Link</a>
 コマンドは現在、ぼくの使用頻度の高いコマンドの一つとなっている。</p>
 <table>
-  <thead>
-      <tr>
-          <th style="text-align: left">課題　</th>
-          <th style="text-align: left">結果　</th>
-          <th style="text-align: left">評価</th>
-      </tr>
-  </thead>
-  <tbody>
-      <tr>
-          <td style="text-align: left"><strong>起動の迅速さと利便性の維持</strong></td>
-          <td style="text-align: left">カレントディレクトリから移動せずにアプリやファイルを起動可能</td>
-          <td style="text-align: left">✅</td>
-      </tr>
-      <tr>
-          <td style="text-align: left"><strong>テキストファイル形式の採用</strong></td>
-          <td style="text-align: left">テキストファイルでリンク情報を管理し、Gitでのバージョン管理が可能</td>
-          <td style="text-align: left">✅</td>
-      </tr>
-      <tr>
-          <td style="text-align: left"><strong>複数リンクの一括管理</strong></td>
-          <td style="text-align: left">1つのテキストファイルに複数のリンクを記載し、必要に応じて一括で起動可能</td>
-          <td style="text-align: left">✅</td>
-      </tr>
-      <tr>
-          <td style="text-align: left"><strong>環境依存性の排除と移植性の向上</strong></td>
-          <td style="text-align: left">テキストファイルとPowerShellの組み合わせでクロスプラットフォーム化</td>
-          <td style="text-align: left">✅</td>
-      </tr>
-  </tbody>
+	<thead>
+			<tr>
+					<th style="text-align: left">課題　</th>
+					<th style="text-align: left">結果　</th>
+					<th style="text-align: left">評価</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td style="text-align: left"><strong>起動の迅速さと利便性の維持</strong></td>
+					<td style="text-align: left">カレントディレクトリから移動せずにアプリやファイルを起動可能</td>
+					<td style="text-align: left">✅</td>
+			</tr>
+			<tr>
+					<td style="text-align: left"><strong>テキストファイル形式の採用</strong></td>
+					<td style="text-align: left">テキストファイルでリンク情報を管理し、Gitでのバージョン管理が可能</td>
+					<td style="text-align: left">✅</td>
+			</tr>
+			<tr>
+					<td style="text-align: left"><strong>複数リンクの一括管理</strong></td>
+					<td style="text-align: left">1つのテキストファイルに複数のリンクを記載し、必要に応じて一括で起動可能</td>
+					<td style="text-align: left">✅</td>
+			</tr>
+			<tr>
+					<td style="text-align: left"><strong>環境依存性の排除と移植性の向上</strong></td>
+					<td style="text-align: left">テキストファイルとPowerShellの組み合わせでクロスプラットフォーム化</td>
+					<td style="text-align: left">✅</td>
+			</tr>
+	</tbody>
 </table>
 <h4 id="リンクファイルの配置について">リンクファイルの配置について</h4>
 <p>では具体的に、ぼくの環境でのリンクファイルの管理方法を紹介しよう。

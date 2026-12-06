@@ -7,23 +7,23 @@
 	<script>(function(d,e){d[e]=d[e].replace("no-js","js");})(document.documentElement,"className");</script>
 	<meta name="description" content="「シェル（コマンドラインインターフェイス）」の基本操作を習得する。">
 		<meta property="og:url" content="https://btklab.github.io/ja/getting-started/learn-software-powershell-basic/">
-  <meta property="og:site_name" content="BtkLab&#39;s PowerShell Notes">
-  <meta property="og:title" content="Learn-Software &#34;PowerShell&#34; -Basic">
-  <meta property="og:description" content="「シェル（コマンドラインインターフェイス）」の基本操作を習得する。">
-  <meta property="og:locale" content="ja_jp">
-  <meta property="og:type" content="article">
-    <meta property="article:section" content="getting-started">
-    <meta property="article:published_time" content="2025-02-16T00:00:00+00:00">
-    <meta property="article:modified_time" content="2025-06-07T00:00:00+00:00">
-    <meta property="article:tag" content="Verb/Learn">
-    <meta property="article:tag" content="Noun/Software">
-    <meta property="article:tag" content="Name/PowerShell">
-    <meta property="article:tag" content="Opt/Basic">
+	<meta property="og:site_name" content="BtkLab&#39;s PowerShell Notes">
+	<meta property="og:title" content="Learn-Software &#34;PowerShell&#34; -Basic">
+	<meta property="og:description" content="「シェル（コマンドラインインターフェイス）」の基本操作を習得する。">
+	<meta property="og:locale" content="ja_jp">
+	<meta property="og:type" content="article">
+		<meta property="article:section" content="getting-started">
+		<meta property="article:published_time" content="2025-02-16T00:00:00+00:00">
+		<meta property="article:modified_time" content="2025-06-07T00:00:00+00:00">
+		<meta property="article:tag" content="Verb/Learn">
+		<meta property="article:tag" content="Noun/Software">
+		<meta property="article:tag" content="Name/PowerShell">
+		<meta property="article:tag" content="Opt/Basic">
 
 		
-  <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="Learn-Software &#34;PowerShell&#34; -Basic">
-  <meta name="twitter:description" content="「シェル（コマンドラインインターフェイス）」の基本操作を習得する。">
+	<meta name="twitter:card" content="summary">
+	<meta name="twitter:title" content="Learn-Software &#34;PowerShell&#34; -Basic">
+	<meta name="twitter:description" content="「シェル（コマンドラインインターフェイス）」の基本操作を習得する。">
 
 	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 	<link rel="dns-prefetch" href="//fonts.googleapis.com">
@@ -359,28 +359,28 @@
 </span></span></code></pre></div><h2 id="everyday-operation">日常的なコマンド操作</h2>
 <p>ぼくにとっての日常的なコンピュータ操作とは、ファイルとディレクトリ（フォルダ）の操作である。その流れと対応するコマンドを以下に示す。同じことは、CLI（コマンドラインインターフェース）を用いずとも、エクスプローラとマウスクリックによる視覚的な操作でもできる。</p>
 <table>
-  <thead>
-      <tr>
-          <th style="text-align: left">操作</th>
-          <th style="text-align: left">コマンド（短縮名）</th>
-      </tr>
-  </thead>
-  <tbody>
-      <tr>
-          <td style="text-align: left">1. ディレクトリを移動する</td>
-          <td style="text-align: left"><a href="#cd">cd</a>
+	<thead>
+			<tr>
+					<th style="text-align: left">操作</th>
+					<th style="text-align: left">コマンド（短縮名）</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td style="text-align: left">1. ディレクトリを移動する</td>
+					<td style="text-align: left"><a href="#cd">cd</a>
 , <a href="#pushd">pushd</a>
 , <a href="#popd">popd</a>
 </td>
-      </tr>
-      <tr>
-          <td style="text-align: left">2. ディレクトリ内のファイルを一覧表示する</td>
-          <td style="text-align: left"><a href="#ls">ls</a>
+			</tr>
+			<tr>
+					<td style="text-align: left">2. ディレクトリ内のファイルを一覧表示する</td>
+					<td style="text-align: left"><a href="#ls">ls</a>
 </td>
-      </tr>
-      <tr>
-          <td style="text-align: left">3. ファイルのオープン・作成・移動・コピー・削除・名前変更</td>
-          <td style="text-align: left"><a href="#ii">ii</a>
+			</tr>
+			<tr>
+					<td style="text-align: left">3. ファイルのオープン・作成・移動・コピー・削除・名前変更</td>
+					<td style="text-align: left"><a href="#ii">ii</a>
 , <a href="#mkdir">mkdir</a>
 , <a href="#ni">ni</a>
 , <a href="#mv">mv</a>
@@ -388,47 +388,47 @@
 , <a href="#rm">rm</a>
 , <a href="#ren">ren</a>
 </td>
-      </tr>
-      <tr>
-          <td style="text-align: left">4. ファイルを編集し、保存して閉じる</td>
-          <td style="text-align: left">アプリで編集・保存</td>
-      </tr>
-  </tbody>
+			</tr>
+			<tr>
+					<td style="text-align: left">4. ファイルを編集し、保存して閉じる</td>
+					<td style="text-align: left">アプリで編集・保存</td>
+			</tr>
+	</tbody>
 </table>
 <p>実際の操作例。エイリアスやTAB補完、コマンド履歴呼び出し等を用いて入力作業を省力化している：</p>
 <table>
-  <thead>
-      <tr>
-          <th style="text-align: left">操作</th>
-          <th style="text-align: left">コマンド</th>
-      </tr>
-  </thead>
-  <tbody>
-      <tr>
-          <td style="text-align: left">1. ディレクトリ内のファイルを一覧表示する<br />（ → 結果、めあてのファイルがなかったとする😢）</td>
-          <td style="text-align: left"><code>ls path/to/the/directory</code></td>
-      </tr>
-      <tr>
-          <td style="text-align: left">2. 別のディレクトリ内のファイルを一覧表示する<br />（ → めあてのファイルを見つけたとする🙄）</td>
-          <td style="text-align: left"><code>ls path/to/the/another/directory</code></td>
-      </tr>
-      <tr>
-          <td style="text-align: left">3. ディレクトリを移動する</td>
-          <td style="text-align: left"><code>pushd path/to/the/another/directory</code> <br />or<br /> <code>cd path/to/the/another/directory</code></td>
-      </tr>
-      <tr>
-          <td style="text-align: left">4. めあてのファイルを開く</td>
-          <td style="text-align: left"><code>ii file.xlsx</code></td>
-      </tr>
-      <tr>
-          <td style="text-align: left">5. ファイルを編集し、保存して閉じる</td>
-          <td style="text-align: left">アプリで編集・保存</td>
-      </tr>
-      <tr>
-          <td style="text-align: left">6. もと居たディレクトリに戻る</td>
-          <td style="text-align: left"><code>popd</code> <br />or<br /> <code>cd -</code></td>
-      </tr>
-  </tbody>
+	<thead>
+			<tr>
+					<th style="text-align: left">操作</th>
+					<th style="text-align: left">コマンド</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td style="text-align: left">1. ディレクトリ内のファイルを一覧表示する<br />（ → 結果、めあてのファイルがなかったとする😢）</td>
+					<td style="text-align: left"><code>ls path/to/the/directory</code></td>
+			</tr>
+			<tr>
+					<td style="text-align: left">2. 別のディレクトリ内のファイルを一覧表示する<br />（ → めあてのファイルを見つけたとする🙄）</td>
+					<td style="text-align: left"><code>ls path/to/the/another/directory</code></td>
+			</tr>
+			<tr>
+					<td style="text-align: left">3. ディレクトリを移動する</td>
+					<td style="text-align: left"><code>pushd path/to/the/another/directory</code> <br />or<br /> <code>cd path/to/the/another/directory</code></td>
+			</tr>
+			<tr>
+					<td style="text-align: left">4. めあてのファイルを開く</td>
+					<td style="text-align: left"><code>ii file.xlsx</code></td>
+			</tr>
+			<tr>
+					<td style="text-align: left">5. ファイルを編集し、保存して閉じる</td>
+					<td style="text-align: left">アプリで編集・保存</td>
+			</tr>
+			<tr>
+					<td style="text-align: left">6. もと居たディレクトリに戻る</td>
+					<td style="text-align: left"><code>popd</code> <br />or<br /> <code>cd -</code></td>
+			</tr>
+	</tbody>
 </table>
 <p>以下、コマンドを個別に説明する。より詳しい情報は<code>man &lt;command&gt; -Online</code>参照。
 とくにコマンド <a href="#ii">ii</a>
@@ -437,112 +437,112 @@
 <a href="#ii">ii</a>
 コマンドに慣れてきたら、よく使うフォルダやファイルは<strong>カレントディレクトリから移動することなく</strong>操作できるようになる：</p>
 <table>
-  <thead>
-      <tr>
-          <th style="text-align: left">操作</th>
-          <th style="text-align: left">コマンド</th>
-      </tr>
-  </thead>
-  <tbody>
-      <tr>
-          <td style="text-align: left">1. めあてのファイル（またはディレクトリ）を開く</td>
-          <td style="text-align: left"><code>ii path/to/file.xlsx</code></td>
-      </tr>
-      <tr>
-          <td style="text-align: left">2. ファイルを編集し、保存して閉じる</td>
-          <td style="text-align: left">アプリで編集・保存</td>
-      </tr>
-  </tbody>
+	<thead>
+			<tr>
+					<th style="text-align: left">操作</th>
+					<th style="text-align: left">コマンド</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td style="text-align: left">1. めあてのファイル（またはディレクトリ）を開く</td>
+					<td style="text-align: left"><code>ii path/to/file.xlsx</code></td>
+			</tr>
+			<tr>
+					<td style="text-align: left">2. ファイルを編集し、保存して閉じる</td>
+					<td style="text-align: left">アプリで編集・保存</td>
+			</tr>
+	</tbody>
 </table>
 <h3 id="ls">ls (Get-ChildItem)</h3>
 <p><strong>Synopsis</strong>: 現在いるディレクトリ（カレントディレクトリ）にあるファイルとフォルダをリストする。</p>
 <table>
-  <thead>
-      <tr>
-          <th style="text-align: left">Param</th>
-          <th style="text-align: left">Command</th>
-          <th style="text-align: left">Note</th>
-      </tr>
-  </thead>
-  <tbody>
-      <tr>
-          <td style="text-align: left"><strong>Help</strong></td>
-          <td style="text-align: left"><a href="https://learn.microsoft.com/ja-jp/powershell/module/microsoft.powershell.management/get-childitem" target="_blank"><code>man ls -Online</code></a>
+	<thead>
+			<tr>
+					<th style="text-align: left">Param</th>
+					<th style="text-align: left">Command</th>
+					<th style="text-align: left">Note</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td style="text-align: left"><strong>Help</strong></td>
+					<td style="text-align: left"><a href="https://learn.microsoft.com/ja-jp/powershell/module/microsoft.powershell.management/get-childitem" target="_blank"><code>man ls -Online</code></a>
 </td>
-          <td style="text-align: left"></td>
-      </tr>
-      <tr>
-          <td style="text-align: left"><strong>Example</strong></td>
-          <td style="text-align: left"><code>ls</code></td>
-          <td style="text-align: left">カレントディレクトリのファイルとフォルダ情報をリスト。</td>
-      </tr>
-      <tr>
-          <td style="text-align: left"><strong>Example</strong></td>
-          <td style="text-align: left"><code>ls -Name</code></td>
-          <td style="text-align: left">カレントディレクトリのファイル名とフォルダ名のみ表示。</td>
-      </tr>
-      <tr>
-          <td style="text-align: left"><strong>Example</strong></td>
-          <td style="text-align: left"><code>ls *.txt</code></td>
-          <td style="text-align: left">名前が「<code>*.txt</code>」であるファイルをリスト。</td>
-      </tr>
-      <tr>
-          <td style="text-align: left"><strong>Example</strong></td>
-          <td style="text-align: left"><code>ls *.txt -Recurse</code></td>
-          <td style="text-align: left">名前が「<code>*.txt</code>」であるファイルをリスト。サブディレクトリも再帰的に検索。</td>
-      </tr>
-      <tr>
-          <td style="text-align: left"><strong>Example</strong></td>
-          <td style="text-align: left">Get-ChildItem | Select-Object -ExpandProperty FullName</td>
-          <td style="text-align: left">カレントディレクトリのファイルとディレクトリのフルパスを文字列として取得。</td>
-      </tr>
-  </tbody>
+					<td style="text-align: left"></td>
+			</tr>
+			<tr>
+					<td style="text-align: left"><strong>Example</strong></td>
+					<td style="text-align: left"><code>ls</code></td>
+					<td style="text-align: left">カレントディレクトリのファイルとフォルダ情報をリスト。</td>
+			</tr>
+			<tr>
+					<td style="text-align: left"><strong>Example</strong></td>
+					<td style="text-align: left"><code>ls -Name</code></td>
+					<td style="text-align: left">カレントディレクトリのファイル名とフォルダ名のみ表示。</td>
+			</tr>
+			<tr>
+					<td style="text-align: left"><strong>Example</strong></td>
+					<td style="text-align: left"><code>ls *.txt</code></td>
+					<td style="text-align: left">名前が「<code>*.txt</code>」であるファイルをリスト。</td>
+			</tr>
+			<tr>
+					<td style="text-align: left"><strong>Example</strong></td>
+					<td style="text-align: left"><code>ls *.txt -Recurse</code></td>
+					<td style="text-align: left">名前が「<code>*.txt</code>」であるファイルをリスト。サブディレクトリも再帰的に検索。</td>
+			</tr>
+			<tr>
+					<td style="text-align: left"><strong>Example</strong></td>
+					<td style="text-align: left">Get-ChildItem | Select-Object -ExpandProperty FullName</td>
+					<td style="text-align: left">カレントディレクトリのファイルとディレクトリのフルパスを文字列として取得。</td>
+			</tr>
+	</tbody>
 </table>
 <p>→ <a href="#everyday-operation">戻る</a>
 ：日常的なコマンド操作表</p>
 <h3 id="cd">cd (Set-Location)</h3>
 <p><strong>Synopsis</strong>: 指定したディレクトリに移動する。</p>
 <table>
-  <thead>
-      <tr>
-          <th style="text-align: left">Param</th>
-          <th style="text-align: left">Command</th>
-          <th style="text-align: left">Note</th>
-      </tr>
-  </thead>
-  <tbody>
-      <tr>
-          <td style="text-align: left"><strong>Help</strong></td>
-          <td style="text-align: left"><a href="https://learn.microsoft.com/ja-jp/powershell/module/microsoft.powershell.management/set-location" target="_blank"><code>man cd -Online</code></a>
+	<thead>
+			<tr>
+					<th style="text-align: left">Param</th>
+					<th style="text-align: left">Command</th>
+					<th style="text-align: left">Note</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td style="text-align: left"><strong>Help</strong></td>
+					<td style="text-align: left"><a href="https://learn.microsoft.com/ja-jp/powershell/module/microsoft.powershell.management/set-location" target="_blank"><code>man cd -Online</code></a>
 </td>
-          <td style="text-align: left"></td>
-      </tr>
-      <tr>
-          <td style="text-align: left"><strong>Example</strong></td>
-          <td style="text-align: left"><code>cd</code>, <code>cd ~</code></td>
-          <td style="text-align: left">ホームディレクトリに移動。</td>
-      </tr>
-      <tr>
-          <td style="text-align: left"><strong>Example</strong></td>
-          <td style="text-align: left"><code>cd C:/Users/btklab/</code></td>
-          <td style="text-align: left">絶対パス指定：ユーザ「btklab」のホームディレクトリに移動。</td>
-      </tr>
-      <tr>
-          <td style="text-align: left"><strong>Example</strong></td>
-          <td style="text-align: left"><code>cd ./</code></td>
-          <td style="text-align: left">相対パス指定：カレントディレクトリのまま（移動しない）。</td>
-      </tr>
-      <tr>
-          <td style="text-align: left"><strong>Example</strong></td>
-          <td style="text-align: left"><code>cd ../</code></td>
-          <td style="text-align: left">相対パス指定：ひとつ上のディレクトリに移動。</td>
-      </tr>
-      <tr>
-          <td style="text-align: left"><strong>Example</strong></td>
-          <td style="text-align: left"><code>cd -</code></td>
-          <td style="text-align: left">ひとつ前に居たディレクトリに戻る。</td>
-      </tr>
-  </tbody>
+					<td style="text-align: left"></td>
+			</tr>
+			<tr>
+					<td style="text-align: left"><strong>Example</strong></td>
+					<td style="text-align: left"><code>cd</code>, <code>cd ~</code></td>
+					<td style="text-align: left">ホームディレクトリに移動。</td>
+			</tr>
+			<tr>
+					<td style="text-align: left"><strong>Example</strong></td>
+					<td style="text-align: left"><code>cd C:/Users/btklab/</code></td>
+					<td style="text-align: left">絶対パス指定：ユーザ「btklab」のホームディレクトリに移動。</td>
+			</tr>
+			<tr>
+					<td style="text-align: left"><strong>Example</strong></td>
+					<td style="text-align: left"><code>cd ./</code></td>
+					<td style="text-align: left">相対パス指定：カレントディレクトリのまま（移動しない）。</td>
+			</tr>
+			<tr>
+					<td style="text-align: left"><strong>Example</strong></td>
+					<td style="text-align: left"><code>cd ../</code></td>
+					<td style="text-align: left">相対パス指定：ひとつ上のディレクトリに移動。</td>
+			</tr>
+			<tr>
+					<td style="text-align: left"><strong>Example</strong></td>
+					<td style="text-align: left"><code>cd -</code></td>
+					<td style="text-align: left">ひとつ前に居たディレクトリに戻る。</td>
+			</tr>
+	</tbody>
 </table>
 <p>→ <a href="#everyday-operation">戻る</a>
 ：日常的なコマンド操作表</p>
@@ -551,31 +551,31 @@
 したのちに<a href="https://learn.microsoft.com/ja-jp/powershell/module/microsoft.powershell.management/pop-location" target="_blank"><code>popd</code></a>
 することで現在の場所（スタックの最上部に登録された場所）に戻ることができる。</p>
 <table>
-  <thead>
-      <tr>
-          <th style="text-align: left">Param</th>
-          <th style="text-align: left">Command</th>
-          <th style="text-align: left">Note</th>
-      </tr>
-  </thead>
-  <tbody>
-      <tr>
-          <td style="text-align: left"><strong>Help</strong></td>
-          <td style="text-align: left"><a href="https://learn.microsoft.com/ja-jp/powershell/module/microsoft.powershell.management/push-location" target="_blank"><code>man pushd -Online</code></a>
+	<thead>
+			<tr>
+					<th style="text-align: left">Param</th>
+					<th style="text-align: left">Command</th>
+					<th style="text-align: left">Note</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td style="text-align: left"><strong>Help</strong></td>
+					<td style="text-align: left"><a href="https://learn.microsoft.com/ja-jp/powershell/module/microsoft.powershell.management/push-location" target="_blank"><code>man pushd -Online</code></a>
 </td>
-          <td style="text-align: left"></td>
-      </tr>
-      <tr>
-          <td style="text-align: left"><strong>Example</strong></td>
-          <td style="text-align: left"><code>cd ~ ; pushd C:/Users/</code></td>
-          <td style="text-align: left">絶対パス指定：ホームディレクトリ → ディレクトリ「Users」に移動。</td>
-      </tr>
-      <tr>
-          <td style="text-align: left"><strong>Example</strong></td>
-          <td style="text-align: left"><code>popd</code></td>
-          <td style="text-align: left">ディレクトリ「Users」の前にいた場所（ホームディレクトリ）に戻る。</td>
-      </tr>
-  </tbody>
+					<td style="text-align: left"></td>
+			</tr>
+			<tr>
+					<td style="text-align: left"><strong>Example</strong></td>
+					<td style="text-align: left"><code>cd ~ ; pushd C:/Users/</code></td>
+					<td style="text-align: left">絶対パス指定：ホームディレクトリ → ディレクトリ「Users」に移動。</td>
+			</tr>
+			<tr>
+					<td style="text-align: left"><strong>Example</strong></td>
+					<td style="text-align: left"><code>popd</code></td>
+					<td style="text-align: left">ディレクトリ「Users」の前にいた場所（ホームディレクトリ）に戻る。</td>
+			</tr>
+	</tbody>
 </table>
 <p>→ <a href="#everyday-operation">戻る</a>
 ：日常的なコマンド操作表</p>
@@ -583,67 +583,67 @@
 <p><strong>Synopsis</strong>: 最後に<a href="https://learn.microsoft.com/ja-jp/powershell/module/microsoft.powershell.management/push-location" target="_blank"><code>pushd</code></a>
 した場所（場所スタックの最上段）に戻る。</p>
 <table>
-  <thead>
-      <tr>
-          <th style="text-align: left">Param</th>
-          <th style="text-align: left">Command</th>
-          <th style="text-align: left">Note</th>
-      </tr>
-  </thead>
-  <tbody>
-      <tr>
-          <td style="text-align: left"><strong>Help</strong></td>
-          <td style="text-align: left"><a href="https://learn.microsoft.com/ja-jp/powershell/module/microsoft.powershell.management/pop-location" target="_blank"><code>man popd -Online</code></a>
+	<thead>
+			<tr>
+					<th style="text-align: left">Param</th>
+					<th style="text-align: left">Command</th>
+					<th style="text-align: left">Note</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td style="text-align: left"><strong>Help</strong></td>
+					<td style="text-align: left"><a href="https://learn.microsoft.com/ja-jp/powershell/module/microsoft.powershell.management/pop-location" target="_blank"><code>man popd -Online</code></a>
 </td>
-          <td style="text-align: left"></td>
-      </tr>
-      <tr>
-          <td style="text-align: left"><strong>Example</strong></td>
-          <td style="text-align: left"><code>cd ~ ; pushd C:/Users/</code></td>
-          <td style="text-align: left">絶対パス指定：ホームディレクトリ → ディレクトリ「Users」に移動。</td>
-      </tr>
-      <tr>
-          <td style="text-align: left"><strong>Example</strong></td>
-          <td style="text-align: left"><code>popd</code></td>
-          <td style="text-align: left">ディレクトリ「Users」の前にいた場所（ホームディレクトリ）に戻る。</td>
-      </tr>
-  </tbody>
+					<td style="text-align: left"></td>
+			</tr>
+			<tr>
+					<td style="text-align: left"><strong>Example</strong></td>
+					<td style="text-align: left"><code>cd ~ ; pushd C:/Users/</code></td>
+					<td style="text-align: left">絶対パス指定：ホームディレクトリ → ディレクトリ「Users」に移動。</td>
+			</tr>
+			<tr>
+					<td style="text-align: left"><strong>Example</strong></td>
+					<td style="text-align: left"><code>popd</code></td>
+					<td style="text-align: left">ディレクトリ「Users」の前にいた場所（ホームディレクトリ）に戻る。</td>
+			</tr>
+	</tbody>
 </table>
 <p>→ <a href="#everyday-operation">戻る</a>
 ：日常的なコマンド操作表</p>
 <h3 id="ii">ii (Invoke-Item)</h3>
 <p><strong>Synopsis</strong>: ファイルやフォルダを関連したアプリで開く。</p>
 <table>
-  <thead>
-      <tr>
-          <th style="text-align: left">Param</th>
-          <th style="text-align: left">Command</th>
-          <th style="text-align: left">Note</th>
-      </tr>
-  </thead>
-  <tbody>
-      <tr>
-          <td style="text-align: left"><strong>Help</strong></td>
-          <td style="text-align: left"><a href="https://learn.microsoft.com/ja-jp/powershell/module/microsoft.powershell.management/invoke-item" target="_blank"><code>man ii -Online</code></a>
+	<thead>
+			<tr>
+					<th style="text-align: left">Param</th>
+					<th style="text-align: left">Command</th>
+					<th style="text-align: left">Note</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td style="text-align: left"><strong>Help</strong></td>
+					<td style="text-align: left"><a href="https://learn.microsoft.com/ja-jp/powershell/module/microsoft.powershell.management/invoke-item" target="_blank"><code>man ii -Online</code></a>
 </td>
-          <td style="text-align: left"></td>
-      </tr>
-      <tr>
-          <td style="text-align: left"><strong>Example</strong></td>
-          <td style="text-align: left"><code>ii .</code></td>
-          <td style="text-align: left">エクスプローラでカレントディレクトリを開く。</td>
-      </tr>
-      <tr>
-          <td style="text-align: left"><strong>Example</strong></td>
-          <td style="text-align: left"><code>ii a.txt</code></td>
-          <td style="text-align: left">テキストエディタでファイル<code>a.txt</code>を開く。</td>
-      </tr>
-      <tr>
-          <td style="text-align: left"><strong>Example</strong></td>
-          <td style="text-align: left"><code>ii a.xlsx</code></td>
-          <td style="text-align: left">エクセルでファイル<code>a.xlsx</code>を開く 。</td>
-      </tr>
-  </tbody>
+					<td style="text-align: left"></td>
+			</tr>
+			<tr>
+					<td style="text-align: left"><strong>Example</strong></td>
+					<td style="text-align: left"><code>ii .</code></td>
+					<td style="text-align: left">エクスプローラでカレントディレクトリを開く。</td>
+			</tr>
+			<tr>
+					<td style="text-align: left"><strong>Example</strong></td>
+					<td style="text-align: left"><code>ii a.txt</code></td>
+					<td style="text-align: left">テキストエディタでファイル<code>a.txt</code>を開く。</td>
+			</tr>
+			<tr>
+					<td style="text-align: left"><strong>Example</strong></td>
+					<td style="text-align: left"><code>ii a.xlsx</code></td>
+					<td style="text-align: left">エクセルでファイル<code>a.xlsx</code>を開く 。</td>
+			</tr>
+	</tbody>
 </table>
 <dl>
 <dt>Tips:</dt>
@@ -661,229 +661,229 @@
 <h3 id="mkdir">mkdir (New-Item)</h3>
 <p><strong>Synopsis</strong>:  ディレクトリ（フォルダ）を新規作成する。</p>
 <table>
-  <thead>
-      <tr>
-          <th style="text-align: left">Param</th>
-          <th style="text-align: left">Command</th>
-          <th style="text-align: left">Note</th>
-      </tr>
-  </thead>
-  <tbody>
-      <tr>
-          <td style="text-align: left"><strong>Help</strong></td>
-          <td style="text-align: left"><a href="https://learn.microsoft.com/ja-jp/powershell/module/microsoft.powershell.management/new-item" target="_blank"><code>man mkdir -Online</code></a>
+	<thead>
+			<tr>
+					<th style="text-align: left">Param</th>
+					<th style="text-align: left">Command</th>
+					<th style="text-align: left">Note</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td style="text-align: left"><strong>Help</strong></td>
+					<td style="text-align: left"><a href="https://learn.microsoft.com/ja-jp/powershell/module/microsoft.powershell.management/new-item" target="_blank"><code>man mkdir -Online</code></a>
 </td>
-          <td style="text-align: left"></td>
-      </tr>
-      <tr>
-          <td style="text-align: left"><strong>Example</strong></td>
-          <td style="text-align: left"><code>mkdir &quot;newdir&quot;</code></td>
-          <td style="text-align: left">カレントディレクトリに新規ディレクトリ<code>newdir</code>を作成。</td>
-      </tr>
-      <tr>
-          <td style="text-align: left"><strong>Example</strong></td>
-          <td style="text-align: left"><code>New-Item -Path . -Name &quot;newdir&quot; -ItemType &quot;directory&quot;</code></td>
-          <td style="text-align: left">同上。</td>
-      </tr>
-  </tbody>
+					<td style="text-align: left"></td>
+			</tr>
+			<tr>
+					<td style="text-align: left"><strong>Example</strong></td>
+					<td style="text-align: left"><code>mkdir &quot;newdir&quot;</code></td>
+					<td style="text-align: left">カレントディレクトリに新規ディレクトリ<code>newdir</code>を作成。</td>
+			</tr>
+			<tr>
+					<td style="text-align: left"><strong>Example</strong></td>
+					<td style="text-align: left"><code>New-Item -Path . -Name &quot;newdir&quot; -ItemType &quot;directory&quot;</code></td>
+					<td style="text-align: left">同上。</td>
+			</tr>
+	</tbody>
 </table>
 <p>→ <a href="#everyday-operation">戻る</a>
 ：日常的なコマンド操作表</p>
 <h3 id="ni">ni (New-Item)</h3>
 <p><strong>Synopsis</strong>: ディレクトリやファイルを新規作成する。</p>
 <table>
-  <thead>
-      <tr>
-          <th style="text-align: left">Param</th>
-          <th style="text-align: left">Command</th>
-          <th style="text-align: left">Note</th>
-      </tr>
-  </thead>
-  <tbody>
-      <tr>
-          <td style="text-align: left"><strong>Help</strong></td>
-          <td style="text-align: left"><a href="https://learn.microsoft.com/ja-jp/powershell/module/microsoft.powershell.management/new-item" target="_blank"><code>man ni -Online</code></a>
+	<thead>
+			<tr>
+					<th style="text-align: left">Param</th>
+					<th style="text-align: left">Command</th>
+					<th style="text-align: left">Note</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td style="text-align: left"><strong>Help</strong></td>
+					<td style="text-align: left"><a href="https://learn.microsoft.com/ja-jp/powershell/module/microsoft.powershell.management/new-item" target="_blank"><code>man ni -Online</code></a>
 </td>
-          <td style="text-align: left"></td>
-      </tr>
-      <tr>
-          <td style="text-align: left"><strong>Example</strong></td>
-          <td style="text-align: left"><code>ni -Path . -Name &quot;a.txt&quot; -ItemType &quot;file&quot;</code></td>
-          <td style="text-align: left">カレントディレクトリに空ファイル<code>a.txt</code>を新規作成。</td>
-      </tr>
-      <tr>
-          <td style="text-align: left"><strong>Example</strong></td>
-          <td style="text-align: left"><code>New-Item -Path . -Name &quot;a.txt&quot; -ItemType &quot;file&quot;</code></td>
-          <td style="text-align: left">同上。</td>
-      </tr>
-  </tbody>
+					<td style="text-align: left"></td>
+			</tr>
+			<tr>
+					<td style="text-align: left"><strong>Example</strong></td>
+					<td style="text-align: left"><code>ni -Path . -Name &quot;a.txt&quot; -ItemType &quot;file&quot;</code></td>
+					<td style="text-align: left">カレントディレクトリに空ファイル<code>a.txt</code>を新規作成。</td>
+			</tr>
+			<tr>
+					<td style="text-align: left"><strong>Example</strong></td>
+					<td style="text-align: left"><code>New-Item -Path . -Name &quot;a.txt&quot; -ItemType &quot;file&quot;</code></td>
+					<td style="text-align: left">同上。</td>
+			</tr>
+	</tbody>
 </table>
 <p>→ <a href="#everyday-operation">戻る</a>
 ：日常的なコマンド操作表</p>
 <h3 id="mv">mv (Move-Item)</h3>
 <p><strong>Synopsis</strong>: ファイルやフォルダを移動する、もしくはリネームする。<code>-WhatIf</code>スイッチを追加すると、実行せずに動作だけを確認できる。</p>
 <table>
-  <thead>
-      <tr>
-          <th style="text-align: left">Param</th>
-          <th style="text-align: left">Command</th>
-          <th style="text-align: left">Note</th>
-      </tr>
-  </thead>
-  <tbody>
-      <tr>
-          <td style="text-align: left"><strong>Help</strong></td>
-          <td style="text-align: left"><a href="https://learn.microsoft.com/ja-jp/powershell/module/microsoft.powershell.management/move-item" target="_blank"><code>man mv -Online</code></a>
+	<thead>
+			<tr>
+					<th style="text-align: left">Param</th>
+					<th style="text-align: left">Command</th>
+					<th style="text-align: left">Note</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td style="text-align: left"><strong>Help</strong></td>
+					<td style="text-align: left"><a href="https://learn.microsoft.com/ja-jp/powershell/module/microsoft.powershell.management/move-item" target="_blank"><code>man mv -Online</code></a>
 </td>
-          <td style="text-align: left"></td>
-      </tr>
-      <tr>
-          <td style="text-align: left"><strong>Example</strong></td>
-          <td style="text-align: left"><code>mv C:/a.txt E:/Temp/b.txt</code></td>
-          <td style="text-align: left">ファイルリネーム：ファイル<code>a.txt</code>を<code>C:</code>ドライブから<code>E:/Temp</code>ディレクトリに移動し、名前を<code>b.txt</code>に変更。</td>
-      </tr>
-      <tr>
-          <td style="text-align: left"><strong>Example</strong></td>
-          <td style="text-align: left"><code>mv -Path C:/a.txt -Destination E:/Temp/b.txt</code></td>
-          <td style="text-align: left">同上。</td>
-      </tr>
-      <tr>
-          <td style="text-align: left"><strong>Example</strong></td>
-          <td style="text-align: left">ls a.txt | mv -Destination E:/Temp/</td>
-          <td style="text-align: left">ファイル移動：カレントディレクトリのファイル<code>a.txt</code>を<code>E:/Temp</code>ディレクトリに<strong>移動</strong>。この場合、<code>-Destination</code>オプションを明示すること。</td>
-      </tr>
-  </tbody>
+					<td style="text-align: left"></td>
+			</tr>
+			<tr>
+					<td style="text-align: left"><strong>Example</strong></td>
+					<td style="text-align: left"><code>mv C:/a.txt E:/Temp/b.txt</code></td>
+					<td style="text-align: left">ファイルリネーム：ファイル<code>a.txt</code>を<code>C:</code>ドライブから<code>E:/Temp</code>ディレクトリに移動し、名前を<code>b.txt</code>に変更。</td>
+			</tr>
+			<tr>
+					<td style="text-align: left"><strong>Example</strong></td>
+					<td style="text-align: left"><code>mv -Path C:/a.txt -Destination E:/Temp/b.txt</code></td>
+					<td style="text-align: left">同上。</td>
+			</tr>
+			<tr>
+					<td style="text-align: left"><strong>Example</strong></td>
+					<td style="text-align: left">ls a.txt | mv -Destination E:/Temp/</td>
+					<td style="text-align: left">ファイル移動：カレントディレクトリのファイル<code>a.txt</code>を<code>E:/Temp</code>ディレクトリに<strong>移動</strong>。この場合、<code>-Destination</code>オプションを明示すること。</td>
+			</tr>
+	</tbody>
 </table>
 <h3 id="cp">cp (Copy-Item)</h3>
 <p><strong>Synopsis</strong>: ファイルやフォルダをコピーする。元のファイルは削除されない。<code>-WhatIf</code>スイッチを追加すると、実行せずに動作だけを確認できる。</p>
 <table>
-  <thead>
-      <tr>
-          <th style="text-align: left">Param</th>
-          <th style="text-align: left">Command</th>
-          <th style="text-align: left">Note</th>
-      </tr>
-  </thead>
-  <tbody>
-      <tr>
-          <td style="text-align: left"><strong>Help</strong></td>
-          <td style="text-align: left"><a href="https://learn.microsoft.com/ja-jp/powershell/module/microsoft.powershell.management/copy-item" target="_blank"><code>man cp -Online</code></a>
+	<thead>
+			<tr>
+					<th style="text-align: left">Param</th>
+					<th style="text-align: left">Command</th>
+					<th style="text-align: left">Note</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td style="text-align: left"><strong>Help</strong></td>
+					<td style="text-align: left"><a href="https://learn.microsoft.com/ja-jp/powershell/module/microsoft.powershell.management/copy-item" target="_blank"><code>man cp -Online</code></a>
 </td>
-          <td style="text-align: left"></td>
-      </tr>
-      <tr>
-          <td style="text-align: left"><strong>Example</strong></td>
-          <td style="text-align: left"><code>cp ./a.txt ../hoge</code></td>
-          <td style="text-align: left">ファイルコピー：カレントディレクトリのファイル<code>a.txt</code>を一つ上の階層<code>../</code>にあるディレクトリ<code>hoge</code>にコピー。</td>
-      </tr>
-      <tr>
-          <td style="text-align: left"><strong>Example</strong></td>
-          <td style="text-align: left"><code>cp -Path ./a.txt -Destination ../hoge</code></td>
-          <td style="text-align: left">同上。</td>
-      </tr>
-      <tr>
-          <td style="text-align: left"><strong>Example</strong></td>
-          <td style="text-align: left"><code>cp -Path &quot;C:/hoge&quot; -Destination &quot;C:/fuga&quot; -Recurse</code></td>
-          <td style="text-align: left">ディレクトリコピー：ディレクトリ<code>C/hoge</code>を中身ごとディレクトリ<code>C:/fuga</code>にコピー</td>
-      </tr>
-      <tr>
-          <td style="text-align: left"><strong>Example</strong></td>
-          <td style="text-align: left">ls a.txt | cp -Destination E:/Temp/</td>
-          <td style="text-align: left">カレントディレクトリのファイル<code>a.txt</code>を<code>E:/Temp</code>ディレクトリに<strong>コピー</strong>。この場合、<code>-Destination</code>オプションを明示すること。コピー元および先のアイテムが存在しない場合はエラーを出力。</td>
-      </tr>
-  </tbody>
+					<td style="text-align: left"></td>
+			</tr>
+			<tr>
+					<td style="text-align: left"><strong>Example</strong></td>
+					<td style="text-align: left"><code>cp ./a.txt ../hoge</code></td>
+					<td style="text-align: left">ファイルコピー：カレントディレクトリのファイル<code>a.txt</code>を一つ上の階層<code>../</code>にあるディレクトリ<code>hoge</code>にコピー。</td>
+			</tr>
+			<tr>
+					<td style="text-align: left"><strong>Example</strong></td>
+					<td style="text-align: left"><code>cp -Path ./a.txt -Destination ../hoge</code></td>
+					<td style="text-align: left">同上。</td>
+			</tr>
+			<tr>
+					<td style="text-align: left"><strong>Example</strong></td>
+					<td style="text-align: left"><code>cp -Path &quot;C:/hoge&quot; -Destination &quot;C:/fuga&quot; -Recurse</code></td>
+					<td style="text-align: left">ディレクトリコピー：ディレクトリ<code>C/hoge</code>を中身ごとディレクトリ<code>C:/fuga</code>にコピー</td>
+			</tr>
+			<tr>
+					<td style="text-align: left"><strong>Example</strong></td>
+					<td style="text-align: left">ls a.txt | cp -Destination E:/Temp/</td>
+					<td style="text-align: left">カレントディレクトリのファイル<code>a.txt</code>を<code>E:/Temp</code>ディレクトリに<strong>コピー</strong>。この場合、<code>-Destination</code>オプションを明示すること。コピー元および先のアイテムが存在しない場合はエラーを出力。</td>
+			</tr>
+	</tbody>
 </table>
 <p>→ <a href="#everyday-operation">戻る</a>
 ：日常的なコマンド操作表</p>
 <h3 id="rm">rm (Remove-Item)</h3>
 <p><strong>Synopsis</strong>: ファイルやディレクトリを削除。指定したアイテムが存在しない場合はエラーを返し処理は実行されない。削除したアイテムは「ごみ箱」には移動されず、元に戻せない点に注意する。<code>-WhatIf</code>スイッチを追加すると、実行せずに動作だけを確認できる。</p>
 <table>
-  <thead>
-      <tr>
-          <th style="text-align: left">Param</th>
-          <th style="text-align: left">Command</th>
-          <th style="text-align: left">Note</th>
-      </tr>
-  </thead>
-  <tbody>
-      <tr>
-          <td style="text-align: left"><strong>Help</strong></td>
-          <td style="text-align: left"><a href="https://learn.microsoft.com/ja-jp/powershell/module/microsoft.powershell.management/remove-item" target="_blank"><code>man rm -Online</code></a>
+	<thead>
+			<tr>
+					<th style="text-align: left">Param</th>
+					<th style="text-align: left">Command</th>
+					<th style="text-align: left">Note</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td style="text-align: left"><strong>Help</strong></td>
+					<td style="text-align: left"><a href="https://learn.microsoft.com/ja-jp/powershell/module/microsoft.powershell.management/remove-item" target="_blank"><code>man rm -Online</code></a>
 </td>
-          <td style="text-align: left"></td>
-      </tr>
-      <tr>
-          <td style="text-align: left"><strong>Example</strong></td>
-          <td style="text-align: left"><code>rm a.txt</code></td>
-          <td style="text-align: left">カレントディレクトリのファイル<code>a.txt</code>を削除。</td>
-      </tr>
-      <tr>
-          <td style="text-align: left"><strong>Example</strong></td>
-          <td style="text-align: left">ls a.txt | rm</td>
-          <td style="text-align: left">同上。</td>
-      </tr>
-      <tr>
-          <td style="text-align: left"><strong>Example</strong></td>
-          <td style="text-align: left"><code>Remove-Item -Path a.txt</code></td>
-          <td style="text-align: left">同上。</td>
-      </tr>
-      <tr>
-          <td style="text-align: left"><strong>Example</strong></td>
-          <td style="text-align: left"><code>rm *.txt</code></td>
-          <td style="text-align: left">カレントディレクトリから、拡張子が<code>.txt</code>である1つ以上のファイルを削除。</td>
-      </tr>
-      <tr>
-          <td style="text-align: left"><strong>Example</strong></td>
-          <td style="text-align: left">ls *.cache -Recurse | rm</td>
-          <td style="text-align: left">カレントディレクトリおよびサブディレクトリから、拡張子が<code>.cache</code>である1つ以上のファイルを削除。</td>
-      </tr>
-      <tr>
-          <td style="text-align: left"><strong>Example</strong></td>
-          <td style="text-align: left"><code>Remove-Item a.md -WhatIf</code></td>
-          <td style="text-align: left">ドライラン：実行せずに動作結果だけがコンソールに出力される。</td>
-      </tr>
-  </tbody>
+					<td style="text-align: left"></td>
+			</tr>
+			<tr>
+					<td style="text-align: left"><strong>Example</strong></td>
+					<td style="text-align: left"><code>rm a.txt</code></td>
+					<td style="text-align: left">カレントディレクトリのファイル<code>a.txt</code>を削除。</td>
+			</tr>
+			<tr>
+					<td style="text-align: left"><strong>Example</strong></td>
+					<td style="text-align: left">ls a.txt | rm</td>
+					<td style="text-align: left">同上。</td>
+			</tr>
+			<tr>
+					<td style="text-align: left"><strong>Example</strong></td>
+					<td style="text-align: left"><code>Remove-Item -Path a.txt</code></td>
+					<td style="text-align: left">同上。</td>
+			</tr>
+			<tr>
+					<td style="text-align: left"><strong>Example</strong></td>
+					<td style="text-align: left"><code>rm *.txt</code></td>
+					<td style="text-align: left">カレントディレクトリから、拡張子が<code>.txt</code>である1つ以上のファイルを削除。</td>
+			</tr>
+			<tr>
+					<td style="text-align: left"><strong>Example</strong></td>
+					<td style="text-align: left">ls *.cache -Recurse | rm</td>
+					<td style="text-align: left">カレントディレクトリおよびサブディレクトリから、拡張子が<code>.cache</code>である1つ以上のファイルを削除。</td>
+			</tr>
+			<tr>
+					<td style="text-align: left"><strong>Example</strong></td>
+					<td style="text-align: left"><code>Remove-Item a.md -WhatIf</code></td>
+					<td style="text-align: left">ドライラン：実行せずに動作結果だけがコンソールに出力される。</td>
+			</tr>
+	</tbody>
 </table>
 <p>→ <a href="#everyday-operation">戻る</a>
 ：日常的なコマンド操作表</p>
 <h3 id="ren">ren (Rename-Item)</h3>
 <p><strong>Synopsis</strong>: ファイルやフォルダのリネーム。<code>-WhatIf</code>スイッチを追加すると、実行せずに動作だけを確認できる。</p>
 <table>
-  <thead>
-      <tr>
-          <th style="text-align: left">Param</th>
-          <th style="text-align: left">Command</th>
-          <th style="text-align: left">Note</th>
-      </tr>
-  </thead>
-  <tbody>
-      <tr>
-          <td style="text-align: left">Help</td>
-          <td style="text-align: left"><a href="https://learn.microsoft.com/ja-jp/powershell/module/microsoft.powershell.management/rename-item" target="_blank"><code>man ren -Online</code></a>
+	<thead>
+			<tr>
+					<th style="text-align: left">Param</th>
+					<th style="text-align: left">Command</th>
+					<th style="text-align: left">Note</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td style="text-align: left">Help</td>
+					<td style="text-align: left"><a href="https://learn.microsoft.com/ja-jp/powershell/module/microsoft.powershell.management/rename-item" target="_blank"><code>man ren -Online</code></a>
 </td>
-          <td style="text-align: left"></td>
-      </tr>
-      <tr>
-          <td style="text-align: left">Example</td>
-          <td style="text-align: left"><code>ren &quot;./a.txt&quot; &quot;b.txt&quot;</code></td>
-          <td style="text-align: left">ファイルリネーム：カレントディレクトリのファイル<code>a.txt</code>を<code>B.txt</code>にリネーム。</td>
-      </tr>
-      <tr>
-          <td style="text-align: left">Example</td>
-          <td style="text-align: left"><code>ren -Path &quot;./a.txt&quot; -NewName &quot;b.txt&quot;</code></td>
-          <td style="text-align: left">同上。</td>
-      </tr>
-      <tr>
-          <td style="text-align: left">Example</td>
-          <td style="text-align: left"><code>Rename-Item -Path &quot;./a.txt&quot; -NewName &quot;b.txt&quot;</code></td>
-          <td style="text-align: left">同上。</td>
-      </tr>
-      <tr>
-          <td style="text-align: left">Example</td>
-          <td style="text-align: left">Get-ChildItem *.txt | Rename-Item -NewName { $_.Name -replace &lsquo;.txt&rsquo;,&rsquo;.log&rsquo; }</td>
-          <td style="text-align: left">複数ファイルのリネーム：カレントディレクトリにある拡張子が<code>.txt</code>であるファイルの拡張子を<code>.log</code>に一括リネーム。</td>
-      </tr>
-  </tbody>
+					<td style="text-align: left"></td>
+			</tr>
+			<tr>
+					<td style="text-align: left">Example</td>
+					<td style="text-align: left"><code>ren &quot;./a.txt&quot; &quot;b.txt&quot;</code></td>
+					<td style="text-align: left">ファイルリネーム：カレントディレクトリのファイル<code>a.txt</code>を<code>B.txt</code>にリネーム。</td>
+			</tr>
+			<tr>
+					<td style="text-align: left">Example</td>
+					<td style="text-align: left"><code>ren -Path &quot;./a.txt&quot; -NewName &quot;b.txt&quot;</code></td>
+					<td style="text-align: left">同上。</td>
+			</tr>
+			<tr>
+					<td style="text-align: left">Example</td>
+					<td style="text-align: left"><code>Rename-Item -Path &quot;./a.txt&quot; -NewName &quot;b.txt&quot;</code></td>
+					<td style="text-align: left">同上。</td>
+			</tr>
+			<tr>
+					<td style="text-align: left">Example</td>
+					<td style="text-align: left">Get-ChildItem *.txt | Rename-Item -NewName { $_.Name -replace &lsquo;.txt&rsquo;,&rsquo;.log&rsquo; }</td>
+					<td style="text-align: left">複数ファイルのリネーム：カレントディレクトリにある拡張子が<code>.txt</code>であるファイルの拡張子を<code>.log</code>に一括リネーム。</td>
+			</tr>
+	</tbody>
 </table>
 <p>→ <a href="#everyday-operation">戻る</a>
 ：日常的なコマンド操作表</p>
@@ -892,265 +892,265 @@
 」。</p>
 <h3 id="ステップ1-powershellの基本を理解する">ステップ1: PowerShellの基本を理解する</h3>
 <table>
-  <thead>
-      <tr>
-          <th style="text-align: left">Check</th>
-          <th style="text-align: left">Item</th>
-          <th style="text-align: left">Link</th>
-      </tr>
-  </thead>
-  <tbody>
-      <tr>
-          <td style="text-align: left"><input type="checkbox" name="checkbox" value="html"></td>
-          <td style="text-align: left">PowerShellとは何かを説明できる</td>
-          <td style="text-align: left"><a href="https://learn.microsoft.com/ja-jp/powershell/scripting/learn/ps101/01-getting-started" target="_blank">Getting Started with PowerShell</a>
+	<thead>
+			<tr>
+					<th style="text-align: left">Check</th>
+					<th style="text-align: left">Item</th>
+					<th style="text-align: left">Link</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td style="text-align: left"><input type="checkbox" name="checkbox" value="html"></td>
+					<td style="text-align: left">PowerShellとは何かを説明できる</td>
+					<td style="text-align: left"><a href="https://learn.microsoft.com/ja-jp/powershell/scripting/learn/ps101/01-getting-started" target="_blank">Getting Started with PowerShell</a>
 </td>
-      </tr>
-      <tr>
-          <td style="text-align: left"><input type="checkbox" name="checkbox" value="html"></td>
-          <td style="text-align: left">PowerShellを起動して、コマンドを打てる</td>
-          <td style="text-align: left"><a href="https://learn.microsoft.com/ja-jp/powershell/scripting/learn/ps101/01-getting-started" target="_blank">Getting Started with PowerShell</a>
+			</tr>
+			<tr>
+					<td style="text-align: left"><input type="checkbox" name="checkbox" value="html"></td>
+					<td style="text-align: left">PowerShellを起動して、コマンドを打てる</td>
+					<td style="text-align: left"><a href="https://learn.microsoft.com/ja-jp/powershell/scripting/learn/ps101/01-getting-started" target="_blank">Getting Started with PowerShell</a>
 </td>
-      </tr>
-      <tr>
-          <td style="text-align: left"><input type="checkbox" name="checkbox" value="html"></td>
-          <td style="text-align: left"><code>Get-Help</code> でコマンドレットの情報を調べられる</td>
-          <td style="text-align: left"><a href="https://learn.microsoft.com/ja-jp/powershell/scripting/learn/ps101/02-help-system" target="_blank">Using the Help System</a>
+			</tr>
+			<tr>
+					<td style="text-align: left"><input type="checkbox" name="checkbox" value="html"></td>
+					<td style="text-align: left"><code>Get-Help</code> でコマンドレットの情報を調べられる</td>
+					<td style="text-align: left"><a href="https://learn.microsoft.com/ja-jp/powershell/scripting/learn/ps101/02-help-system" target="_blank">Using the Help System</a>
 </td>
-      </tr>
-      <tr>
-          <td style="text-align: left"><input type="checkbox" name="checkbox" value="html"></td>
-          <td style="text-align: left">パイプライン (|) を使ってコマンドをつなげられる</td>
-          <td style="text-align: left"><a href="https://learn.microsoft.com/ja-jp/powershell/scripting/learn/ps101/04-pipelines" target="_blank">Pipelines in PowerShell</a>
+			</tr>
+			<tr>
+					<td style="text-align: left"><input type="checkbox" name="checkbox" value="html"></td>
+					<td style="text-align: left">パイプライン (|) を使ってコマンドをつなげられる</td>
+					<td style="text-align: left"><a href="https://learn.microsoft.com/ja-jp/powershell/scripting/learn/ps101/04-pipelines" target="_blank">Pipelines in PowerShell</a>
 </td>
-      </tr>
-  </tbody>
+			</tr>
+	</tbody>
 </table>
 <h3 id="ステップ2-テキスト処理とデータ操作">ステップ2: テキスト処理とデータ操作</h3>
 <table>
-  <thead>
-      <tr>
-          <th style="text-align: left">Check</th>
-          <th style="text-align: left">Item</th>
-          <th style="text-align: left">Link</th>
-      </tr>
-  </thead>
-  <tbody>
-      <tr>
-          <td style="text-align: left"><input type="checkbox" name="checkbox" value="html"></td>
-          <td style="text-align: left">配列やリストを作成・操作できる</td>
-          <td style="text-align: left"><a href="https://learn.microsoft.com/ja-jp/powershell/scripting/learn/deep-dives/everything-about-arrays" target="_blank">Everything About Arrays</a>
+	<thead>
+			<tr>
+					<th style="text-align: left">Check</th>
+					<th style="text-align: left">Item</th>
+					<th style="text-align: left">Link</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td style="text-align: left"><input type="checkbox" name="checkbox" value="html"></td>
+					<td style="text-align: left">配列やリストを作成・操作できる</td>
+					<td style="text-align: left"><a href="https://learn.microsoft.com/ja-jp/powershell/scripting/learn/deep-dives/everything-about-arrays" target="_blank">Everything About Arrays</a>
 </td>
-      </tr>
-      <tr>
-          <td style="text-align: left"><input type="checkbox" name="checkbox" value="html"></td>
-          <td style="text-align: left">CSVファイルからデータをインポート・エクスポートできる</td>
-          <td style="text-align: left"><a href="https://learn.microsoft.com/ja-jp/powershell/module/microsoft.powershell.utility/import-csv" target="_blank">Import-Csv</a>
+			</tr>
+			<tr>
+					<td style="text-align: left"><input type="checkbox" name="checkbox" value="html"></td>
+					<td style="text-align: left">CSVファイルからデータをインポート・エクスポートできる</td>
+					<td style="text-align: left"><a href="https://learn.microsoft.com/ja-jp/powershell/module/microsoft.powershell.utility/import-csv" target="_blank">Import-Csv</a>
 , <a href="https://learn.microsoft.com/ja-jp/powershell/module/microsoft.powershell.utility/export-csv" target="_blank">Export-Csv</a>
 , <a href="https://learn.microsoft.com/ja-jp/powershell/module/microsoft.powershell.utility/convertfrom-csv" target="_blank">ConvertFrom-Csv</a>
 , <a href="https://learn.microsoft.com/ja-jp/powershell/module/microsoft.powershell.utility/convertto-csv" target="_blank">ConvertTo-Csv</a>
 </td>
-      </tr>
-      <tr>
-          <td style="text-align: left"><input type="checkbox" name="checkbox" value="html"></td>
-          <td style="text-align: left">JSONやXMLファイルを読み書きできる</td>
-          <td style="text-align: left"><a href="https://learn.microsoft.com/ja-jp/training/modules/import-data-different-formats-for-use-scripts/" target="_blank">Import Data from Different Formats</a>
+			</tr>
+			<tr>
+					<td style="text-align: left"><input type="checkbox" name="checkbox" value="html"></td>
+					<td style="text-align: left">JSONやXMLファイルを読み書きできる</td>
+					<td style="text-align: left"><a href="https://learn.microsoft.com/ja-jp/training/modules/import-data-different-formats-for-use-scripts/" target="_blank">Import Data from Different Formats</a>
 </td>
-      </tr>
-  </tbody>
+			</tr>
+	</tbody>
 </table>
 <h4 id="ステップ21-クオート引用符の使い方を理解する">ステップ2.1: クオート（引用符）の使い方を理解する</h4>
 <table>
-  <thead>
-      <tr>
-          <th style="text-align: left">Check</th>
-          <th style="text-align: left">Item</th>
-          <th style="text-align: left">Link</th>
-      </tr>
-  </thead>
-  <tbody>
-      <tr>
-          <td style="text-align: left"><input type="checkbox" name="checkbox" value="html"></td>
-          <td style="text-align: left">シングルクオートとダブルクオートの違いを理解して使い分けられる</td>
-          <td style="text-align: left"><a href="https://learn.microsoft.com/ja-jp/powershell/module/microsoft.powershell.core/about/about_quoting_rules" target="_blank">About Quoting Rules</a>
+	<thead>
+			<tr>
+					<th style="text-align: left">Check</th>
+					<th style="text-align: left">Item</th>
+					<th style="text-align: left">Link</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td style="text-align: left"><input type="checkbox" name="checkbox" value="html"></td>
+					<td style="text-align: left">シングルクオートとダブルクオートの違いを理解して使い分けられる</td>
+					<td style="text-align: left"><a href="https://learn.microsoft.com/ja-jp/powershell/module/microsoft.powershell.core/about/about_quoting_rules" target="_blank">About Quoting Rules</a>
 </td>
-      </tr>
-      <tr>
-          <td style="text-align: left"><input type="checkbox" name="checkbox" value="html"></td>
-          <td style="text-align: left">バッククオートでエスケープができる</td>
-          <td style="text-align: left"><a href="https://learn.microsoft.com/ja-jp/powershell/module/microsoft.powershell.core/about/about_quoting_rules" target="_blank">About Quoting Rules</a>
+			</tr>
+			<tr>
+					<td style="text-align: left"><input type="checkbox" name="checkbox" value="html"></td>
+					<td style="text-align: left">バッククオートでエスケープができる</td>
+					<td style="text-align: left"><a href="https://learn.microsoft.com/ja-jp/powershell/module/microsoft.powershell.core/about/about_quoting_rules" target="_blank">About Quoting Rules</a>
 </td>
-      </tr>
-      <tr>
-          <td style="text-align: left"><input type="checkbox" name="checkbox" value="html"></td>
-          <td style="text-align: left">ヒアストリングを使って複数行文字列を扱える</td>
-          <td style="text-align: left"><a href="https://learn.microsoft.com/ja-jp/powershell/module/microsoft.powershell.core/about/about_quoting_rules" target="_blank">About Quoting Rules</a>
+			</tr>
+			<tr>
+					<td style="text-align: left"><input type="checkbox" name="checkbox" value="html"></td>
+					<td style="text-align: left">ヒアストリングを使って複数行文字列を扱える</td>
+					<td style="text-align: left"><a href="https://learn.microsoft.com/ja-jp/powershell/module/microsoft.powershell.core/about/about_quoting_rules" target="_blank">About Quoting Rules</a>
 </td>
-      </tr>
-  </tbody>
+			</tr>
+	</tbody>
 </table>
 <h4 id="ステップ22-正規表現regexを使いこなす">ステップ2.2: 正規表現（Regex）を使いこなす</h4>
 <table>
-  <thead>
-      <tr>
-          <th style="text-align: left">Check</th>
-          <th style="text-align: left">Item</th>
-          <th style="text-align: left">Link</th>
-      </tr>
-  </thead>
-  <tbody>
-      <tr>
-          <td style="text-align: left"><input type="checkbox" name="checkbox" value="html"></td>
-          <td style="text-align: left"><code>-match</code>演算子でパターンマッチングできる</td>
-          <td style="text-align: left"><a href="https://learn.microsoft.com/ja-jp/powershell/module/microsoft.powershell.core/about/about_regular_expressions" target="_blank">About Regular Expressions</a>
+	<thead>
+			<tr>
+					<th style="text-align: left">Check</th>
+					<th style="text-align: left">Item</th>
+					<th style="text-align: left">Link</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td style="text-align: left"><input type="checkbox" name="checkbox" value="html"></td>
+					<td style="text-align: left"><code>-match</code>演算子でパターンマッチングできる</td>
+					<td style="text-align: left"><a href="https://learn.microsoft.com/ja-jp/powershell/module/microsoft.powershell.core/about/about_regular_expressions" target="_blank">About Regular Expressions</a>
 </td>
-      </tr>
-      <tr>
-          <td style="text-align: left"><input type="checkbox" name="checkbox" value="html"></td>
-          <td style="text-align: left"><code>-replace</code>演算子で文字列の一部を置き換えできる</td>
-          <td style="text-align: left"><a href="https://learn.microsoft.com/ja-jp/powershell/module/microsoft.powershell.core/about/about_regular_expressions" target="_blank">About Regular Expressions</a>
+			</tr>
+			<tr>
+					<td style="text-align: left"><input type="checkbox" name="checkbox" value="html"></td>
+					<td style="text-align: left"><code>-replace</code>演算子で文字列の一部を置き換えできる</td>
+					<td style="text-align: left"><a href="https://learn.microsoft.com/ja-jp/powershell/module/microsoft.powershell.core/about/about_regular_expressions" target="_blank">About Regular Expressions</a>
 </td>
-      </tr>
-      <tr>
-          <td style="text-align: left"><input type="checkbox" name="checkbox" value="html"></td>
-          <td style="text-align: left"><code>[regex]</code> クラスを使って複雑な検索・置換ができる</td>
-          <td style="text-align: left"><a href="https://learn.microsoft.com/ja-jp/powershell/module/microsoft.powershell.core/about/about_regular_expressions" target="_blank">About Regular Expressions</a>
+			</tr>
+			<tr>
+					<td style="text-align: left"><input type="checkbox" name="checkbox" value="html"></td>
+					<td style="text-align: left"><code>[regex]</code> クラスを使って複雑な検索・置換ができる</td>
+					<td style="text-align: left"><a href="https://learn.microsoft.com/ja-jp/powershell/module/microsoft.powershell.core/about/about_regular_expressions" target="_blank">About Regular Expressions</a>
 </td>
-      </tr>
-  </tbody>
+			</tr>
+	</tbody>
 </table>
 <h4 id="ステップ23-テキストパース文字列処理parsing-text">ステップ2.3: テキストパース（文字列処理）（Parsing Text）</h4>
 <h5 id="part-1文字列クラスと基本的なテキスト検索">【Part 1】文字列クラスと基本的なテキスト検索</h5>
 <table>
-  <thead>
-      <tr>
-          <th style="text-align: left">Check</th>
-          <th style="text-align: left">Item</th>
-          <th style="text-align: left">Link</th>
-      </tr>
-  </thead>
-  <tbody>
-      <tr>
-          <td style="text-align: left"><input type="checkbox" name="checkbox" value="html"></td>
-          <td style="text-align: left"><code>String</code> クラスの便利なメソッドを使える</td>
-          <td style="text-align: left"><a href="https://devblogs.microsoft.com/powershell/parsing-text-with-powershell-1-3/" target="_blank">Parsing Text with PowerShell (1/3)</a>
+	<thead>
+			<tr>
+					<th style="text-align: left">Check</th>
+					<th style="text-align: left">Item</th>
+					<th style="text-align: left">Link</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td style="text-align: left"><input type="checkbox" name="checkbox" value="html"></td>
+					<td style="text-align: left"><code>String</code> クラスの便利なメソッドを使える</td>
+					<td style="text-align: left"><a href="https://devblogs.microsoft.com/powershell/parsing-text-with-powershell-1-3/" target="_blank">Parsing Text with PowerShell (1/3)</a>
 </td>
-      </tr>
-      <tr>
-          <td style="text-align: left"><input type="checkbox" name="checkbox" value="html"></td>
-          <td style="text-align: left">正規表現の基本を理解している</td>
-          <td style="text-align: left"><a href="https://devblogs.microsoft.com/powershell/parsing-text-with-powershell-1-3/" target="_blank">Parsing Text with PowerShell (1/3)</a>
+			</tr>
+			<tr>
+					<td style="text-align: left"><input type="checkbox" name="checkbox" value="html"></td>
+					<td style="text-align: left">正規表現の基本を理解している</td>
+					<td style="text-align: left"><a href="https://devblogs.microsoft.com/powershell/parsing-text-with-powershell-1-3/" target="_blank">Parsing Text with PowerShell (1/3)</a>
 </td>
-      </tr>
-      <tr>
-          <td style="text-align: left"><input type="checkbox" name="checkbox" value="html"></td>
-          <td style="text-align: left"><code>Select-String</code> コマンドレットでテキスト検索できる</td>
-          <td style="text-align: left"><a href="https://devblogs.microsoft.com/powershell/parsing-text-with-powershell-1-3/" target="_blank">Parsing Text with PowerShell (1/3)</a>
+			</tr>
+			<tr>
+					<td style="text-align: left"><input type="checkbox" name="checkbox" value="html"></td>
+					<td style="text-align: left"><code>Select-String</code> コマンドレットでテキスト検索できる</td>
+					<td style="text-align: left"><a href="https://devblogs.microsoft.com/powershell/parsing-text-with-powershell-1-3/" target="_blank">Parsing Text with PowerShell (1/3)</a>
 </td>
-      </tr>
-  </tbody>
+			</tr>
+	</tbody>
 </table>
 <h5 id="part-2powershell流のパーステクニック">【Part 2】PowerShell流のパーステクニック</h5>
 <table>
-  <thead>
-      <tr>
-          <th style="text-align: left">Check</th>
-          <th style="text-align: left">Item</th>
-          <th style="text-align: left">Link</th>
-      </tr>
-  </thead>
-  <tbody>
-      <tr>
-          <td style="text-align: left"><input type="checkbox" name="checkbox" value="html"></td>
-          <td style="text-align: left"><code>-split</code> 演算子で文字列を分割できる</td>
-          <td style="text-align: left"><a href="https://devblogs.microsoft.com/powershell/parsing-text-with-powershell-2-3/" target="_blank">Parsing Text with PowerShell (2/3)</a>
+	<thead>
+			<tr>
+					<th style="text-align: left">Check</th>
+					<th style="text-align: left">Item</th>
+					<th style="text-align: left">Link</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td style="text-align: left"><input type="checkbox" name="checkbox" value="html"></td>
+					<td style="text-align: left"><code>-split</code> 演算子で文字列を分割できる</td>
+					<td style="text-align: left"><a href="https://devblogs.microsoft.com/powershell/parsing-text-with-powershell-2-3/" target="_blank">Parsing Text with PowerShell (2/3)</a>
 </td>
-      </tr>
-      <tr>
-          <td style="text-align: left"><input type="checkbox" name="checkbox" value="html"></td>
-          <td style="text-align: left"><code>-match</code> 演算子で正規表現一致を行える</td>
-          <td style="text-align: left"><a href="https://devblogs.microsoft.com/powershell/parsing-text-with-powershell-2-3/" target="_blank">Parsing Text with PowerShell (2/3)</a>
+			</tr>
+			<tr>
+					<td style="text-align: left"><input type="checkbox" name="checkbox" value="html"></td>
+					<td style="text-align: left"><code>-match</code> 演算子で正規表現一致を行える</td>
+					<td style="text-align: left"><a href="https://devblogs.microsoft.com/powershell/parsing-text-with-powershell-2-3/" target="_blank">Parsing Text with PowerShell (2/3)</a>
 </td>
-      </tr>
-      <tr>
-          <td style="text-align: left"><input type="checkbox" name="checkbox" value="html"></td>
-          <td style="text-align: left"><code>switch</code> ステートメントでパターンマッチングできる</td>
-          <td style="text-align: left"><a href="https://devblogs.microsoft.com/powershell/parsing-text-with-powershell-2-3/" target="_blank">Parsing Text with PowerShell (2/3)</a>
+			</tr>
+			<tr>
+					<td style="text-align: left"><input type="checkbox" name="checkbox" value="html"></td>
+					<td style="text-align: left"><code>switch</code> ステートメントでパターンマッチングできる</td>
+					<td style="text-align: left"><a href="https://devblogs.microsoft.com/powershell/parsing-text-with-powershell-2-3/" target="_blank">Parsing Text with PowerShell (2/3)</a>
 </td>
-      </tr>
-      <tr>
-          <td style="text-align: left"><input type="checkbox" name="checkbox" value="html"></td>
-          <td style="text-align: left"><code>[regex]</code> クラスで高度な正規表現操作ができる</td>
-          <td style="text-align: left"><a href="https://devblogs.microsoft.com/powershell/parsing-text-with-powershell-2-3/" target="_blank">Parsing Text with PowerShell (2/3)</a>
+			</tr>
+			<tr>
+					<td style="text-align: left"><input type="checkbox" name="checkbox" value="html"></td>
+					<td style="text-align: left"><code>[regex]</code> クラスで高度な正規表現操作ができる</td>
+					<td style="text-align: left"><a href="https://devblogs.microsoft.com/powershell/parsing-text-with-powershell-2-3/" target="_blank">Parsing Text with PowerShell (2/3)</a>
 </td>
-      </tr>
-  </tbody>
+			</tr>
+	</tbody>
 </table>
 <h5 id="part-3実践編switchを使ったパーサー作成">【Part 3】実践編：switchを使ったパーサー作成</h5>
 <table>
-  <thead>
-      <tr>
-          <th style="text-align: left">Check</th>
-          <th style="text-align: left">Item</th>
-          <th style="text-align: left">Link</th>
-      </tr>
-  </thead>
-  <tbody>
-      <tr>
-          <td style="text-align: left"><input type="checkbox" name="checkbox" value="html"></td>
-          <td style="text-align: left"><code>switch</code> 文を使って実践的なパーサーを作成できる</td>
-          <td style="text-align: left"><a href="https://devblogs.microsoft.com/powershell/parsing-text-with-powershell-3-3/" target="_blank">Parsing Text with PowerShell (3/3)</a>
+	<thead>
+			<tr>
+					<th style="text-align: left">Check</th>
+					<th style="text-align: left">Item</th>
+					<th style="text-align: left">Link</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td style="text-align: left"><input type="checkbox" name="checkbox" value="html"></td>
+					<td style="text-align: left"><code>switch</code> 文を使って実践的なパーサーを作成できる</td>
+					<td style="text-align: left"><a href="https://devblogs.microsoft.com/powershell/parsing-text-with-powershell-3-3/" target="_blank">Parsing Text with PowerShell (3/3)</a>
 </td>
-      </tr>
-  </tbody>
+			</tr>
+	</tbody>
 </table>
 <h3 id="ステップ3-実用的なスクリプトを作る">ステップ3: 実用的なスクリプトを作る</h3>
 <table>
-  <thead>
-      <tr>
-          <th style="text-align: left">Check</th>
-          <th style="text-align: left">Item</th>
-          <th style="text-align: left">Link</th>
-      </tr>
-  </thead>
-  <tbody>
-      <tr>
-          <td style="text-align: left"><input type="checkbox" name="checkbox" value="html"></td>
-          <td style="text-align: left">簡単な関数を作成できる</td>
-          <td style="text-align: left"><a href="https://learn.microsoft.com/ja-jp/powershell/module/microsoft.powershell.core/about/about_functions" target="_blank">About Functions</a>
+	<thead>
+			<tr>
+					<th style="text-align: left">Check</th>
+					<th style="text-align: left">Item</th>
+					<th style="text-align: left">Link</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td style="text-align: left"><input type="checkbox" name="checkbox" value="html"></td>
+					<td style="text-align: left">簡単な関数を作成できる</td>
+					<td style="text-align: left"><a href="https://learn.microsoft.com/ja-jp/powershell/module/microsoft.powershell.core/about/about_functions" target="_blank">About Functions</a>
 </td>
-      </tr>
-      <tr>
-          <td style="text-align: left"><input type="checkbox" name="checkbox" value="html"></td>
-          <td style="text-align: left">関数のヘルプ（コメントベースヘルプ）を作成できる</td>
-          <td style="text-align: left"><a href="https://learn.microsoft.com/ja-jp/powershell/module/microsoft.powershell.core/about/about_comment_based_help" target="_blank">About Comment Based Help</a>
+			</tr>
+			<tr>
+					<td style="text-align: left"><input type="checkbox" name="checkbox" value="html"></td>
+					<td style="text-align: left">関数のヘルプ（コメントベースヘルプ）を作成できる</td>
+					<td style="text-align: left"><a href="https://learn.microsoft.com/ja-jp/powershell/module/microsoft.powershell.core/about/about_comment_based_help" target="_blank">About Comment Based Help</a>
 </td>
-      </tr>
-  </tbody>
+			</tr>
+	</tbody>
 </table>
 <h3 id="ステップ4-必要に応じて深掘りする">ステップ4: 必要に応じて深掘りする</h3>
 <table>
-  <thead>
-      <tr>
-          <th style="text-align: left">Check</th>
-          <th style="text-align: left">Item</th>
-          <th style="text-align: left">Link</th>
-      </tr>
-  </thead>
-  <tbody>
-      <tr>
-          <td style="text-align: left"><input type="checkbox" name="checkbox" value="html"></td>
-          <td style="text-align: left">モジュール、オブジェクト操作、エラーハンドリングを理解している</td>
-          <td style="text-align: left"><a href="https://learn.microsoft.com/ja-jp/powershell/scripting/learn/more-powershell-learning" target="_blank">More PowerShell Learning Resources</a>
+	<thead>
+			<tr>
+					<th style="text-align: left">Check</th>
+					<th style="text-align: left">Item</th>
+					<th style="text-align: left">Link</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td style="text-align: left"><input type="checkbox" name="checkbox" value="html"></td>
+					<td style="text-align: left">モジュール、オブジェクト操作、エラーハンドリングを理解している</td>
+					<td style="text-align: left"><a href="https://learn.microsoft.com/ja-jp/powershell/scripting/learn/more-powershell-learning" target="_blank">More PowerShell Learning Resources</a>
 </td>
-      </tr>
-      <tr>
-          <td style="text-align: left"><input type="checkbox" name="checkbox" value="html"></td>
-          <td style="text-align: left">PesterでPowerShellのテストができる</td>
-          <td style="text-align: left"><a href="https://learn.microsoft.com/ja-jp/shows/testing-powershell-with-pester/" target="_blank">Testing PowerShell with Pester</a>
+			</tr>
+			<tr>
+					<td style="text-align: left"><input type="checkbox" name="checkbox" value="html"></td>
+					<td style="text-align: left">PesterでPowerShellのテストができる</td>
+					<td style="text-align: left"><a href="https://learn.microsoft.com/ja-jp/shows/testing-powershell-with-pester/" target="_blank">Testing PowerShell with Pester</a>
 </td>
-      </tr>
-  </tbody>
+			</tr>
+	</tbody>
 </table>
 <h2 id="terms">用語</h2>
 <dl>

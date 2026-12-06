@@ -7,25 +7,25 @@
 	<script>(function(d,e){d[e]=d[e].replace("no-js","js");})(document.documentElement,"className");</script>
 	<meta name="description" content="Directly execute Git Bash Commands from PowerShell">
 		<meta property="og:url" content="https://btklab.github.io/en/solve-the-problem/launch-software_execute_git_bash_commands_on_windows/">
-  <meta property="og:site_name" content="BtkLab&#39;s PowerShell Notes">
-  <meta property="og:title" content="Launch-Software &#34;Execute Linux Commands on Windows&#34;">
-  <meta property="og:description" content="Directly execute Git Bash Commands from PowerShell">
-  <meta property="og:locale" content="en_us">
-  <meta property="og:type" content="article">
-    <meta property="article:section" content="solve-the-problem">
-    <meta property="article:published_time" content="2025-06-15T00:00:00+00:00">
-    <meta property="article:modified_time" content="2025-06-28T00:00:00+00:00">
-    <meta property="article:tag" content="Noun/Software">
-    <meta property="article:tag" content="Name/PowerShell">
-    <meta property="article:tag" content="Name/Pwsh-Sketches">
-    <meta property="article:tag" content="Name/Git">
-    <meta property="article:tag" content="Name/Linux">
-    <meta property="article:tag" content="Verb/Launch">
+	<meta property="og:site_name" content="BtkLab&#39;s PowerShell Notes">
+	<meta property="og:title" content="Launch-Software &#34;Execute Linux Commands on Windows&#34;">
+	<meta property="og:description" content="Directly execute Git Bash Commands from PowerShell">
+	<meta property="og:locale" content="en_us">
+	<meta property="og:type" content="article">
+		<meta property="article:section" content="solve-the-problem">
+		<meta property="article:published_time" content="2025-06-15T00:00:00+00:00">
+		<meta property="article:modified_time" content="2025-06-28T00:00:00+00:00">
+		<meta property="article:tag" content="Noun/Software">
+		<meta property="article:tag" content="Name/PowerShell">
+		<meta property="article:tag" content="Name/Pwsh-Sketches">
+		<meta property="article:tag" content="Name/Git">
+		<meta property="article:tag" content="Name/Linux">
+		<meta property="article:tag" content="Verb/Launch">
 
 		
-  <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="Launch-Software &#34;Execute Linux Commands on Windows&#34;">
-  <meta name="twitter:description" content="Directly execute Git Bash Commands from PowerShell">
+	<meta name="twitter:card" content="summary">
+	<meta name="twitter:title" content="Launch-Software &#34;Execute Linux Commands on Windows&#34;">
+	<meta name="twitter:description" content="Directly execute Git Bash Commands from PowerShell">
 
 	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 	<link rel="dns-prefetch" href="//fonts.googleapis.com">
@@ -188,63 +188,63 @@
 <p>Let&rsquo;s outline the common challenges when using Linux commands in a Windows environment.</p>
 <p><strong>Table: Frustrations/Problems with Linux Command Usage in Windows</strong></p>
 <table>
-  <thead>
-      <tr>
-          <th style="text-align: left">Category</th>
-          <th style="text-align: left">Frustration/Problem</th>
-          <th style="text-align: left">Approach</th>
-      </tr>
-  </thead>
-  <tbody>
-      <tr>
-          <td style="text-align: left"><strong>Startup Overhead</strong></td>
-          <td style="text-align: left">Requires launching Git Bash separately.</td>
-          <td style="text-align: left">I want to execute commands directly from PowerShell.</td>
-      </tr>
-      <tr>
-          <td style="text-align: left"><strong>Command Path Management</strong></td>
-          <td style="text-align: left">You need to be aware of the executable paths for Git Bash commands. It&rsquo;s hard to remember them.</td>
-          <td style="text-align: left">Automate path resolution to enable simple command execution.</td>
-      </tr>
-      <tr>
-          <td style="text-align: left"><strong>Shell Switching</strong></td>
-          <td style="text-align: left">Switching between PowerShell and Git Bash disrupts workflow and focus.</td>
-          <td style="text-align: left">Enable command execution within a unified PowerShell environment.</td>
-      </tr>
-      <tr>
-          <td style="text-align: left"><strong>Output Handling</strong></td>
-          <td style="text-align: left">It can be difficult to smoothly handle Git Bash command output in PowerShell.</td>
-          <td style="text-align: left">I want to handle standard input/output with PowerShell pipelines.</td>
-      </tr>
-  </tbody>
+	<thead>
+			<tr>
+					<th style="text-align: left">Category</th>
+					<th style="text-align: left">Frustration/Problem</th>
+					<th style="text-align: left">Approach</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td style="text-align: left"><strong>Startup Overhead</strong></td>
+					<td style="text-align: left">Requires launching Git Bash separately.</td>
+					<td style="text-align: left">I want to execute commands directly from PowerShell.</td>
+			</tr>
+			<tr>
+					<td style="text-align: left"><strong>Command Path Management</strong></td>
+					<td style="text-align: left">You need to be aware of the executable paths for Git Bash commands. It&rsquo;s hard to remember them.</td>
+					<td style="text-align: left">Automate path resolution to enable simple command execution.</td>
+			</tr>
+			<tr>
+					<td style="text-align: left"><strong>Shell Switching</strong></td>
+					<td style="text-align: left">Switching between PowerShell and Git Bash disrupts workflow and focus.</td>
+					<td style="text-align: left">Enable command execution within a unified PowerShell environment.</td>
+			</tr>
+			<tr>
+					<td style="text-align: left"><strong>Output Handling</strong></td>
+					<td style="text-align: left">It can be difficult to smoothly handle Git Bash command output in PowerShell.</td>
+					<td style="text-align: left">I want to handle standard input/output with PowerShell pipelines.</td>
+			</tr>
+	</tbody>
 </table>
 <h3 id="devising-a-plan">2. Devising a Plan</h3>
 <p>Here&rsquo;s the implementation strategy for a PowerShell script that directly executes Git Bash commands from PowerShell.</p>
 <table>
-  <thead>
-      <tr>
-          <th style="text-align: left">Challenge</th>
-          <th style="text-align: left">Solution Plan</th>
-      </tr>
-  </thead>
-  <tbody>
-      <tr>
-          <td style="text-align: left"><strong>Rapid Startup</strong></td>
-          <td style="text-align: left">Create a PowerShell wrapper function to call Git Bash commands.</td>
-      </tr>
-      <tr>
-          <td style="text-align: left"><strong>Path Abstraction</strong></td>
-          <td style="text-align: left">Automatically detect the Git for Windows installation path, or allow it to be specified in settings.</td>
-      </tr>
-      <tr>
-          <td style="text-align: left"><strong>Seamless Integration</strong></td>
-          <td style="text-align: left">Pass arguments directly to Git Bash commands and return results to the PowerShell stream.</td>
-      </tr>
-      <tr>
-          <td style="text-align: left"><strong>PowerShell Integration</strong></td>
-          <td style="text-align: left">Support input/output via pipelines.</td>
-      </tr>
-  </tbody>
+	<thead>
+			<tr>
+					<th style="text-align: left">Challenge</th>
+					<th style="text-align: left">Solution Plan</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td style="text-align: left"><strong>Rapid Startup</strong></td>
+					<td style="text-align: left">Create a PowerShell wrapper function to call Git Bash commands.</td>
+			</tr>
+			<tr>
+					<td style="text-align: left"><strong>Path Abstraction</strong></td>
+					<td style="text-align: left">Automatically detect the Git for Windows installation path, or allow it to be specified in settings.</td>
+			</tr>
+			<tr>
+					<td style="text-align: left"><strong>Seamless Integration</strong></td>
+					<td style="text-align: left">Pass arguments directly to Git Bash commands and return results to the PowerShell stream.</td>
+			</tr>
+			<tr>
+					<td style="text-align: left"><strong>PowerShell Integration</strong></td>
+					<td style="text-align: left">Support input/output via pipelines.</td>
+			</tr>
+	</tbody>
 </table>
 <p><strong>Note</strong>: This time, Git Bash command output will be treated as plain text rather than converted into PowerShell objects. (Implementing the conversion for all the numerous Git Bash commands is beyond my scope.)</p>
 <h3 id="carrying-out-the-plan">3. Carrying Out the Plan</h3>
@@ -511,36 +511,36 @@ You can also use the alias, as shown below. I&rsquo;ll use the alias for the res
 <p>These goals have been largely met, and the <a href="https://github.com/btklab/pwsh-sketches/blob/main/src/Invoke-GitBash_function.ps1" target="_blank">Invoke-GitBash</a>
  command has proven to be an extremely useful tool for users like me who frequently use Linux commands on Windows.</p>
 <table>
-  <thead>
-      <tr>
-          <th style="text-align: left">Challenge</th>
-          <th style="text-align: left">Result</th>
-          <th style="text-align: left">Evaluation</th>
-      </tr>
-  </thead>
-  <tbody>
-      <tr>
-          <td style="text-align: left"><strong>Startup Overhead</strong></td>
-          <td style="text-align: left">Can directly execute Git Bash commands from PowerShell.</td>
-          <td style="text-align: left">✅</td>
-      </tr>
-      <tr>
-          <td style="text-align: left"><strong>Command Path Management</strong></td>
-          <td style="text-align: left"><a href="https://github.com/btklab/pwsh-sketches/blob/main/src/Invoke-GitBash_function.ps1" target="_blank">Invoke-GitBash</a>
+	<thead>
+			<tr>
+					<th style="text-align: left">Challenge</th>
+					<th style="text-align: left">Result</th>
+					<th style="text-align: left">Evaluation</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td style="text-align: left"><strong>Startup Overhead</strong></td>
+					<td style="text-align: left">Can directly execute Git Bash commands from PowerShell.</td>
+					<td style="text-align: left">✅</td>
+			</tr>
+			<tr>
+					<td style="text-align: left"><strong>Command Path Management</strong></td>
+					<td style="text-align: left"><a href="https://github.com/btklab/pwsh-sketches/blob/main/src/Invoke-GitBash_function.ps1" target="_blank">Invoke-GitBash</a>
  resolves the Git Bash executable path, so I don&rsquo;t have to worry about it.</td>
-          <td style="text-align: left">✅</td>
-      </tr>
-      <tr>
-          <td style="text-align: left"><strong>Shell Switching</strong></td>
-          <td style="text-align: left">No shell switching needed as everything is done within the PowerShell environment.</td>
-          <td style="text-align: left">✅</td>
-      </tr>
-      <tr>
-          <td style="text-align: left"><strong>Output Handling</strong></td>
-          <td style="text-align: left">Git Bash command input and output can be passed via PowerShell pipelines.</td>
-          <td style="text-align: left">✅</td>
-      </tr>
-  </tbody>
+					<td style="text-align: left">✅</td>
+			</tr>
+			<tr>
+					<td style="text-align: left"><strong>Shell Switching</strong></td>
+					<td style="text-align: left">No shell switching needed as everything is done within the PowerShell environment.</td>
+					<td style="text-align: left">✅</td>
+			</tr>
+			<tr>
+					<td style="text-align: left"><strong>Output Handling</strong></td>
+					<td style="text-align: left">Git Bash command input and output can be passed via PowerShell pipelines.</td>
+					<td style="text-align: left">✅</td>
+			</tr>
+	</tbody>
 </table>
 <h2 id="terms">Terms</h2>
 <p>To deepen your understanding and enhance your learning through links and shortcuts, here are some relevant technical terms:</p>
