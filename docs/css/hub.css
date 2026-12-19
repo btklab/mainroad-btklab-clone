@@ -1,0 +1,87 @@
+.hub-main {
+  padding: 24px 0 32px;
+}
+
+.hub-notice {
+  border-left: 3px solid #e22d30;
+  background: #f7f7f7;
+  padding: 10px 14px;
+  margin-bottom: 24px;
+  font-size: 0.95rem;
+}
+
+.hub-columns {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px 48px;
+}
+
+.hub-col h2 {
+  font-size: 1.05rem;
+  margin: 0 0 12px;
+  padding-bottom: 6px;
+  border-bottom: 2px solid #e22d30;
+}
+
+.hub-col ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.hub-col li {
+  margin: 8px 0;
+}
+
+.hub-col a {
+  text-decoration: underline;
+}
+
+@media (max-width: 640px) {
+  .hub-columns {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+}
+
+.hub-heading {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  border-bottom: 2px solid #b7282e;
+  padding-bottom: 6px;
+  margin-bottom: 14px;
+}
+
+.hub-svg {
+  display: block;
+  flex-shrink: 0;
+}
+
+.hub-svg--heading {
+  width: 1.15em;
+  height: 1.15em;
+  color: #b7282e;
+}
+
+.hub-icon-list > li {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  margin-bottom: 14px;
+}
+
+.hub-svg--item {
+  width: 1.05em;
+  height: 1.05em;
+  margin-top: 0.25em;
+  color: #555;
+}
+
+.hub-col a {
+  font-weight: 700;
+}
+
+.hub-icon-list--guides .hub-svg--item {
+  color: #666;
+}
