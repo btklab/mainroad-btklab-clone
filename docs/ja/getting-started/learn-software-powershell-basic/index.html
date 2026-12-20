@@ -154,49 +154,24 @@
 		</header>
 		
 <div class="post__toc toc">
-	<div class="toc__title">目次</div>
-	<div class="toc__menu">
-		<nav id="TableOfContents">
+	<details class="toc__details">
+		<summary class="toc__title">目次</summary>
+		<div class="toc__menu">
+			<nav id="TableOfContents">
   <ul>
     <li><a href="#はじめに">はじめに</a></li>
     <li><a href="#前提条件">前提条件</a></li>
-    <li><a href="#コマンドを入力する">コマンドを入力する</a>
-      <ul>
-        <li><a href="#基本の操作">基本の操作</a></li>
-        <li><a href="#入力補完を用いて楽をする">入力補完を用いて楽をする</a></li>
-        <li><a href="#短縮名エイリアスで楽に入力する">短縮名（エイリアス）で楽に入力する</a></li>
-      </ul>
-    </li>
+    <li><a href="#コマンドを入力する">コマンドを入力する</a></li>
     <li><a href="#コマンドのヘルプを読む">コマンドのヘルプを読む</a></li>
     <li><a href="#コマンドを検索する">コマンドを検索する</a></li>
-    <li><a href="#everyday-operation">日常的なコマンド操作</a>
-      <ul>
-        <li><a href="#ls">ls (Get-ChildItem)</a></li>
-        <li><a href="#cd">cd (Set-Location)</a></li>
-        <li><a href="#pushd">pushd (Push-Location)</a></li>
-        <li><a href="#popd">popd (Pop-Location)</a></li>
-        <li><a href="#ii">ii (Invoke-Item)</a></li>
-        <li><a href="#mkdir">mkdir (New-Item)</a></li>
-        <li><a href="#ni">ni (New-Item)</a></li>
-        <li><a href="#mv">mv (Move-Item)</a></li>
-        <li><a href="#cp">cp (Copy-Item)</a></li>
-        <li><a href="#rm">rm (Remove-Item)</a></li>
-        <li><a href="#ren">ren (Rename-Item)</a></li>
-      </ul>
-    </li>
-    <li><a href="#checklist">📋 PowerShell初心者向け 学習チェックリスト</a>
-      <ul>
-        <li><a href="#ステップ1-powershellの基本を理解する">ステップ1: PowerShellの基本を理解する</a></li>
-        <li><a href="#ステップ2-テキスト処理とデータ操作">ステップ2: テキスト処理とデータ操作</a></li>
-        <li><a href="#ステップ3-実用的なスクリプトを作る">ステップ3: 実用的なスクリプトを作る</a></li>
-        <li><a href="#ステップ4-必要に応じて深掘りする">ステップ4: 必要に応じて深掘りする</a></li>
-      </ul>
-    </li>
+    <li><a href="#everyday-operation">日常的なコマンド操作</a></li>
+    <li><a href="#checklist">📋 PowerShell初心者向け 学習チェックリスト</a></li>
     <li><a href="#terms">用語</a></li>
     <li><a href="#links">関連リンク</a></li>
   </ul>
 </nav>
-	</div>
+		</div>
+	</details>
 </div><div class="content post__content clearfix">
 			<h2 id="はじめに">はじめに</h2>
 <p>PowerShellを用いて「シェル（コマンドラインインターフェイス）」でコンピュータを操作する方法を学ぶ。当記事で紹介するのは、PowerShellへの文字列入力の仕方とコツ、それから、ぼくが日常的によく使うコマンドだ。</p>
@@ -1221,6 +1196,16 @@
 </ul>
 
 		</div>
+		<section class="post__backlinks backlinks">
+  <h2 class="backlinks__title">参照されている記事</h2>
+  <div class="content">
+    <ul>
+      <li><a href="../../../ja/getting-started/install-software-pwsh-sketches/index.html">Install-Software &#34;pwsh-sketches&#34;</a>
+        <p class="post__description">自家製スクリプト&#34;pwsh-sketches&#34;をGitHub経由でインストール。</p>
+      </li>
+    </ul>
+  </div>
+</section>
 		<footer class="post__footer">
 			
 <div class="post__tags tags clearfix">
@@ -1282,6 +1267,11 @@
 </footer>
 	</div>
 <script async defer src="../../../js/menu.js"></script>
+<a class="floating-top" href="#top" aria-label="ページトップへ戻る" title="ページトップへ戻る">
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+    <path d="M12 19V5M5 12l7-7 7 7" />
+  </svg>
+</a>
 <div class="bmc-float" aria-label="Buy Me a Coffee">
   
   <a
