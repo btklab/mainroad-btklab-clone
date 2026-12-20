@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>2026-12 on BtkLab&#39;s PowerShell Notes</title>
+		<link>https://btklab.github.io/en/archives/2026-12/</link>
+		<description>Recent content in 2026-12 on BtkLab&#39;s PowerShell Notes</description>
+		<generator>Hugo</generator>
+		<language>en-us</language>
+		
+		
+		
+		
+			<lastBuildDate>Sun, 20 Dec 2026 00:00:00 +0000</lastBuildDate>
+		
+			<atom:link href="https://btklab.github.io/en/archives/2026-12/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Think-Environment &#34;Project Directory Structure&#34;</title>
+				<link>https://btklab.github.io/en/solve-the-problem/think-environment_project_directory_structure/</link>
+				<pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+				<guid>https://btklab.github.io/en/solve-the-problem/think-environment_project_directory_structure/</guid>
+				<description>&lt;p&gt;How can we leave project information in a form that the next person can understand? Let’s use directory structure as a starting point for thinking about how information is collected, classified, searched, and reused.&lt;/p&gt;&#xA;&lt;h2 id=&#34;about-this-article&#34;&gt;About This Article&lt;/h2&gt;&#xA;&lt;p&gt;Creating a directory for each project or case is still a common way to manage work. But creating a project directory and organizing the files that accumulate inside it are two different problems.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

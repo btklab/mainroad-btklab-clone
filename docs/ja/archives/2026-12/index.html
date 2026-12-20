@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html class="no-js" lang="ja">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>2026-12 - BtkLab&#39;s PowerShell Notes</title>
+	<script>(function(d,e){d[e]=d[e].replace("no-js","js");})(document.documentElement,"className");</script>
+	<meta name="description" content="">
+		<meta property="og:url" content="https://btklab.github.io/ja/archives/2026-12/">
+	<meta property="og:site_name" content="BtkLab&#39;s PowerShell Notes">
+	<meta property="og:title" content="2026-12">
+	<meta property="og:description" content="btklab&#39;s blog.">
+	<meta property="og:locale" content="ja_jp">
+	<meta property="og:type" content="website">
+
+		
+	<meta name="twitter:card" content="summary">
+	<meta name="twitter:title" content="2026-12">
+	<meta name="twitter:description" content="btklab&#39;s blog.">
+
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link rel="dns-prefetch" href="//fonts.googleapis.com">
+	<link rel="dns-prefetch" href="//fonts.gstatic.com">
+	<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Open+Sans:400,400i,700">
+
+	<link rel="stylesheet" href="../../../css/style.css">
+	
+	<link rel="alternate" type="application/rss+xml" href="../../../ja/archives/2026-12/index.xml" title="BtkLab's PowerShell Notes">
+
+	<link rel="shortcut icon" href="../../../favicon.ico">
+		
+		
+</head>
+<body class="body">
+	<div class="container container--outer">
+		<header class="header">
+    <div class="container header__container">
+        
+	<div class="logo logo--mixed">
+		<a class="logo__link" href="../../../ja/index.html" title="BtkLab&#39;s PowerShell Notes" rel="home">
+			<div class="logo__item logo__imagebox">
+					<img class="logo__img" src="../../../img/logo_an_owl_hood_boy.png">
+				</div><div class="logo__item logo__text">
+					<div class="logo__title">BtkLab&#39;s PowerShell Notes</div>
+					<div class="logo__tagline">Small Tools, Curious Minds 🚀</div>
+				</div>
+		</a>
+	</div>
+        
+<nav class="menu">
+	<button class="menu__btn" aria-haspopup="true" aria-expanded="false" tabindex="0">
+		<span class="menu__btn-title" tabindex="-1">メニュー</span>
+	</button>
+	<ul class="menu__list">
+		<li class="menu__item">
+			<a class="menu__link" href="../../../ja/index.html">
+				
+				<span class="menu__text">Home</span>
+				
+			</a>
+		</li>
+		<li class="menu__item">
+			<a class="menu__link" href="../../../ja/getting-started/index.html">
+				
+				<span class="menu__text">はじめる</span>
+				
+			</a>
+		</li>
+		<li class="menu__item">
+			<a class="menu__link" href="../../../ja/solve-the-problem/index.html">
+				
+				<span class="menu__text">問題をとく</span>
+				
+			</a>
+		</li>
+		<li class="menu__item">
+			<a class="menu__link" href="../../../ja/random-thoughts/index.html">
+				
+				<span class="menu__text">ランダムな考え</span>
+				
+			</a>
+		</li>
+		<li class="menu__item">
+			<a class="menu__link" href="../../../ja/about/index.html">
+				
+				<span class="menu__text">このサイトについて</span>
+				
+			</a>
+		</li>
+	</ul>
+</nav>
+
+    </div>
+    <div class="site-language-switch-wrap">
+    <a class="site-language-switch"
+       href="../../../en/archives/2026-12/"
+       hreflang="en"
+       lang="en"
+       aria-label="Switch to English"
+       title="Switch to English">
+        <span aria-hidden="true">🌐</span>
+        <span>EN</span>
+    </a>
+</div>
+    <link rel="stylesheet" href="https://btklab.github.io/lightbox2/css/lightbox.css" type="text/css" />
+    <link rel="stylesheet" href="https://btklab.github.io/css/custom.css" type="text/css" media="all" />
+    <link rel="stylesheet" href="https://btklab.github.io/css/bmc.css" type="text/css" media="all" />
+    <link rel="stylesheet" href="https://btklab.github.io/css/hub.css" type="text/css" media="all" />
+</header>
+
+		<div class="wrapper flex">
+			<div class="primary">
+			
+  <div class="content">
+    <h2>2026-12</h2>
+    
+    
+    
+      
+      
+      
+        
+      
+    
+    
+    <h3>Getting Started</h3>
+    <ul>
+        <li><strong>Think</strong>
+        <ul>
+            <li>
+                <a href="../../../ja/solve-the-problem/think-environment_project_directory_structure/index.html">Think-Environment &#34;プロジェクトのディレクトリ構造を考える&#34;</a>
+            </li>
+        </ul>
+        </li>
+    </ul>
+    
+    
+  </div>
+
+			</div>
+			
+				
+<aside class="sidebar"><div class="widget-search widget">
+	<form class="widget-search__form" role="search" method="get" action="https://google.com/search">
+		<input class="widget-search__field" type="search" placeholder="検索…" value="" name="q" aria-label="検索…">
+		<input class="widget-search__submit" type="submit" value="Search">
+		<input type="hidden" name="sitesearch" value="https://btklab.github.io/">
+	</form>
+</div><div class="widget-archives widget">
+	<h4 class="widget__title">このサイトについて</h4>
+	<div class="widget__content">
+		<div class="authorbox clearfix">
+			<figure class="authorbox__avatar">
+				<img alt="btklab avatar" src="../../../img/logo_an_owl_hood_boy2.png" class="avatar" height="90" width="90">
+			</figure>
+			
+			<div class="authorbox__description">
+				小さな不便から、小さな道具を作る。PowerShellやスクリプトを使って、日々の作業にちょっとした道具を追加しています。AIと一緒に試したり、考えたり、時には脱線したり。実際に動くコードと、その道具が生まれるまでの話を記録しています。
+			</div>
+		</div>
+	</div>
+</div>
+
+
+<div class="widget-recent widget">
+	<h4 class="widget__title">最近の投稿</h4>
+	<div class="widget__content">
+		<ul class="widget__list">
+			<li class="widget__item"><a class="widget__link" href="../../../ja/solve-the-problem/think-environment_project_directory_structure/index.html">Think-Environment &#34;プロジェクトのディレクトリ構造を考える&#34;</a></li>
+			<li class="widget__item"><a class="widget__link" href="../../../ja/solve-the-problem/launch-software_execute_git_bash_commands_on_windows/index.html">Launch-Software &#34;Windows上でLinuxコマンドを実行する&#34;</a></li>
+			<li class="widget__item"><a class="widget__link" href="../../../ja/getting-started/install-software_graphviz/index.html">Install-Software &#34;Graphviz&#34;</a></li>
+			<li class="widget__item"><a class="widget__link" href="../../../ja/getting-started/install-software_plantuml/index.html">Install-Software &#34;PlantUML&#34;</a></li>
+			<li class="widget__item"><a class="widget__link" href="../../../ja/solve-the-problem/launch-software_run_anything_from_a_plain_text_link/index.html">Launch-Software &#34;プレーンテキストリンクを用いた汎用ランチャーの実装&#34;</a></li>
+			<li class="widget__item"><a class="widget__link" href="../../../ja/getting-started/install-software-python/index.html">Install-Software &#34;Python&#34;</a></li>
+			<li class="widget__item"><a class="widget__link" href="../../../ja/getting-started/install-software-pwsh-sketches/index.html">Install-Software &#34;pwsh-sketches&#34;</a></li>
+			<li class="widget__item"><a class="widget__link" href="../../../ja/solve-the-problem/think-environment_working_directory_structure/index.html">Think-Environment &#34;シェル操作のためのディレクトリ構造を考える&#34;</a></li>
+			<li class="widget__item"><a class="widget__link" href="../../../ja/getting-started/install-software-git/index.html">Install-Software &#34;Git&#34;</a></li>
+			<li class="widget__item"><a class="widget__link" href="../../../ja/getting-started/learn-software-powershell-basic/index.html">Learn-Software &#34;PowerShell&#34; -Basic</a></li>
+		</ul>
+	</div>
+</div>
+<div class="widget-taglist widget">
+    <h4 class="widget__title">タグ</h4>
+    <div class="widget__content">
+        <ul class="widget__list">
+            <li class="widget__item">
+                <a class="widget__link" href="../../../ja/tags/name/excel/index.html">Name / Excel</a>&nbsp;
+                <span class="widget__counter widget__counter--bubble">1</span>
+                </li>
+            <li class="widget__item">
+                <a class="widget__link" href="../../../ja/tags/name/git/index.html">Name / Git</a>&nbsp;
+                <span class="widget__counter widget__counter--bubble">3</span>
+                </li>
+            <li class="widget__item">
+                <a class="widget__link" href="../../../ja/tags/name/github/index.html">Name / GitHub</a>&nbsp;
+                <span class="widget__counter widget__counter--bubble">1</span>
+                </li>
+            <li class="widget__item">
+                <a class="widget__link" href="../../../ja/tags/name/graphviz/index.html">Name / Graphviz</a>&nbsp;
+                <span class="widget__counter widget__counter--bubble">1</span>
+                </li>
+            <li class="widget__item">
+                <a class="widget__link" href="../../../ja/tags/name/linux/index.html">Name / Linux</a>&nbsp;
+                <span class="widget__counter widget__counter--bubble">1</span>
+                </li>
+            <li class="widget__item">
+                <a class="widget__link" href="../../../ja/tags/name/plantuml/index.html">Name / PlantUML</a>&nbsp;
+                <span class="widget__counter widget__counter--bubble">1</span>
+                </li>
+            <li class="widget__item">
+                <a class="widget__link" href="../../../ja/tags/name/powershell/index.html">Name / PowerShell</a>&nbsp;
+                <span class="widget__counter widget__counter--bubble">6</span>
+                </li>
+            <li class="widget__item">
+                <a class="widget__link" href="../../../ja/tags/name/pwsh-sketches/index.html">Name / Pwsh-Sketches</a>&nbsp;
+                <span class="widget__counter widget__counter--bubble">3</span>
+                </li>
+            <li class="widget__item">
+                <a class="widget__link" href="../../../ja/tags/name/python/index.html">Name / Python</a>&nbsp;
+                <span class="widget__counter widget__counter--bubble">1</span>
+                </li>
+            <li class="widget__item">
+                <a class="widget__link" href="../../../ja/tags/name/windows-terminal/index.html">Name / Windows Terminal</a>&nbsp;
+                <span class="widget__counter widget__counter--bubble">1</span>
+                </li>
+            <li class="widget__item">
+                <a class="widget__link" href="../../../ja/tags/name/winget/index.html">Name / WinGet</a>&nbsp;
+                <span class="widget__counter widget__counter--bubble">6</span>
+                </li>
+            <li class="widget__item">
+                <a class="widget__link" href="../../../ja/tags/noun/environment/index.html">Noun / Environment</a>&nbsp;
+                <span class="widget__counter widget__counter--bubble">2</span>
+                </li>
+            <li class="widget__item">
+                <a class="widget__link" href="../../../ja/tags/noun/software/index.html">Noun / Software</a>&nbsp;
+                <span class="widget__counter widget__counter--bubble">13</span>
+                </li>
+            <li class="widget__item">
+                <a class="widget__link" href="../../../ja/tags/opt/basic/index.html">Opt / Basic</a>&nbsp;
+                <span class="widget__counter widget__counter--bubble">2</span>
+                </li>
+            <li class="widget__item">
+                <a class="widget__link" href="../../../ja/tags/type/datavisualization/index.html">Type / DataVisualization</a>&nbsp;
+                <span class="widget__counter widget__counter--bubble">2</span>
+                </li>
+            <li class="widget__item">
+                <a class="widget__link" href="../../../ja/tags/type/launcher/index.html">Type / Launcher</a>&nbsp;
+                <span class="widget__counter widget__counter--bubble">2</span>
+                </li>
+            <li class="widget__item">
+                <a class="widget__link" href="../../../ja/tags/verb/install/index.html">Verb / Install</a>&nbsp;
+                <span class="widget__counter widget__counter--bubble">8</span>
+                </li>
+            <li class="widget__item">
+                <a class="widget__link" href="../../../ja/tags/verb/launch/index.html">Verb / Launch</a>&nbsp;
+                <span class="widget__counter widget__counter--bubble">3</span>
+                </li>
+            <li class="widget__item">
+                <a class="widget__link" href="../../../ja/tags/verb/learn/index.html">Verb / Learn</a>&nbsp;
+                <span class="widget__counter widget__counter--bubble">2</span>
+                </li>
+            <li class="widget__item">
+                <a class="widget__link" href="../../../ja/tags/verb/think/index.html">Verb / Think</a>&nbsp;
+                <span class="widget__counter widget__counter--bubble">2</span>
+                </li>
+        </ul>
+    </div>
+</div>
+<div class="widget-archives widget">
+	  <h4 class="widget__title">アーカイブ</h4>
+	  <div class="widget__content">
+		<ul class="widget__list">
+                <li class="widget__item">
+                    <a class="widget__link" href="../../../ja/archives/2025-02/index.html">2025-02</a>&nbsp;
+                    <span class="widget__counter widget__counter--bubble">7</span>
+                    </li>
+                <li class="widget__item">
+                    <a class="widget__link" href="../../../ja/archives/2025-03/index.html">2025-03</a>&nbsp;
+                    <span class="widget__counter widget__counter--bubble">3</span>
+                    </li>
+                <li class="widget__item">
+                    <a class="widget__link" href="../../../ja/archives/2025-04/index.html">2025-04</a>&nbsp;
+                    <span class="widget__counter widget__counter--bubble">3</span>
+                    </li>
+                <li class="widget__item">
+                    <a class="widget__link" href="../../../ja/archives/2025-06/index.html">2025-06</a>&nbsp;
+                    <span class="widget__counter widget__counter--bubble">1</span>
+                    </li>
+                <li class="widget__item">
+                    <a class="widget__link" href="../../../ja/archives/2026-12/index.html">2026-12</a>&nbsp;
+                    <span class="widget__counter widget__counter--bubble">1</span>
+                    </li>
+            
+            <li><a href="../../../ja/archives/index.html">&lt;&lt;</a></li>
+        </ul>
+    </div>
+</div>
+
+</aside>
+			
+		</div>
+		<footer class="footer">
+    <div class="container footer__container flex">
+        
+        <div class="footer__copyright">
+            &copy; 2026 BtkLab&#39;s PowerShell Notes.
+            [<a href="../../../ja/about/">
+                ライセンス
+            </a>].
+            <span class="footer__copyright-credits">このサイトは <a href="https://gohugo.io/" rel="nofollow noopener" target="_blank">Hugo</a> と <a href="https://github.com/Vimux/Mainroad/" rel="nofollow noopener" target="_blank">Mainroad</a> テーマ、それから、 <a href="https://posit.co/downloads/" rel="nofollow noopener" target="_blank">RStudio IDE</a> と <a href="https://pkgs.rstudio.com/blogdown/" rel="nofollow noopener" target="_blank">blogdown</a> パッケージ を用いて生成されています。</span>
+        </div>
+    </div>
+    <script src="https://btklab.github.io/lightbox2/js/lightbox-plus-jquery.min.js"></script>
+</footer>
+	</div>
+<script async defer src="../../../js/menu.js"></script>
+<div class="bmc-float" aria-label="Buy Me a Coffee">
+  
+  <a
+    class="bmc-float__btn"
+    href="https://buymeacoffee.com/btklab"
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Buy me a coffee"
+  >
+    <svg class="bmc-float__icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" >
+      <path d="M18 8h1a4 4 0 0 1 0 8h-1"></path>
+      <path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"></path>
+      <line x1="6" y1="1" x2="6" y2="4"></line>
+      <line x1="10" y1="1" x2="10" y2="4"></line>
+      <line x1="14" y1="1" x2="14" y2="4"></line>
+    </svg>
+    <span class="bmc-float__label">Buy me a coffee</span>
+  </a>
+</div>
+
+</body>
+</html>

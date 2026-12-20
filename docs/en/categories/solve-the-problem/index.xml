@@ -14,6 +14,13 @@
 		
 			<atom:link href="https://btklab.github.io/en/categories/solve-the-problem/index.xml" rel="self" type="application/rss+xml" />
 			<item>
+				<title>Think-Environment &#34;Project Directory Structure&#34;</title>
+				<link>https://btklab.github.io/en/solve-the-problem/think-environment_project_directory_structure/</link>
+				<pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+				<guid>https://btklab.github.io/en/solve-the-problem/think-environment_project_directory_structure/</guid>
+				<description>&lt;p&gt;How can we leave project information in a form that the next person can understand? Let’s use directory structure as a starting point for thinking about how information is collected, classified, searched, and reused.&lt;/p&gt;&#xA;&lt;h2 id=&#34;about-this-article&#34;&gt;About This Article&lt;/h2&gt;&#xA;&lt;p&gt;Creating a directory for each project or case is still a common way to manage work. But creating a project directory and organizing the files that accumulate inside it are two different problems.&lt;/p&gt;</description>
+			</item>
+			<item>
 				<title>Launch-Software &#34;Execute Linux Commands on Windows&#34;</title>
 				<link>https://btklab.github.io/en/solve-the-problem/launch-software_execute_git_bash_commands_on_windows/</link>
 				<pubDate>Sun, 15 Jun 2025 00:00:00 +0000</pubDate>
@@ -26,6 +33,13 @@
 				<pubDate>Sat, 19 Apr 2025 00:00:00 +0000</pubDate>
 				<guid>https://btklab.github.io/en/solve-the-problem/launch-software_run_anything_from_a_plain_text_link/</guid>
 				<description>&lt;h2 id=&#34;intro&#34;&gt;Introduction&lt;/h2&gt;&#xA;&lt;blockquote&gt;&#xA;&lt;p&gt;&lt;strong&gt;Summary&lt;/strong&gt;: This is the article of developing &amp;ldquo;&lt;a href=&#34;https://github.com/btklab/pwsh-sketches/blob/main/src/Invoke-Link_function.ps1&#34; target=&#34;_blank&#34;&gt;Invoke-Link&lt;/a&gt;&#xD;&#xA; (Alias:&lt;code&gt;i&lt;/code&gt;),&amp;rdquo; a PowerShell script for CLI that launches applications from links written in a text file.&lt;/p&gt;&#xA;&lt;/blockquote&gt;&#xA;&lt;p&gt;Windows shortcut files are convenient. By registering frequently used applications, web links, and file paths, you gain quick access to them. You can casually place these shortcut files on your desktop or in any folder.&lt;/p&gt;&#xA;&lt;p&gt;However, I&amp;rsquo;ve found some usability issues with these shortcut files. For instance, creating them can be a bit of a hassle. We can&amp;rsquo;t register multiple links in a single shortcut to launch them simultaneously. Moreover, because shortcut files (&lt;code&gt;.lnk&lt;/code&gt;) are binary, tracking changes using version control systems like Git becomes difficult.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Think-Environment &#34;Working Directory Structure&#34;</title>
+				<link>https://btklab.github.io/en/solve-the-problem/think-environment_working_directory_structure/</link>
+				<pubDate>Fri, 07 Mar 2025 00:00:00 +0000</pubDate>
+				<guid>https://btklab.github.io/en/solve-the-problem/think-environment_working_directory_structure/</guid>
+				<description>&lt;h2 id=&#34;introduction&#34;&gt;Introduction&lt;/h2&gt;&#xA;&lt;p&gt;When working with a shell, it is important to first create a safe and efficient workspace. One might initially think of using the user&amp;rsquo;s home directory as a workspace, but this is not very safe. This is because the home directory already contains many directories and files managed by the system. There is a risk of &lt;strong&gt;accidentally deleting these files&lt;/strong&gt; due to command operation mistakes. Here, we create a working directory under the home directory and perform shell operations in that environment. The benefits of this structure are as follows:&lt;/p&gt;</description>
 			</item>
 	</channel>
 </rss>
