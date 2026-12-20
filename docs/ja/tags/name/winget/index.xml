@@ -10,7 +10,7 @@
 		
 		
 		
-			<lastBuildDate>Sat, 19 Dec 2026 00:00:00 +0000</lastBuildDate>
+			<lastBuildDate>Sun, 20 Dec 2026 00:00:00 +0000</lastBuildDate>
 		
 			<atom:link href="https://btklab.github.io/ja/tags/name/winget/index.xml" rel="self" type="application/rss+xml" />
 			<item>
@@ -39,14 +39,14 @@
 				<link>https://btklab.github.io/ja/getting-started/install-software-git/</link>
 				<pubDate>Tue, 18 Feb 2025 00:00:00 +0000</pubDate>
 				<guid>https://btklab.github.io/ja/getting-started/install-software-git/</guid>
-				<description>&lt;h2 id=&#34;はじめに&#34;&gt;はじめに&lt;/h2&gt;&#xA;&lt;p&gt;パッケージ管理システム「&lt;a href=&#34;https://learn.microsoft.com/ja-jp/windows/package-manager/winget/&#34; target=&#34;_blank&#34;&gt;WinGet&lt;/a&gt;&#xD;&#xA;」を用いて、Windows OS上にバージョン管理システム「&lt;a href=&#34;https://git-scm.com/&#34; target=&#34;_blank&#34;&gt;Git&lt;/a&gt;&#xD;&#xA;」をインストールする。&lt;/p&gt;&#xA;&lt;h2 id=&#34;前提条件&#34;&gt;前提条件&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;✓ &lt;a href=&#34;../install-software-powershell/index.html&#34;&gt;PowerShellのインストール&lt;/a&gt;&#xD;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;✓ &lt;a href=&#34;../install-software-winget/index.html&#34;&gt;WinGetのインストール&lt;/a&gt;&#xD;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;✓ 検証した環境は&lt;a href=&#34;../../getting-started/index.html&#34;&gt;こちら&lt;/a&gt;&#xD;&#xA;&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h2 id=&#34;インストール&#34;&gt;インストール&lt;/h2&gt;&#xA;&lt;p&gt;パッケージ管理ツール「&lt;a href=&#34;https://learn.microsoft.com/ja-jp/windows/package-manager/winget/&#34; target=&#34;_blank&#34;&gt;WinGet&lt;/a&gt;&#xD;&#xA;」を用いて&amp;quot;&lt;strong&gt;Git&lt;/strong&gt;&amp;ldquo;のインストール方法を紹介する。&#xA;コマンドプロンプトもしくはPowerShellを起動し：&lt;/p&gt;</description>
+				<description>&lt;h2 id=&#34;はじめに&#34;&gt;はじめに&lt;/h2&gt;&#xA;&lt;p&gt;パッケージ管理システム「&lt;a href=&#34;https://learn.microsoft.com/ja-jp/windows/package-manager/winget/&#34; target=&#34;_blank&#34;&gt;WinGet&lt;/a&gt;&#xD;&#xA;」を用いて、Windows OS上にバージョン管理システム「&lt;a href=&#34;https://git-scm.com/&#34; target=&#34;_blank&#34;&gt;Git&lt;/a&gt;&#xD;&#xA;」をインストールする。&lt;/p&gt;&#xA;&lt;h2 id=&#34;前提条件&#34;&gt;前提条件&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;✓ &lt;a href=&#34;../install-software-powershell/index.html&#34;&gt;PowerShellのインストール&lt;/a&gt;&#xD;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;✓ 検証した環境は&lt;a href=&#34;../../getting-started/index.html&#34;&gt;こちら&lt;/a&gt;&#xD;&#xA;&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h2 id=&#34;インストール&#34;&gt;インストール&lt;/h2&gt;&#xA;&lt;p&gt;パッケージ管理ツール「&lt;a href=&#34;https://learn.microsoft.com/ja-jp/windows/package-manager/winget/&#34; target=&#34;_blank&#34;&gt;WinGet&lt;/a&gt;&#xD;&#xA;」を用いて&amp;quot;&lt;strong&gt;Git&lt;/strong&gt;&amp;ldquo;のインストール方法を紹介する。&#xA;コマンドプロンプトもしくはPowerShellを起動し：&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>Install-Software &#34;PowerShell&#34;</title>
 				<link>https://btklab.github.io/ja/getting-started/install-software-powershell/</link>
 				<pubDate>Sun, 02 Feb 2025 00:00:00 +0000</pubDate>
 				<guid>https://btklab.github.io/ja/getting-started/install-software-powershell/</guid>
-				<description>&lt;h2 id=&#34;intro&#34;&gt;はじめに&lt;/h2&gt;&#xA;&lt;p&gt;Windows OS上に最新版のPowerShellをインストールする。&lt;/p&gt;&#xA;&lt;h2 id=&#34;prerequisites&#34;&gt;前提条件&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;✓ &lt;a href=&#34;../install-software-winget/index.html&#34;&gt;WinGet&lt;/a&gt;&#xD;&#xA;のインストール&lt;/li&gt;&#xA;&lt;li&gt;✓ 検証した環境は&lt;a href=&#34;../../getting-started/index.html&#34;&gt;こちら&lt;/a&gt;&#xD;&#xA;&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h2 id=&#34;installation&#34;&gt;インストール&lt;/h2&gt;&#xA;&lt;p&gt;パッケージ管理ツール「WinGet」を用いたインストール方法を紹介する。&lt;/p&gt;</description>
+				<description>&lt;h2 id=&#34;intro&#34;&gt;はじめに&lt;/h2&gt;&#xA;&lt;p&gt;Windows OS上に最新版のPowerShellをインストールする。&lt;/p&gt;&#xA;&lt;h2 id=&#34;prerequisites&#34;&gt;前提条件&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;✓ 検証した環境は&lt;a href=&#34;../../getting-started/index.html&#34;&gt;こちら&lt;/a&gt;&#xD;&#xA;&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h2 id=&#34;installation&#34;&gt;インストール&lt;/h2&gt;&#xA;&lt;p&gt;パッケージ管理ツール「WinGet」を用いたインストール方法を紹介する。&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>Install-Software &#34;WinGet&#34;</title>
