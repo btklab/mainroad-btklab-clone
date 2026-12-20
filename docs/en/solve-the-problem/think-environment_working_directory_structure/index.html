@@ -146,25 +146,22 @@
 		</header>
 		
 <div class="post__toc toc">
-	<div class="toc__title">Page content</div>
-	<div class="toc__menu">
-		<nav id="TableOfContents">
+	<details class="toc__details">
+		<summary class="toc__title">Page content</summary>
+		<div class="toc__menu">
+			<nav id="TableOfContents">
   <ul>
     <li><a href="#introduction">Introduction</a></li>
     <li><a href="#prerequisites">Prerequisites</a></li>
     <li><a href="#structure-of-the-working-directory">Structure of the Working Directory</a></li>
-    <li><a href="#creating-the-working-directory">Creating the Working Directory</a>
-      <ul>
-        <li><a href="#creating-the-working-directory-with-explorer">Creating the Working Directory with Explorer</a></li>
-        <li><a href="#creating-the-working-directory-with-powershell">Creating the Working Directory with PowerShell</a></li>
-      </ul>
-    </li>
+    <li><a href="#creating-the-working-directory">Creating the Working Directory</a></li>
     <li><a href="#working-in-the-working-directory">Working in the Working Directory</a></li>
     <li><a href="#terms">Terms</a></li>
     <li><a href="#links">Links</a></li>
   </ul>
 </nav>
-	</div>
+		</div>
+	</details>
 </div><div class="content post__content clearfix">
 			<h2 id="introduction">Introduction</h2>
 <p>When working with a shell, it is important to first create a safe and efficient workspace. One might initially think of using the user&rsquo;s home directory as a workspace, but this is not very safe. This is because the home directory already contains many directories and files managed by the system. There is a risk of <strong>accidentally deleting these files</strong> due to command operation mistakes. Here, we create a working directory under the home directory and perform shell operations in that environment. The benefits of this structure are as follows:</p>
@@ -301,6 +298,16 @@
 </ul>
 
 		</div>
+		<section class="post__backlinks backlinks">
+  <h2 class="backlinks__title">Referenced by</h2>
+  <div class="content">
+    <ul>
+      <li><a href="../../../en/solve-the-problem/think-environment_project_directory_structure/index.html">Think-Environment &#34;Project Directory Structure&#34;</a>
+        <p class="post__description">A practical way to organize project files and accumulate information so that others can understand, find, and reuse it.</p>
+      </li>
+    </ul>
+  </div>
+</section>
 		<footer class="post__footer">
 			
 <div class="post__tags tags clearfix">
@@ -350,6 +357,11 @@
 </footer>
 	</div>
 <script async defer src="../../../js/menu.js"></script>
+<a class="floating-top" href="#top" aria-label="Back to top" title="Back to top">
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+    <path d="M12 19V5M5 12l7-7 7 7" />
+  </svg>
+</a>
 <div class="bmc-float" aria-label="Buy Me a Coffee">
   
   <a

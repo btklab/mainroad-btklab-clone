@@ -145,9 +145,10 @@
 		</header>
 		
 <div class="post__toc toc">
-	<div class="toc__title">目次</div>
-	<div class="toc__menu">
-		<nav id="TableOfContents">
+	<details class="toc__details">
+		<summary class="toc__title">目次</summary>
+		<div class="toc__menu">
+			<nav id="TableOfContents">
   <ul>
     <li><a href="#この記事について">この記事について</a></li>
     <li><a href="#先に全体像を見る">先に全体像を見る</a></li>
@@ -155,13 +156,7 @@
     <li><a href="#act1--プロジェクトのディレクトリを開く">ACT.1 — プロジェクトのディレクトリを開く</a></li>
     <li><a href="#act2--最初に見るファイル">ACT.2 — 最初に見るファイル</a></li>
     <li><a href="#act3--活動の記録を残す">ACT.3 — 活動の記録を残す</a></li>
-    <li><a href="#act4--データをどう蓄積するか">ACT.4 — データをどう蓄積するか</a>
-      <ul>
-        <li><a href="#1-時系列で蓄積する">1. 時系列で蓄積する</a></li>
-        <li><a href="#2-固定した分類で蓄積する">2. 固定した分類で蓄積する</a></li>
-        <li><a href="#3-データベースに集約する">3. データベースに集約する</a></li>
-      </ul>
-    </li>
+    <li><a href="#act4--データをどう蓄積するか">ACT.4 — データをどう蓄積するか</a></li>
     <li><a href="#act5--用途に応じた保管場所">ACT.5 — 用途に応じた保管場所</a></li>
     <li><a href="#act6--空のディレクトリを作らない">ACT.6 — 空のディレクトリを作らない</a></li>
     <li><a href="#act7--情報の発生場所と保管場所">ACT.7 — 情報の発生場所と保管場所</a></li>
@@ -171,22 +166,13 @@
     <li><a href="#act11--チームで共通の考え方を持つ">ACT.11 — チームで共通の考え方を持つ</a></li>
     <li><a href="#act12--ひとつの正解を決めない">ACT.12 — ひとつの正解を決めない</a></li>
     <li><a href="#ディレクトリ構造の一例">ディレクトリ構造の一例</a></li>
-    <li><a href="#対話から得られた情報を蓄積するための考え方">対話から得られた、情報を蓄積するための考え方</a>
-      <ul>
-        <li><a href="#1-情報の入口を明確にする">1. 情報の入口を明確にする</a></li>
-        <li><a href="#2-情報の発生経緯と再利用するためのデータを区別する">2. 情報の発生経緯と、再利用するためのデータを区別する</a></li>
-        <li><a href="#3-データの蓄積方法は利用方法から考える">3. データの蓄積方法は、利用方法から考える</a></li>
-        <li><a href="#4-原データと正本を守る">4. 原データと正本を守る</a></li>
-        <li><a href="#5-階層だけで情報の関係を表現しようとしない">5. 階層だけで情報の関係を表現しようとしない</a></li>
-        <li><a href="#6-全体像の理解と詳細情報へのアクセスを両立させる">6. 全体像の理解と、詳細情報へのアクセスを両立させる</a></li>
-        <li><a href="#7-共通化するのは細部よりも探し方">7. 共通化するのは、細部よりも探し方</a></li>
-      </ul>
-    </li>
+    <li><a href="#対話から得られた情報を蓄積するための考え方">対話から得られた、情報を蓄積するための考え方</a></li>
     <li><a href="#おわりに">おわりに</a></li>
     <li><a href="#関連リンク">関連リンク</a></li>
   </ul>
 </nav>
-	</div>
+		</div>
+	</details>
 </div><div class="content post__content clearfix">
 			<p>プロジェクトや案件の情報を、後から担当する人にも分かりやすく残すにはどうすればよいだろう。ディレクトリ構造を手掛かりに、情報の蓄積、分類、検索、再利用の方法を考える。</p>
 <h2 id="この記事について">この記事について</h2>
@@ -737,6 +723,16 @@
 </ul>
 
 		</div>
+		<section class="post__backlinks backlinks">
+  <h2 class="backlinks__title">参照されている記事</h2>
+  <div class="content">
+    <ul>
+      <li><a href="../../../ja/solve-the-problem/think-environment_working_directory_structure/index.html">Think-Environment &#34;シェル操作のためのディレクトリ構造を考える&#34;</a>
+        <p class="post__description">安全で効率のよいシェル操作のためのディレクトリ構造を考える。</p>
+      </li>
+    </ul>
+  </div>
+</section>
 		<footer class="post__footer">
 			
 <div class="post__tags tags clearfix">
@@ -786,6 +782,11 @@
 </footer>
 	</div>
 <script async defer src="../../../js/menu.js"></script>
+<a class="floating-top" href="#top" aria-label="ページトップへ戻る" title="ページトップへ戻る">
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+    <path d="M12 19V5M5 12l7-7 7 7" />
+  </svg>
+</a>
 <div class="bmc-float" aria-label="Buy Me a Coffee">
   
   <a
