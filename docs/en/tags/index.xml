@@ -10,9 +10,23 @@
 		
 		
 		
-			<lastBuildDate>Sat, 19 Dec 2026 00:00:00 +0000</lastBuildDate>
+			<lastBuildDate>Sun, 20 Dec 2026 00:00:00 +0000</lastBuildDate>
 		
 			<atom:link href="https://btklab.github.io/en/tags/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Noun/Environment</title>
+				<link>https://btklab.github.io/en/tags/noun/environment/</link>
+				<pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+				<guid>https://btklab.github.io/en/tags/noun/environment/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Verb/Think</title>
+				<link>https://btklab.github.io/en/tags/verb/think/</link>
+				<pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+				<guid>https://btklab.github.io/en/tags/verb/think/</guid>
+				<description></description>
+			</item>
 			<item>
 				<title>Name/Git</title>
 				<link>https://btklab.github.io/en/tags/name/git/</link>
@@ -67,20 +81,6 @@
 				<link>https://btklab.github.io/en/tags/name/graphviz/</link>
 				<pubDate>Sun, 20 Apr 2025 00:00:00 +0000</pubDate>
 				<guid>https://btklab.github.io/en/tags/name/graphviz/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>Name/PlantUML</title>
-				<link>https://btklab.github.io/en/tags/name/plantuml/</link>
-				<pubDate>Sun, 20 Apr 2025 00:00:00 +0000</pubDate>
-				<guid>https://btklab.github.io/en/tags/name/plantuml/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>Name/WinGet</title>
-				<link>https://btklab.github.io/en/tags/name/winget/</link>
-				<pubDate>Sun, 20 Apr 2025 00:00:00 +0000</pubDate>
-				<guid>https://btklab.github.io/en/tags/name/winget/</guid>
 				<description></description>
 			</item>
 	</channel>

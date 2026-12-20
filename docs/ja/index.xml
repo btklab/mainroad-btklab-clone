@@ -6,7 +6,13 @@
     <description>Recent content</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>ja-jp</language>
-    <lastBuildDate>Sun, 15 Jun 2025 00:00:00 +0000</lastBuildDate><atom:link href="https://btklab.github.io/ja/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Sun, 20 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://btklab.github.io/ja/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Think-Environment &#34;プロジェクトのディレクトリ構造を考える&#34;</title>
+      <link>https://btklab.github.io/ja/solve-the-problem/think-environment_project_directory_structure/</link>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    
     <item>
       <title>Launch-Software &#34;Windows上でLinuxコマンドを実行する&#34;</title>
       <link>https://btklab.github.io/ja/solve-the-problem/launch-software_execute_git_bash_commands_on_windows/</link>
@@ -44,8 +50,8 @@
     </item>
     
     <item>
-      <title>Think-Environment &#34;Directory Structure&#34;</title>
-      <link>https://btklab.github.io/ja/getting-started/think-environment-directory-structure/</link>
+      <title>Think-Environment &#34;シェル操作のためのディレクトリ構造を考える&#34;</title>
+      <link>https://btklab.github.io/ja/solve-the-problem/think-environment_working_directory_structure/</link>
       <pubDate>Fri, 07 Mar 2025 00:00:00 +0000</pubDate>
     </item>
     
@@ -59,12 +65,6 @@
       <title>Learn-Software &#34;PowerShell&#34; -Basic</title>
       <link>https://btklab.github.io/ja/getting-started/learn-software-powershell-basic/</link>
       <pubDate>Sun, 16 Feb 2025 00:00:00 +0000</pubDate>
-    </item>
-    
-    <item>
-      <title>Launch-Software &#34;PowerShell&#34;</title>
-      <link>https://btklab.github.io/ja/getting-started/launch-software-powershell/</link>
-      <pubDate>Sat, 15 Feb 2025 00:00:00 +0000</pubDate>
     </item>
     
   </channel>

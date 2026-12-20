@@ -10,9 +10,16 @@
 		
 		
 		
-			<lastBuildDate>Sat, 28 Jun 2025 00:00:00 +0000</lastBuildDate>
+			<lastBuildDate>Sun, 20 Dec 2026 00:00:00 +0000</lastBuildDate>
 		
 			<atom:link href="https://btklab.github.io/ja/solve-the-problem/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Think-Environment &#34;プロジェクトのディレクトリ構造を考える&#34;</title>
+				<link>https://btklab.github.io/ja/solve-the-problem/think-environment_project_directory_structure/</link>
+				<pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+				<guid>https://btklab.github.io/ja/solve-the-problem/think-environment_project_directory_structure/</guid>
+				<description>&lt;p&gt;プロジェクトや案件の情報を、後から担当する人にも分かりやすく残すにはどうすればよいだろう。ディレクトリ構造を手掛かりに、情報の蓄積、分類、検索、再利用の方法を考える。&lt;/p&gt;</description>
+			</item>
 			<item>
 				<title>Launch-Software &#34;Windows上でLinuxコマンドを実行する&#34;</title>
 				<link>https://btklab.github.io/ja/solve-the-problem/launch-software_execute_git_bash_commands_on_windows/</link>
@@ -26,6 +33,13 @@
 				<pubDate>Sat, 19 Apr 2025 00:00:00 +0000</pubDate>
 				<guid>https://btklab.github.io/ja/solve-the-problem/launch-software_run_anything_from_a_plain_text_link/</guid>
 				<description>&lt;h2 id=&#34;intro&#34;&gt;はじめに&lt;/h2&gt;&#xA;&lt;blockquote&gt;&#xA;&lt;p&gt;&lt;strong&gt;Summary&lt;/strong&gt;: テキストに書かれたリンクからアプリを起動するCLI用PowerShellスクリプト「&lt;a href=&#34;https://github.com/btklab/pwsh-sketches/blob/main/src/Invoke-Link_function.ps1&#34; target=&#34;_blank&#34;&gt;Invoke-Link&lt;/a&gt;&#xD;&#xA; (Alias:&lt;code&gt;i&lt;/code&gt;)」を作った話。&lt;/p&gt;&#xA;&lt;/blockquote&gt;&#xA;&lt;p&gt;Windowsのショートカットファイルは便利だ。よく使うアプリケーションやWebリンク、ファイルパスを登録しておけば素早くアクセスできる。ショートカットファイルはデスクトップや任意のフォルダにどこでも気軽に配置できる。&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Think-Environment &#34;シェル操作のためのディレクトリ構造を考える&#34;</title>
+				<link>https://btklab.github.io/ja/solve-the-problem/think-environment_working_directory_structure/</link>
+				<pubDate>Fri, 07 Mar 2025 00:00:00 +0000</pubDate>
+				<guid>https://btklab.github.io/ja/solve-the-problem/think-environment_working_directory_structure/</guid>
+				<description>&lt;h2 id=&#34;はじめに&#34;&gt;はじめに&lt;/h2&gt;&#xA;&lt;p&gt;シェルを用いた作業を行うにあたり、まずは安全で効率のよい作業場所をつくる。作業場所の候補としてユーザのホームディレクトリ直下がまず思いつくが、そこはあまり安全ではない。なぜなら、そこにはシステムが管理するディレクトリやファイルがすでにたくさんあるからだ。コマンド操作ミスによりそれらファイルを&lt;strong&gt;誤って削除&lt;/strong&gt;してしまうかもしれない。（これは&lt;kbd&gt;TAB&lt;/kbd&gt;補完を使用する場合によく起こる。）　ここでは、ホームディレクトリ下に作業用ディレクトリを作成し、そこでシェル操作を行うような環境をつくる。この構造にすることで得られる便益は以下のとおり：&lt;/p&gt;</description>
 			</item>
 	</channel>
 </rss>

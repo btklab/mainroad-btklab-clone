@@ -1,0 +1,803 @@
+<!DOCTYPE html>
+<html class="no-js" lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Think-Environment &#34;Project Directory Structure&#34; - BtkLab&#39;s PowerShell Notes</title>
+	<script>(function(d,e){d[e]=d[e].replace("no-js","js");})(document.documentElement,"className");</script>
+	<meta name="description" content="A practical way to organize project files and accumulate information so that others can understand, find, and reuse it.">
+		<meta property="og:url" content="https://btklab.github.io/en/solve-the-problem/think-environment_project_directory_structure/">
+	<meta property="og:site_name" content="BtkLab&#39;s PowerShell Notes">
+	<meta property="og:title" content="Think-Environment &#34;Project Directory Structure&#34;">
+	<meta property="og:description" content="A practical way to organize project files and accumulate information so that others can understand, find, and reuse it.">
+	<meta property="og:locale" content="en_us">
+	<meta property="og:type" content="article">
+		<meta property="article:section" content="solve-the-problem">
+		<meta property="article:published_time" content="2026-12-20T00:00:00+00:00">
+		<meta property="article:modified_time" content="2026-12-20T00:00:00+00:00">
+		<meta property="article:tag" content="Verb/Think">
+		<meta property="article:tag" content="Noun/Environment">
+
+		
+	<meta name="twitter:card" content="summary">
+	<meta name="twitter:title" content="Think-Environment &#34;Project Directory Structure&#34;">
+	<meta name="twitter:description" content="A practical way to organize project files and accumulate information so that others can understand, find, and reuse it.">
+
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link rel="dns-prefetch" href="//fonts.googleapis.com">
+	<link rel="dns-prefetch" href="//fonts.gstatic.com">
+	<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Open+Sans:400,400i,700">
+
+	<link rel="stylesheet" href="../../../css/style.css">
+	
+
+	<link rel="shortcut icon" href="../../../favicon.ico">
+		
+		
+</head>
+<body class="body">
+	<div class="container container--outer">
+		<header class="header">
+    <div class="container header__container">
+        
+	<div class="logo logo--mixed">
+		<a class="logo__link" href="../../../en/index.html" title="BtkLab&#39;s PowerShell Notes" rel="home">
+			<div class="logo__item logo__imagebox">
+					<img class="logo__img" src="../../../img/logo_an_owl_hood_boy.png">
+				</div><div class="logo__item logo__text">
+					<div class="logo__title">BtkLab&#39;s PowerShell Notes</div>
+					<div class="logo__tagline">Small Tools, Curious Minds 🚀</div>
+				</div>
+		</a>
+	</div>
+        
+<nav class="menu">
+	<button class="menu__btn" aria-haspopup="true" aria-expanded="false" tabindex="0">
+		<span class="menu__btn-title" tabindex="-1">Menu</span>
+	</button>
+	<ul class="menu__list">
+		<li class="menu__item">
+			<a class="menu__link" href="../../../en/index.html">
+				
+				<span class="menu__text">Home</span>
+				
+			</a>
+		</li>
+		<li class="menu__item">
+			<a class="menu__link" href="../../../en/getting-started/index.html">
+				
+				<span class="menu__text">GETTING STARTED</span>
+				
+			</a>
+		</li>
+		<li class="menu__item">
+			<a class="menu__link" href="../../../en/solve-the-problem/index.html">
+				
+				<span class="menu__text">SOLVE THE PROBLEM</span>
+				
+			</a>
+		</li>
+		<li class="menu__item">
+			<a class="menu__link" href="../../../en/random-thoughts/index.html">
+				
+				<span class="menu__text">RANDOM THOUGHTS</span>
+				
+			</a>
+		</li>
+		<li class="menu__item">
+			<a class="menu__link" href="../../../en/about/index.html">
+				
+				<span class="menu__text">About</span>
+				
+			</a>
+		</li>
+	</ul>
+</nav>
+
+    </div>
+    <div class="site-language-switch-wrap">
+    <a class="site-language-switch"
+       href="../../../ja/solve-the-problem/think-environment_project_directory_structure/"
+       hreflang="ja"
+       lang="ja"
+       aria-label="日本語に切り替え"
+       title="日本語に切り替え">
+        <span aria-hidden="true">🌐</span>
+        <span>JA</span>
+    </a>
+</div>
+    <link rel="stylesheet" href="https://btklab.github.io/lightbox2/css/lightbox.css" type="text/css" />
+    <link rel="stylesheet" href="https://btklab.github.io/css/custom.css" type="text/css" media="all" />
+    <link rel="stylesheet" href="https://btklab.github.io/css/bmc.css" type="text/css" media="all" />
+    <link rel="stylesheet" href="https://btklab.github.io/css/hub.css" type="text/css" media="all" />
+</header>
+
+		<div class="wrapper flex">
+			<div class="primary">
+			
+<main class="main" role="main">
+	<article class="post">
+		<div class="pager-top">
+			
+<nav class="pager flex">
+	<div class="pager__item pager__item--prev">
+		<a class="pager__link" href="../../../en/solve-the-problem/launch-software_execute_git_bash_commands_on_windows/index.html" rel="prev">
+			<span class="pager__subtitle">«&thinsp;Previous</span>
+			<p class="pager__title">Launch-Software &#34;Execute Linux Commands on Windows&#34;</p>
+		</a>
+	</div>
+</nav>
+		</div>
+		<header class="post__header">
+			<h1 class="post__title">Think-Environment &#34;Project Directory Structure&#34;</h1>
+			<p class="post__lead">How can a project directory make the whole project easier to understand and its information easier to find and reuse?</p>
+			<div class="post__meta meta">
+<div class="meta__item-datetime meta__item">
+	<svg class="meta__icon icon icon-time" width="16" height="14" viewBox="0 0 30 28"><path d="M15 0a14 14 0 1 1 0 28 1 1 0 0 1 0-28m0 3a3 3 0 1 0 0 22 3 3 0 0 0 0-22m1 4h-2v8.4l6.8 4.4L22 18l-6-3.8z"/></svg><time class="meta__text" datetime="2026-12-20T00:00:00Z">2026-12-20</time></div><div class="meta__item-categories meta__item"><svg class="meta__icon icon icon-category" width="16" height="16" viewBox="0 0 16 16"><path d="m7 2 1 2h8v11H0V2z"/></svg><span class="meta__text">
+                
+                <a class="meta__link" href="../../../en/categories/solve-the-problem/index.html" rel="category">Solve the Problem</a>
+    </span>
+</div>
+<div class="meta__item-translations meta__item">
+	<span class="meta__text">Translations: <a class="meta__link" href="../../../ja/solve-the-problem/think-environment_project_directory_structure/index.html">JA</a>
+	</span>
+</div></div>
+		</header>
+		
+<div class="post__toc toc">
+	<div class="toc__title">Page content</div>
+	<div class="toc__menu">
+		<nav id="TableOfContents">
+  <ul>
+    <li><a href="#about-this-article">About This Article</a></li>
+    <li><a href="#the-overall-structure-at-a-glance">The Overall Structure at a Glance</a></li>
+    <li><a href="#the-participants">The Participants</a></li>
+    <li><a href="#act1--opening-a-project-directory">ACT.1 — Opening a Project Directory</a></li>
+    <li><a href="#act2--the-first-file-to-read">ACT.2 — The First File to Read</a></li>
+    <li><a href="#act3--keeping-a-record-of-activities">ACT.3 — Keeping a Record of Activities</a></li>
+    <li><a href="#act4--how-should-data-accumulate">ACT.4 — How Should Data Accumulate?</a>
+      <ul>
+        <li><a href="#1-accumulating-data-chronologically">1. Accumulating data chronologically</a></li>
+        <li><a href="#2-accumulating-data-under-fixed-categories">2. Accumulating data under fixed categories</a></li>
+        <li><a href="#3-consolidating-data-in-a-database">3. Consolidating data in a database</a></li>
+      </ul>
+    </li>
+    <li><a href="#act5--locations-for-different-kinds-of-information">ACT.5 — Locations for Different Kinds of Information</a></li>
+    <li><a href="#act6--do-not-create-empty-directories">ACT.6 — Do Not Create Empty Directories</a></li>
+    <li><a href="#act7--where-information-originates-and-where-it-is-reused">ACT.7 — Where Information Originates and Where It Is Reused</a></li>
+    <li><a href="#act8--project-storage-and-access-paths">ACT.8 — Project Storage and Access Paths</a></li>
+    <li><a href="#act9--do-not-make-the-directory-tree-represent-everything">ACT.9 — Do Not Make the Directory Tree Represent Everything</a></li>
+    <li><a href="#act10--consider-ai-analysis-too">ACT.10 — Consider AI Analysis, Too</a></li>
+    <li><a href="#act11--agree-on-shared-principles-as-a-team">ACT.11 — Agree on Shared Principles as a Team</a></li>
+    <li><a href="#act12--there-is-no-single-correct-structure">ACT.12 — There Is No Single Correct Structure</a></li>
+    <li><a href="#an-example-project-structure">An Example Project Structure</a></li>
+    <li><a href="#principles-for-accumulating-reusable-information">Principles for Accumulating Reusable Information</a>
+      <ul>
+        <li><a href="#1-make-the-entry-point-clear">1. Make the entry point clear</a></li>
+        <li><a href="#2-distinguish-the-history-of-an-activity-from-data-intended-for-reuse">2. Distinguish the history of an activity from data intended for reuse</a></li>
+        <li><a href="#3-choose-an-accumulation-method-based-on-how-the-information-will-be-used">3. Choose an accumulation method based on how the information will be used</a></li>
+        <li><a href="#4-preserve-raw-data-and-keep-the-authoritative-original-clear">4. Preserve raw data and keep the authoritative original clear</a></li>
+        <li><a href="#5-do-not-force-every-relationship-into-a-hierarchy">5. Do not force every relationship into a hierarchy</a></li>
+        <li><a href="#6-support-both-quick-understanding-and-detailed-exploration">6. Support both quick understanding and detailed exploration</a></li>
+        <li><a href="#7-standardize-how-to-find-information-not-every-detail-of-the-structure">7. Standardize how to find information, not every detail of the structure</a></li>
+      </ul>
+    </li>
+    <li><a href="#closing">Closing</a></li>
+    <li><a href="#links">Links</a></li>
+  </ul>
+</nav>
+	</div>
+</div><div class="content post__content clearfix">
+			<p>How can we leave project information in a form that the next person can understand? Let’s use directory structure as a starting point for thinking about how information is collected, classified, searched, and reused.</p>
+<h2 id="about-this-article">About This Article</h2>
+<p>Creating a directory for each project or case is still a common way to manage work. But creating a project directory and organizing the files that accumulate inside it are two different problems.</p>
+<p>Plans, meeting notes, investigation results, photos, email messages, reference material, and reports: as a project progresses, its information grows. What starts as a handful of files can become a crowded collection of files and directories. Before long, it may be difficult to tell where anything is or which item to open first.</p>
+<p>This is especially challenging for someone who takes over a project midway through. They must work out where to start, which records explain the history, and which data can be reused—all before they can get to the work itself.</p>
+<p>In this article, we’ll think through a way to organize project directories around those needs.</p>
+<p>The structure presented here is not a universal template. A suitable structure depends on the size and nature of the project and on how the team works. The questions we’ll explore are:</p>
+<ul>
+<li>How can someone opening a project for the first time understand its overall picture quickly?</li>
+<li>How should we preserve the history of activities and the information produced along the way?</li>
+<li>How can growing datasets be stored so they remain easy to find and reuse?</li>
+<li>How can we avoid duplicate files and keep information consistent?</li>
+<li>How should we organize information so that both people and AI can work with it?</li>
+</ul>
+<p>The goal is not to memorize directory names or reproduce a particular hierarchy. It is to find a useful starting point for designing an information system that fits your own projects and team.</p>
+<h2 id="the-overall-structure-at-a-glance">The Overall Structure at a Glance</h2>
+<p>Before the dialogue, here is one possible completed project directory. The project root directory contains an overview document and directories for the kinds of information used by the project. Under <code>ACT</code>, dated activity directories preserve the sequence of work.</p>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-text" data-lang="text"><span style="display:flex;"><span>📁 2025-03-07-Plant-3-Production-Capacity-Expansion-Project/
+</span></span><span style="display:flex;"><span>├── 📄 Project-Overview.docx
+</span></span><span style="display:flex;"><span>├── 📁 ACT/
+</span></span><span style="display:flex;"><span>│   ├── 📁 2025-03-07-Improvement-Manufacturing-Process/
+</span></span><span style="display:flex;"><span>│   ├── 📁 2025-03-10-Meeting-Related-Departments/
+</span></span><span style="display:flex;"><span>│   └── 📁 2025-03-12-Investigation-Site-Review/
+</span></span><span style="display:flex;"><span>├── 📁 DATA/
+</span></span><span style="display:flex;"><span>├── 📁 DOC/
+</span></span><span style="display:flex;"><span>├── 📁 IMG/
+</span></span><span style="display:flex;"><span>├── 📁 MAIL/
+</span></span><span style="display:flex;"><span>├── 📁 REF/
+</span></span><span style="display:flex;"><span>├── 📁 REPORT/
+</span></span><span style="display:flex;"><span>└── 📁 SRC/
+</span></span></code></pre></div><blockquote>
+<p>📁 Directory / 📄 File / 🔗 Shortcut</p>
+</blockquote>
+<p>This is an orientation map of the project root. The dated directories under <code>ACT</code> are shown as an example; the internal structure of <code>DATA</code>, <code>DOC</code>, and the other root-level directories is intentionally left open. Nor does every project need all of these directories. Create only the locations the project actually needs, and do not create empty directories. In particular, preserve raw data in <code>DATA</code> without modification and keep it distinct from processed or analyzed data. The exact arrangement is a decision for each project and team.</p>
+<h2 id="the-participants">The Participants</h2>
+<blockquote>
+<p><strong>Maker</strong> — A person involved in project work and information management. Maker starts with everyday questions and works through possible solutions with AI. Maker has practical experience, but does not assume that one approach fits every project.</p>
+<p><strong>AI</strong> — Maker’s dialogue partner. AI helps organize the discussion by answering questions and offering alternative perspectives.</p>
+</blockquote>
+<hr>
+<h2 id="act1--opening-a-project-directory">ACT.1 — Opening a Project Directory</h2>
+<p>A message arrives from a colleague:</p>
+<blockquote>
+<p>“I’ve completed the final report for the project. Could you review it?”</p>
+</blockquote>
+<p><strong>Maker</strong> opens the shared project directory. If the only task were to check the outcome, opening the final report would be enough. But a proper review requires more than the conclusion. Maker also wants to understand the original purpose and plan, any changes made along the way, and the reasoning behind key decisions.</p>
+<p>The project directory opens:</p>
+<blockquote>
+<p>Tree legend: 📁 directory / 📄 file / 🔗 shortcut</p>
+</blockquote>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-text" data-lang="text"><span style="display:flex;"><span>📁 Project-A/
+</span></span><span style="display:flex;"><span>├── 📄 Final-Report_For-Review.docx
+</span></span><span style="display:flex;"><span>├── 📄 Final-Report_v2.docx
+</span></span><span style="display:flex;"><span>├── 📄 Final-Report_Old.docx
+</span></span><span style="display:flex;"><span>├── 📄 Project-Plan.docx
+</span></span><span style="display:flex;"><span>├── 📄 Project-Plan_Revised.docx
+</span></span><span style="display:flex;"><span>├── 📄 Meeting-Notes.docx
+</span></span><span style="display:flex;"><span>├── 📄 Meeting-Notes_Revised.docx
+</span></span><span style="display:flex;"><span>├── 📄 Survey-Results_FY2025.xlsx
+</span></span><span style="display:flex;"><span>├── 📄 Survey-Results_Summary.xlsx
+</span></span><span style="display:flex;"><span>├── 📄 Site-Photo-1.jpg
+</span></span><span style="display:flex;"><span>├── 📄 Site-Photo-2.jpg
+</span></span><span style="display:flex;"><span>├── 📄 Site-Photo_Additional.jpg
+</span></span><span style="display:flex;"><span>├── 📄 Email_With-Related-Department.msg
+</span></span><span style="display:flex;"><span>├── 📄 Reference-Material.pdf
+</span></span><span style="display:flex;"><span>└── ...
+</span></span></code></pre></div><p><strong>Maker:</strong> Where should I start?</p>
+<p><strong>AI:</strong> I would open <code>Final-Report_For-Review.docx</code> first, then check the plan and investigation results as needed.</p>
+<p><strong>Maker:</strong> That makes sense. But the final report alone may not be enough to judge whether its conclusions are sound. What was the project trying to achieve? How was it planned? If the approach changed along the way, why? I need to understand that history, too.</p>
+<p><strong>AI:</strong> So even when reviewing the final deliverable, you need to understand the project as a whole.</p>
+<p><strong>Maker:</strong> Exactly. But look at this directory. There are many files. From the names alone, it is not immediately clear which ones matter, which version is current, or which records belong to which activity.</p>
+<p><strong>AI:</strong> Opening the files one by one would take time. Searching by filename or asking AI to analyze their contents could help organize the information to some extent.</p>
+<p><strong>Maker:</strong> True. These days, even if files are scattered around, AI might be able to read them together and summarize the project. I may not need to open every file myself.</p>
+<p><strong>AI:</strong> Yes. AI can search across file contents and extract related information.</p>
+<p><strong>Maker:</strong> But the point is not just to finish my review. Someone else may take over this project later, and they will open the same directory.</p>
+<p><strong>AI:</strong> Even if that person can use AI, they still need to know what to investigate first and which materials to trust.</p>
+<p><strong>Maker:</strong> Right. It is not easy to classify everything perfectly so that nobody ever gets lost. Different projects also need different kinds of information. Still, we should be able to make the starting point clear.</p>
+<p><strong>AI:</strong> Then let’s begin with the first question: when someone opens a project directory, what should they look at first to understand the whole project?</p>
+<h2 id="act2--the-first-file-to-read">ACT.2 — The First File to Read</h2>
+<p><strong>Maker:</strong> In a software project, it is common to put a README in the root directory. It explains the project’s purpose, how to use it, and how it is organized. It gives people a place to start.</p>
+<p><strong>AI:</strong> Should we use a README in the same way for an organizational project?</p>
+<p><strong>Maker:</strong> Not necessarily. We don’t need to insist on the README format. It could be a project charter written in Word, or another document that explains the project as a whole. For a completed project, the final report itself might serve that purpose.</p>
+<p><strong>AI:</strong> So the important thing is the role of the file, not its name or format.</p>
+<p><strong>Maker:</strong> Exactly. It should help someone opening the project for the first time understand the overall picture as quickly as possible. I’d like one clearly designated file in the root directory for that purpose.</p>
+<p>At the beginning of a project, a project charter may be a good choice.</p>
+<p><strong>AI:</strong> What should the charter contain?</p>
+<p><strong>Maker:</strong> At a minimum, what the project is intended to achieve, why it matters, who will carry it out and how, and when the goal should be reached. Depending on the project, it may also include the budget, milestones, and risks.</p>
+<p><strong>AI:</strong> For example, it could cover:</p>
+<ul>
+<li>Project name</li>
+<li>Goal to be achieved</li>
+<li>Purpose and background</li>
+<li>Objectives, success criteria, and due dates</li>
+<li>Project organization and responsibilities</li>
+<li>Approach to carrying out the project</li>
+<li>Approximate budget</li>
+<li>Final deadline and major milestones</li>
+<li>Major challenges, expected risks, and opportunities</li>
+</ul>
+<p><strong>Maker:</strong> That is the idea. But I don’t want to make every item mandatory for every project. A small project may need only a brief overview. What matters is that a reader can understand what the project is for and where it is headed.</p>
+<p><strong>AI:</strong> What about after the project is complete? Should the original charter remain the entry point?</p>
+<p><strong>Maker:</strong> It depends on the project. For a completed project, the final report may be the best entry point. It can show what was achieved and make it possible to compare the original plan with the outcome.</p>
+<p><strong>AI:</strong> So the best document to start with may change over the project lifecycle.</p>
+<p><strong>Maker:</strong> Yes. A charter may be appropriate at the beginning, while a final report may be more useful at the end. Or, if the final report is difficult to understand on its own, we could place a separate overview document in the root. The choice depends on the situation.</p>
+<p><strong>AI:</strong> But if there are several important documents in the root, people may still wonder which one to read first.</p>
+<p><strong>Maker:</strong> That’s why I want to designate just one file as the primary starting point. Other important documents can be stored elsewhere. A clear entrance is better than several competing entrances.</p>
+<p><strong>AI:</strong> In that case, the root-level document is more than just another file. It acts as a guide to the entire project.</p>
+<p><strong>Maker:</strong> That’s a useful way to put it. The structure might begin like this:</p>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-text" data-lang="text"><span style="display:flex;"><span>📁 Project-A/
+</span></span><span style="display:flex;"><span>├── 📄 Project-Overview.docx
+</span></span><span style="display:flex;"><span>├── 📄 Final-Report_For-Review.docx
+</span></span><span style="display:flex;"><span>├── 📄 Project-Plan.docx
+</span></span><span style="display:flex;"><span>├── 📄 Meeting-Notes.docx
+</span></span><span style="display:flex;"><span>├── 📄 Survey-Results_FY2025.xlsx
+</span></span><span style="display:flex;"><span>└── ...
+</span></span></code></pre></div><p><strong>AI:</strong> We have an entry point now, but the other files are still scattered in the root.</p>
+<p><strong>Maker:</strong> Right. Choosing the first file is only the beginning. Next, let’s think about how to preserve the project’s activities and history so that someone can trace them later.</p>
+<blockquote>
+<p><strong>Key idea:</strong> Put one clearly designated starting document in the root. It should help a first-time reader understand the project as a whole. It does not have to be called <code>README</code>.</p>
+</blockquote>
+<h2 id="act3--keeping-a-record-of-activities">ACT.3 — Keeping a Record of Activities</h2>
+<p><strong>AI:</strong> To make the project history easier to trace, what about keeping all activity records in one document?</p>
+<p><strong>Maker:</strong> That is one option. But the document will grow as activities accumulate, and it may be difficult to manage photos, measurement data, and meeting materials alongside the text.</p>
+<p><strong>AI:</strong> What if we create a directory for each activity? The record and the materials produced during that activity could be kept together.</p>
+<p><strong>Maker:</strong> That sounds practical. Project activities usually unfold over time. If each activity gets its own directory and the date comes first in its name, sorting by name will also sort the activities chronologically.</p>
+<p><strong>AI:</strong> Something like this?</p>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-text" data-lang="text"><span style="display:flex;"><span>📁 Project-A/
+</span></span><span style="display:flex;"><span>├── 📄 Project-Overview.docx
+</span></span><span style="display:flex;"><span>└── 📁 ACT/
+</span></span><span style="display:flex;"><span>    ├── 📁 2025-03-07-Improvement-Manufacturing-Process/
+</span></span><span style="display:flex;"><span>    ├── 📁 2025-03-10-Meeting-Related-Departments/
+</span></span><span style="display:flex;"><span>    ├── 📁 2025-03-12-Investigation-Site-Review/
+</span></span><span style="display:flex;"><span>    └── 📁 2025-03-18-Verification-Improvement-Effects/
+</span></span></code></pre></div><p><strong>Maker:</strong> <code>ACT</code> stands for Activity. It is where the project’s activities are recorded in date order.</p>
+<p><strong>AI:</strong> What should go inside each activity directory?</p>
+<p><strong>Maker:</strong> Whatever records and materials were produced by that activity. A site investigation might produce photos, measurements, and an investigation report.</p>
+<p><strong>AI:</strong> We could create the same subdirectories for every activity—for example, <code>IMG</code>, <code>DATA</code>, and <code>REPORT</code> each time.</p>
+<p><strong>Maker:</strong> I would avoid that. Activities produce different kinds of information. A meeting may produce only minutes, while a site investigation may generate many photos and measurements. Create only what is needed.</p>
+<p><strong>AI:</strong> For example, a site investigation might use an activity directory named <code>2025-03-12-Investigation-Site-Review</code>, with its records and materials associated with that activity. A discussion with another department might need only meeting minutes.</p>
+<p><strong>Maker:</strong> That is fine. There is no need to force every activity into the same template. What matters is being able to trace what happened and what information was produced.</p>
+<p><strong>AI:</strong> Couldn’t we put all the activity directories directly in the project root instead? Do we really need <code>ACT</code>?</p>
+<p><strong>Maker:</strong> That is another possible approach. But consider a long-running project: the number of activities will grow. What happens if every dated activity directory sits in the root?</p>
+<p><strong>AI:</strong> It might look like this:</p>
+<p><strong>Activity directories placed directly in the root</strong></p>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-text" data-lang="text"><span style="display:flex;"><span>📁 Project-A/
+</span></span><span style="display:flex;"><span>├── 📄 Project-Overview.docx
+</span></span><span style="display:flex;"><span>├── 📁 2025-03-07-Improvement-Manufacturing-Process/
+</span></span><span style="display:flex;"><span>├── 📁 2025-03-10-Meeting-Related-Departments/
+</span></span><span style="display:flex;"><span>├── 📁 2025-03-12-Investigation-Site-Review/
+</span></span><span style="display:flex;"><span>├── 📁 2025-03-18-Verification-Improvement-Results/
+</span></span><span style="display:flex;"><span>├── 📁 2025-03-25-Meeting-Progress-Review/
+</span></span><span style="display:flex;"><span>├── 📁 2025-04-02-Investigation-Additional-Measurements/
+</span></span><span style="display:flex;"><span>├── 📁 2025-04-10-Improvement-Additional-Measures/
+</span></span><span style="display:flex;"><span>├── 📁 2025-04-18-Verification-Effectiveness-Review/
+</span></span><span style="display:flex;"><span>└── ...
+</span></span></code></pre></div><p><strong>Maker:</strong> As activities accumulate, the root fills up with dated directories. The list may become longer than the screen, forcing people to scroll. The project overview—the one file I most want people to notice—may lose its prominence.</p>
+<p><strong>AI:</strong> So you want the root to remain easy to scan, with the overview and project-wide locations visible.</p>
+<p><strong>Maker:</strong> That is one reason to group activity records under <code>ACT</code>. It keeps the history together and helps preserve a clear view of the root directory.</p>
+<p><strong>AI:</strong> The root structure can remain relatively stable even as the number of activities grows.</p>
+<p><strong>Maker:</strong> Yes, although a very small project with only a few activities may not need an <code>ACT</code> directory. That choice also depends on the scale of the project.</p>
+<p><strong>A more contained structure</strong></p>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-text" data-lang="text"><span style="display:flex;"><span>📁 Project-A/
+</span></span><span style="display:flex;"><span>├── 📄 Project-Overview.docx
+</span></span><span style="display:flex;"><span>└── 📁 ACT/
+</span></span><span style="display:flex;"><span>    ├── 📁 2025-03-07-Improvement-Manufacturing-Process/
+</span></span><span style="display:flex;"><span>    ├── 📁 2025-03-10-Meeting-Related-Departments/
+</span></span><span style="display:flex;"><span>    ├── 📁 2025-03-12-Investigation-Site-Review/
+</span></span><span style="display:flex;"><span>    └── 📁 2025-03-18-Verification-Improvement-Effects/
+</span></span></code></pre></div><blockquote>
+<p><strong>Key idea:</strong> Group activities chronologically under <code>ACT</code> when that helps. It records the project history and keeps the root directory easier to scan.</p>
+</blockquote>
+<h2 id="act4--how-should-data-accumulate">ACT.4 — How Should Data Accumulate?</h2>
+<p><strong>AI:</strong> <code>ACT</code> records activities in date order. Should information in <code>DATA</code> also be stored chronologically?</p>
+<p><strong>Maker:</strong> That depends on the nature of the information. Broadly speaking, I see three ways to accumulate data: in chronological order, under a fixed classification, or in a database that brings together data from multiple activities or sources.</p>
+<h3 id="1-accumulating-data-chronologically">1. Accumulating data chronologically</h3>
+<p><strong>AI:</strong> Let’s start with chronological storage.</p>
+<p><strong>Maker:</strong> Daily measurements, inspection records, and diary-like records often grow over time. A chronological structure can work well for them.</p>
+<p><strong>AI:</strong> The files are already in date order, so adding a new record is straightforward.</p>
+<p><strong>Maker:</strong> In my experience, when in doubt, starting with chronological storage is often a good choice. The data we access most frequently is often the recent data. Adding a dated record is simple, and people can start looking at the newest items. For example, daily records can simply be given dates and accumulated in sequence.</p>
+<p><strong>AI:</strong> It also avoids having to design a complicated classification system up front.</p>
+<p><strong>Maker:</strong> Exactly. When there is only a little data, it may be hard to predict which categories will prove useful later. We can accumulate it chronologically first, then reorganize it when the volume and patterns of use become clearer.</p>
+<h3 id="2-accumulating-data-under-fixed-categories">2. Accumulating data under fixed categories</h3>
+<p><strong>AI:</strong> There are also cases where it is better to classify information from the beginning.</p>
+<p><strong>Maker:</strong> Certainly. If people regularly look for information by a stable category—such as equipment, product, or department—a fixed classification may be more suitable.</p>
+<p><strong>AI:</strong> If the category is clear, this structure makes the information easier to locate.</p>
+<p><strong>Maker:</strong> Right. But too many classification dimensions can make filing decisions difficult. Should an item be grouped by equipment, year, or document type? When several axes are possible, we need to decide which one matters most for retrieval.</p>
+<h3 id="3-consolidating-data-in-a-database">3. Consolidating data in a database</h3>
+<p><strong>AI:</strong> There is another option: bringing data from several activities into one file or database.</p>
+<p><strong>Maker:</strong> Yes. Imagine that several activities produce results of the same kind. We keep the raw data as it was collected, then create a separate Excel workbook or database that brings the results together.</p>
+<p><strong>AI:</strong> The raw data from each activity stays unchanged, and the combined register is kept as a separate derived dataset.</p>
+<p><strong>Maker:</strong> Exactly. A single table can accumulate fields such as date, activity, target, and measured value. That makes it possible to compare results across activities or search by specific conditions.</p>
+<p><strong>AI:</strong> We would not have to open every activity file just to compare the measurements.</p>
+<p><strong>Maker:</strong> Right. It could be an Excel workbook, a database, or something like SharePoint Lists. The appropriate tool depends on the amount of data and how it will be used.</p>
+<p><strong>AI:</strong> Which of the three approaches should we choose?</p>
+<p><strong>Maker:</strong> There is no universal answer. Chronological storage may suit daily records; fixed categories may suit information that is usually found by a stable attribute; a database may suit structured data collected from many activities and used for comparisons or aggregation. We can also combine these approaches.</p>
+<p><strong>AI:</strong> So the goal is not to design the perfect classification at the beginning, but to choose a way of accumulating data that makes it easier to find and use later.</p>
+<p><strong>Maker:</strong> That’s how I would approach it.</p>
+<blockquote>
+<p><strong>Key idea:</strong> Data can be accumulated chronologically, by fixed categories, or in a database. Choose according to the nature of the information and how people will retrieve and reuse it. Keep raw data separate from processed data, regardless of the accumulation method.</p>
+</blockquote>
+<h2 id="act5--locations-for-different-kinds-of-information">ACT.5 — Locations for Different Kinds of Information</h2>
+<p><strong>AI:</strong> Apart from the way data is accumulated, we can also create locations for different kinds of project information.</p>
+<p><strong>Maker:</strong> Yes. Rather than adding too many categories, I would start by distinguishing a few basic roles.</p>
+<p><strong>AI:</strong> <code>DOC</code>, <code>REF</code>, and <code>REPORT</code> can all look like places for documents. How would you distinguish them?</p>
+<p><strong>Maker:</strong> <code>DOC</code> is for procedures, work instructions, forms, and similar documents created by project members to carry out the work. <code>REF</code> is for reference material obtained from outside the project, including links to useful web pages.</p>
+<p><strong>AI:</strong> So the distinction is partly about where the material comes from.</p>
+<p><strong>Maker:</strong> Exactly. <code>REPORT</code> is also created by project members, but it summarizes the activities, investigations, or results of the project. One way to think about it is that <code>DOC</code> tells people how to do the work, while <code>REPORT</code> communicates what was done and what was learned.</p>
+<p><strong>AI:</strong> And what belongs in <code>DATA</code>?</p>
+<p><strong>Maker:</strong> In <code>DATA</code>, I would distinguish two broad kinds of data: raw data as originally collected, and data that has been edited, processed, or analyzed. They should not be mixed together.</p>
+<p><strong>AI:</strong> Raw data should remain in its original state?</p>
+<p><strong>Maker:</strong> Yes. Raw data should not be modified. When we need to edit, process, or analyze it, we should create a separate output rather than changing the raw source. That way, we can always return to the original data. The exact way to keep the two kinds of data separate depends on the tools and working practices in use.</p>
+<p><strong>AI:</strong> So the raw data is preserved, and the processed results are kept separately.</p>
+<p><strong>Maker:</strong> Right. I am not prescribing a particular folder name or hierarchy here. The important thing is to distinguish raw data from processed data.</p>
+<p><strong>AI:</strong> What about images, email, and source files?</p>
+<p><strong>Maker:</strong> Those can have their own locations when useful. Images referenced across the project could go in <code>IMG</code>, project-related email messages in <code>MAIL</code>, and source files or scripts used to produce deliverables in <code>SRC</code>.</p>
+<p><strong>AI:</strong> In software development, <code>SRC</code> usually contains source code and files required for a build.</p>
+<p><strong>Maker:</strong> That’s right. In a more general project, one possible use would be to store prompts supplied to generative AI as text files.</p>
+<p><strong>AI:</strong> Keeping prompts used for reports or data analysis could help when someone needs to review or update the work later.</p>
+<p><strong>Maker:</strong> Yes. A prompt can be treated as one of the inputs used to produce an output. Whether it belongs in <code>SRC</code> or a separate <code>PROMPT</code> directory is something the team can decide for itself.</p>
+<p><strong>AI:</strong> Email messages have another useful property. When saved in a suitable message format, a file can preserve the sender, sent time, message body, and attachments together.</p>
+<p><strong>Maker:</strong> That is one reason I actively save project-related email messages as files. Email is not just one person’s note; a conversation preserves a sequence of exchanges among several people. It can be valuable when we need to reconstruct how a decision or discussion developed.</p>
+<p><strong>AI:</strong> Having the messages together may also make it easier for AI to organize the sequence of a discussion—who said what, and when.</p>
+<p><strong>Maker:</strong> Exactly. I treat relevant email as part of the project record, not merely as a communication channel.</p>
+<p><strong>AI:</strong> Could we summarize the roles like this?</p>
+<table>
+	<thead>
+			<tr>
+					<th>Directory</th>
+					<th>Typical contents</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td><code>ACT</code></td>
+					<td>Activity records and materials associated with each activity</td>
+			</tr>
+			<tr>
+					<td><code>DOC</code></td>
+					<td>Procedures, work instructions, forms, and similar documents created by project members</td>
+			</tr>
+			<tr>
+					<td><code>DATA</code></td>
+					<td>Raw data and edited, processed, or analyzed data, kept separately</td>
+			</tr>
+			<tr>
+					<td><code>IMG</code></td>
+					<td>Images referenced across the project</td>
+			</tr>
+			<tr>
+					<td><code>MAIL</code></td>
+					<td>Project-related email messages and correspondence records</td>
+			</tr>
+			<tr>
+					<td><code>REF</code></td>
+					<td>External reference materials, standards, publications, and links to web resources</td>
+			</tr>
+			<tr>
+					<td><code>REPORT</code></td>
+					<td>Reports written by project members to summarize activities, investigations, and results</td>
+			</tr>
+			<tr>
+					<td><code>SRC</code></td>
+					<td>Source files, scripts, and other inputs used to create deliverables or analyses</td>
+			</tr>
+	</tbody>
+</table>
+<p><strong>Maker:</strong> But this is not a fixed classification system. If email is managed elsewhere, <code>MAIL</code> may not be needed. If the project has no source files, there may be no reason to create <code>SRC</code>. Some teams may have no need to distinguish <code>DOC</code> from <code>REPORT</code>.</p>
+<p><strong>AI:</strong> So directory names and roles should be adapted to the project and the team.</p>
+<p><strong>Maker:</strong> Yes. We should not choose directory names first and then force information into them. We should create locations when they help us manage information. Classification is a means, not the goal.</p>
+<p>A project might use a set of root-level directories like the following. The internal structure of each directory is intentionally not shown here:</p>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-text" data-lang="text"><span style="display:flex;"><span>📁 Project-A/
+</span></span><span style="display:flex;"><span>├── 📄 Project-Overview.docx
+</span></span><span style="display:flex;"><span>├── 📁 ACT/
+</span></span><span style="display:flex;"><span>│   ├── 📁 2025-03-07-Improvement-Manufacturing-Process/
+</span></span><span style="display:flex;"><span>│   ├── 📁 2025-03-10-Meeting-Related-Departments/
+</span></span><span style="display:flex;"><span>│   └── 📁 2025-03-12-Investigation-Site-Review/
+</span></span><span style="display:flex;"><span>├── 📁 DATA/
+</span></span><span style="display:flex;"><span>├── 📁 DOC/
+</span></span><span style="display:flex;"><span>├── 📁 IMG/
+</span></span><span style="display:flex;"><span>├── 📁 MAIL/
+</span></span><span style="display:flex;"><span>├── 📁 REF/
+</span></span><span style="display:flex;"><span>├── 📁 REPORT/
+</span></span><span style="display:flex;"><span>└── 📁 SRC/
+</span></span></code></pre></div><p><strong>AI:</strong> Not every project needs all of these directories.</p>
+<p><strong>Maker:</strong> Exactly. This is only an example. If there is no information to store in a location, there is no need to create it.</p>
+<blockquote>
+<p><strong>Key idea:</strong> <code>DOC</code> contains procedures and forms created by project members; <code>REPORT</code> summarizes the project; <code>REF</code> contains external material. Under <code>DATA</code>, preserve raw data without modification and keep processed data separate.</p>
+</blockquote>
+<h2 id="act6--do-not-create-empty-directories">ACT.6 — Do Not Create Empty Directories</h2>
+<p><strong>AI:</strong> Wouldn’t it be easier for people if we created all the directories at the beginning, so the destinations were ready when needed?</p>
+<p><strong>Maker:</strong> Consider this structure:</p>
+<p><strong>A less useful example</strong></p>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-text" data-lang="text"><span style="display:flex;"><span>📁 Project-A/
+</span></span><span style="display:flex;"><span>├── 📄 Project-Overview.docx
+</span></span><span style="display:flex;"><span>├── 📁 ACT/
+</span></span><span style="display:flex;"><span>├── 📁 DOC/
+</span></span><span style="display:flex;"><span>├── 📁 DATA/
+</span></span><span style="display:flex;"><span>├── 📁 IMG/
+</span></span><span style="display:flex;"><span>├── 📁 MAIL/
+</span></span><span style="display:flex;"><span>├── 📁 REF/
+</span></span><span style="display:flex;"><span>├── 📁 REPORT/
+</span></span><span style="display:flex;"><span>└── 📁 SRC/
+</span></span></code></pre></div><p><strong>AI:</strong> Most of those directories are empty.</p>
+<p><strong>Maker:</strong> Right. Someone opening the project for the first time may open each one to check whether anything is inside. They may also wonder whether it is empty because no document has been created, because the document is stored somewhere else, or because they lack permission. The empty directories create questions without providing information.</p>
+<p><strong>AI:</strong> So a directory should be created when information actually needs to be stored there.</p>
+<p><strong>Maker:</strong> That is my preference. The existence of a directory should generally mean there is something useful to find inside. There is no need to create empty locations in advance.</p>
+<p><strong>AI:</strong> The project might start with just this:</p>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-text" data-lang="text"><span style="display:flex;"><span>📁 Project-A/
+</span></span><span style="display:flex;"><span>└── 📄 Project-Overview.docx
+</span></span></code></pre></div><p>As activities take place and documents are produced, the structure grows.</p>
+<p><strong>Maker:</strong> Exactly.</p>
+<p><strong>A more useful example</strong></p>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-text" data-lang="text"><span style="display:flex;"><span>📁 Project-A/
+</span></span><span style="display:flex;"><span>├── 📄 Project-Overview.docx
+</span></span><span style="display:flex;"><span>├── 📁 ACT/
+</span></span><span style="display:flex;"><span>│   ├── 📁 2025-03-07-Improvement-Manufacturing-Process/
+</span></span><span style="display:flex;"><span>│   ├── 📁 2025-03-10-Meeting-Related-Departments/
+</span></span><span style="display:flex;"><span>│   └── 📁 2025-03-12-Investigation-Site-Review/
+</span></span><span style="display:flex;"><span>└── 📁 DOC/
+</span></span></code></pre></div><p><strong>AI:</strong> Create a location when information appears; if there is no information, the location does not need to appear in the structure.</p>
+<p><strong>Maker:</strong> Yes. Avoiding empty directories is a small rule, but it reduces unnecessary decisions for the next person.</p>
+<blockquote>
+<p><strong>Key idea:</strong> Do not create empty directories in advance. Create a location when there is information that needs to be stored there.</p>
+</blockquote>
+<h2 id="act7--where-information-originates-and-where-it-is-reused">ACT.7 — Where Information Originates and Where It Is Reused</h2>
+<p><strong>AI:</strong> So far, <code>ACT</code> is for activity records, while <code>DATA</code>, <code>DOC</code>, and the other directories are for information organized by purpose.</p>
+<p><strong>Maker:</strong> That’s the general idea. But let’s consider a measurement result collected during a site investigation. It seems natural to store it inside that activity’s directory.</p>
+<p><strong>AI:</strong> Because that is where the data was produced.</p>
+<p><strong>Maker:</strong> Right. But suppose we later use the same data for another analysis. If it is going to be referenced repeatedly across the project, should it stay inside the activity directory?</p>
+<p><strong>AI:</strong> We could create a <code>DATA</code> directory at the project root and store it there.</p>
+<p><strong>Maker:</strong> That can make sense. The place where information originates and the place where it is kept for reuse do not always have to be the same.</p>
+<p><strong>AI:</strong> For example:</p>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-text" data-lang="text"><span style="display:flex;"><span>📁 Project-A/
+</span></span><span style="display:flex;"><span>├── 📄 Project-Overview.docx
+</span></span><span style="display:flex;"><span>├── 📁 ACT/
+</span></span><span style="display:flex;"><span>│   ├── 📁 2025-03-07-Improvement-Manufacturing-Process/
+</span></span><span style="display:flex;"><span>│   ├── 📁 2025-03-10-Meeting-Related-Departments/
+</span></span><span style="display:flex;"><span>│   └── 📁 2025-03-12-Investigation-Site-Review/
+</span></span><span style="display:flex;"><span>└── 📁 DATA/
+</span></span></code></pre></div><p><strong>Maker:</strong> Exactly. The activity record preserves the fact that the measurements were taken and the circumstances at the time. The reusable data is kept in <code>DATA</code>. What matters is that the original raw data remains unchanged and is distinguished from aggregated or analyzed data. The exact storage arrangement depends on the team and the system.</p>
+<p><strong>AI:</strong> So we should not put the same file in both <code>ACT</code> and <code>DATA</code>. The activity directory can link to the file in <code>DATA</code>.</p>
+<p><strong>Maker:</strong> Yes. One thing I want to avoid is creating copies of the same file in multiple places.</p>
+<p><strong>AI:</strong> You would avoid keeping one copy as an activity record and another as reusable data?</p>
+<p><strong>Maker:</strong> As far as possible. When the same file exists in several places, people may not know which copy to update. One copy may change while another stays outdated. The original file should remain singular.</p>
+<p><strong>AI:</strong> Then we should keep the file in one location and use a shortcut or link from the other location.</p>
+<p><strong>Maker:</strong> That is the basic idea. If the measurement data will be reused across the project, keep the original, unmodified file in <code>DATA</code>, and save aggregated or analyzed results separately. The activity record can refer to the original source alongside the record of how and when it was collected. The specific way to separate and store them can be decided according to the team and its environment.</p>
+<p><strong>A better example</strong></p>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-text" data-lang="text"><span style="display:flex;"><span>📁 Project-A/
+</span></span><span style="display:flex;"><span>├── 📄 Project-Overview.docx
+</span></span><span style="display:flex;"><span>├── 📁 ACT/
+</span></span><span style="display:flex;"><span>│   ├── 📁 2025-03-07-Improvement-Manufacturing-Process/
+</span></span><span style="display:flex;"><span>│   ├── 📁 2025-03-10-Meeting-Related-Departments/
+</span></span><span style="display:flex;"><span>│   └── 📁 2025-03-12-Investigation-Site-Review/
+</span></span><span style="display:flex;"><span>└── 📁 DATA/
+</span></span></code></pre></div><p><strong>AI:</strong> Then someone tracing the activity can access the original measurements, while the processed results remain available separately.</p>
+<p><strong>Maker:</strong> Right. On the other hand, if a file is primarily a record of one particular activity, it may make more sense to keep the original inside that activity directory. The best location depends on its main use and how it will be managed.</p>
+<p><strong>AI:</strong> What if the same file absolutely has to exist in more than one place?</p>
+<p><strong>Maker:</strong> I would treat that as a last resort. A system constraint may make links impractical, but I would first look for a way to keep one original rather than creating copies casually.</p>
+<p><strong>AI:</strong> So choosing where a file lives and duplicating the file are two separate decisions.</p>
+<p><strong>Maker:</strong> Exactly. We can separate the origin of information from the place where it is stored for reuse without multiplying the actual file. Keep one original and let other places refer to it.</p>
+<p><strong>AI:</strong> The same idea could apply to photos. A photo tied to one activity might stay under <code>ACT</code>, while an image used across the whole project might go in <code>IMG</code>.</p>
+<p><strong>Maker:</strong> That is one reasonable approach. The question is where the file’s context and intended use will be easiest to understand.</p>
+<p><strong>AI:</strong> Links can sometimes break when files or directories are moved, though.</p>
+<p><strong>Maker:</strong> That depends on the system. A local shortcut may depend on a particular path. Some cloud services, including SharePoint in certain circumstances, can preserve links after a move or rename. The behavior depends on the kind of link and the operation, so it is worth checking the actual environment.</p>
+<p><strong>AI:</strong> The goal is to avoid duplicate copies while choosing a reliable way to reach the same original file.</p>
+<p><strong>Maker:</strong> Yes. Keeping one file in one place and making it accessible from several places are compatible goals. The implementation depends on the tools we use.</p>
+<blockquote>
+<p><strong>Key idea:</strong> The place where information originates and the place where it is reused can differ. Keep one original file whenever possible, and link to it from other locations.</p>
+</blockquote>
+<h2 id="act8--project-storage-and-access-paths">ACT.8 — Project Storage and Access Paths</h2>
+<p><strong>AI:</strong> We have looked at the structure inside a project. How should we manage multiple projects?</p>
+<p><strong>Maker:</strong> Now we are talking about where the projects themselves live, rather than what is inside them.</p>
+<p><strong>AI:</strong> One option is to create a directory for each year and put the projects underneath it.</p>
+<p><strong>Maker:</strong> That is what I do. I combine the project’s start date with its name, using a pattern such as <code>yyyy-mm-dd-project-name</code>. For example:</p>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-text" data-lang="text"><span style="display:flex;"><span>📁 Projects/
+</span></span><span style="display:flex;"><span>├── 📁 2025/
+</span></span><span style="display:flex;"><span>│   ├── 📁 2025-03-07-Plant-3-Capacity-Expansion-Project/
+</span></span><span style="display:flex;"><span>│   └── 📁 2025-11-12-Core-Manufacturing-Equipment-Upgrade-Project/
+</span></span><span style="display:flex;"><span>└── 📁 2026/
+</span></span><span style="display:flex;"><span>    ├── 📁 2026-04-15-Quality-Assurance-System-Enhancement-Project/
+</span></span><span style="display:flex;"><span>    └── 📁 2026-12-20-New-Product-Mass-Production-Readiness-Project/
+</span></span></code></pre></div><p><strong>AI:</strong> Grouping by year makes projects easier to browse. Since the date comes first, name sorting also produces chronological order.</p>
+<p><strong>Maker:</strong> That can be useful. But year-based grouping and date-prefixed names are not necessarily right for every organization. The number of projects and the way they are managed should guide the choice.</p>
+<p><strong>AI:</strong> Should active and completed projects be moved into separate directories?</p>
+<p><strong>Maker:</strong> That depends. Two things I value are keeping the project’s storage location stable and making active projects quick to access.</p>
+<p><strong>AI:</strong> Why keep the project itself in one place?</p>
+<p><strong>Maker:</strong> Once a project directory has been created, someone may create shortcuts or links to it. Moving the project later can make those references stop working.</p>
+<p><strong>AI:</strong> So you prefer to decide on the storage location early and keep it there.</p>
+<p><strong>Maker:</strong> That is my practice. But this also depends on the system. Some cloud services can preserve links after a move, so I would not say that moving a project is always forbidden. I simply prefer to choose a location at the beginning and avoid moving the project itself unless there is a good reason.</p>
+<p><strong>AI:</strong> How do you make active projects easy to access?</p>
+<p><strong>Maker:</strong> I collect shortcuts to the projects I work on in a separate directory. The project itself stays in its year-based location; I bring the entry points I use every day together.</p>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-text" data-lang="text"><span style="display:flex;"><span>📁 MyProjects/
+</span></span><span style="display:flex;"><span>├── 📁 Active/
+</span></span><span style="display:flex;"><span>│   ├── 🔗 Plant-3-Capacity-Expansion-Project.lnk
+</span></span><span style="display:flex;"><span>│   ├── 🔗 Quality-Assurance-System-Enhancement-Project.lnk
+</span></span><span style="display:flex;"><span>│   └── 🔗 New-Product-Mass-Production-Readiness-Project.lnk
+</span></span><span style="display:flex;"><span>└── 📁 LOG/
+</span></span><span style="display:flex;"><span>    ├── 📁 2025/
+</span></span><span style="display:flex;"><span>    │   └── 🔗 Core-Manufacturing-Equipment-Upgrade-Project.lnk
+</span></span><span style="display:flex;"><span>    └── 📁 2026/
+</span></span><span style="display:flex;"><span>        └── 🔗 Closed-Project.lnk
+</span></span></code></pre></div><p><strong>AI:</strong> Active contains shortcuts to ongoing projects. When a project is complete, you move its shortcut to <code>LOG</code>.</p>
+<p><strong>Maker:</strong> Exactly. I move the shortcut, not the project directory. That lets me organize my working environment without changing the project’s storage location.</p>
+<p><strong>AI:</strong> Is this shortcut collection managed by each person or shared by the team?</p>
+<p><strong>Maker:</strong> Either can work. It might be a personal working area, a shared team-level <code>Active</code> directory, or both. The right arrangement depends on who needs access and how the team works.</p>
+<p><strong>AI:</strong> So the project’s storage location and each person’s everyday access path are separate things.</p>
+<p><strong>Maker:</strong> That is the distinction. The project itself is an organizational asset stored in its designated location. A shortcut is an entry point for the person doing the work. Separating them helps keep personal task management from becoming mixed up with the organization’s project archive.</p>
+<p><strong>AI:</strong> When a project is complete, its directory can remain where it is while the shortcut moves from <code>Active</code> to <code>LOG</code>.</p>
+<p><strong>Maker:</strong> Yes. The organization can decide separately how to archive completed projects. What matters to me is that active projects remain quick to reach.</p>
+<blockquote>
+<p><strong>Key idea:</strong> Keep the project’s storage location stable where practical, and manage everyday access through shortcuts or other entry points. The details depend on the system.</p>
+</blockquote>
+<h2 id="act9--do-not-make-the-directory-tree-represent-everything">ACT.9 — Do Not Make the Directory Tree Represent Everything</h2>
+<p><strong>AI:</strong> We have considered how files and directories can make project information easier to find. If we classify files by purpose and preserve their activity context, the structure should be useful.</p>
+<p><strong>Maker:</strong> But I don’t think a directory tree can represent every relationship among pieces of information.</p>
+<p><strong>AI:</strong> Because a single file may belong to more than one category?</p>
+<p><strong>Maker:</strong> Exactly. Imagine a report that is both the result of a particular activity and a deliverable for the entire project. From the activity perspective, it belongs under <code>ACT</code>; by document type, it belongs under <code>REPORT</code>. A directory tree generally gives the file one physical location, so there will be cases where the choice is not obvious.</p>
+<p><strong>AI:</strong> We could choose one primary location and link to the file from the other context.</p>
+<p><strong>Maker:</strong> That is one option. We could also use metadata, tags, search, or different views. A cloud service such as SharePoint can present information through metadata and views rather than relying only on directory hierarchy.</p>
+<p><strong>AI:</strong> So a directory structure is one way to organize information, not the only way.</p>
+<p><strong>Maker:</strong> Right. A tree is easy to understand, but it cannot express every complex relationship among information. Rather than making the hierarchy deeper or creating duplicate copies, it may be better to combine directories with links and search.</p>
+<p><strong>AI:</strong> We should avoid making the design of the directory tree an end in itself.</p>
+<p><strong>Maker:</strong> Exactly. What matters is preserving the meaning and relationships of the information so people can find what they need later. The tools we use should fit the environment.</p>
+<blockquote>
+<p><strong>Key idea:</strong> A directory tree is only one organizing tool. Do not force every relationship into folders; use links, search, metadata, and views where they help.</p>
+</blockquote>
+<h2 id="act10--consider-ai-analysis-too">ACT.10 — Consider AI Analysis, Too</h2>
+<p><strong>AI:</strong> The structure we have discussed is mainly designed to help people take over projects and find documents.</p>
+<p><strong>Maker:</strong> Yes. There is a starting document, the activity history can be traced through <code>ACT</code>, and other information is stored according to its purpose or accumulation method. That should make the project easier for a person to understand.</p>
+<p><strong>AI:</strong> Would the same structure help when AI analyzes the project?</p>
+<p><strong>Maker:</strong> As we said at the beginning, AI may be able to read file contents across a messy directory and summarize them. But directory names, dates, and relationships to activities can also provide context.</p>
+<p><strong>AI:</strong> Exactly. Chronological records under <code>ACT</code> can help establish the order of events. A consolidated table in <code>DATA</code> can make it easier to compare results from multiple activities. Email messages can also preserve the sender, timestamp, and body, helping reconstruct how a discussion unfolded.</p>
+<p><strong>Maker:</strong> Keeping one original file should help, too.</p>
+<p><strong>AI:</strong> Yes. If several similar copies exist, AI must decide which one to use. A clearly identified source makes it easier to trace where the information came from.</p>
+<p><strong>Maker:</strong> Of course, the file formats, permissions, and searchable locations available to AI depend on the system. Organizing directories does not automatically make every file accessible or analyzable.</p>
+<p><strong>AI:</strong> Correct. Organizing information so that people and AI can understand its context is separate from providing AI with access to the information.</p>
+<p><strong>Maker:</strong> Then we do not need to create special directories just for AI. We can first focus on making information understandable to people. That may also make it easier for AI to work with.</p>
+<h2 id="act11--agree-on-shared-principles-as-a-team">ACT.11 — Agree on Shared Principles as a Team</h2>
+<p><strong>AI:</strong> This structure could also work for an individual project.</p>
+<p><strong>Maker:</strong> Certainly. But I think it can be even more useful when a team agrees on the basic approach and uses it together.</p>
+<p><strong>AI:</strong> What difference would that make?</p>
+<p><strong>Maker:</strong> If team members manage projects using the same basic ideas, they can open any project and know where to look first and where to find its activity records. If every project has a completely different structure, people have to learn a new set of rules every time.</p>
+<p><strong>AI:</strong> So even if the detailed categories vary by project, the starting point and the basic approach to finding information can be shared.</p>
+<p><strong>Maker:</strong> Right. Each project could have one overview document, with activity records under <code>ACT</code>. Other purpose-based directories would be created as needed. Agreeing on those basics can make handovers and collaboration easier.</p>
+<p><strong>AI:</strong> Rather than forcing every project to have exactly the same directories, the team shares a common entry point and a common way of thinking.</p>
+<p><strong>Maker:</strong> Exactly. There is no need to standardize every detail. We can decide what should be common and what should remain flexible for each project.</p>
+<h2 id="act12--there-is-no-single-correct-structure">ACT.12 — There Is No Single Correct Structure</h2>
+<p><strong>AI:</strong> We seem to have identified several principles. Could we now present one standard structure for projects?</p>
+<p><strong>Maker:</strong> I would be careful about that. The structure we have discussed should not be applied unchanged to every project.</p>
+<p><strong>AI:</strong> Because the information and storage needs differ depending on the size and nature of the work?</p>
+<p><strong>Maker:</strong> Yes. A small project may need only an overview and a few activity records. A data-heavy project may rely on <code>DATA</code>. A project involving many external parties may need <code>MAIL</code> and <code>REF</code>. Teams may also already use different document-management and collaboration systems.</p>
+<p><strong>AI:</strong> Then what should be standardized?</p>
+<p><strong>Maker:</strong> I would start by sharing principles like these:</p>
+<ol>
+<li>Put one clearly designated starting document in the project root.</li>
+<li>Record activity history chronologically, for example under <code>ACT</code>.</li>
+<li>Accumulate data in the way that best supports retrieval: chronologically, by fixed categories, or in a database.</li>
+<li>Create directories when information needs a place; avoid empty directories.</li>
+<li>Keep one original for each file and avoid duplicate copies whenever possible.</li>
+<li>Manage project storage locations and access paths in a way that fits the system in use.</li>
+<li>Do not rely only on directories; use links, search, and metadata when appropriate.</li>
+</ol>
+<p><strong>AI:</strong> So what we standardize is not every directory name or level, but the principles that make information easier to find.</p>
+<p><strong>Maker:</strong> That is how I see it. A team can decide whether to use names such as <code>DOC</code> and <code>DATA</code>. If <code>ACT</code> is not a clear name for them, they can choose another. What matters is that people can understand what information is where.</p>
+<p><strong>AI:</strong> It may also be better to adjust the structure as the project develops rather than trying to design a perfect system from the start.</p>
+<p><strong>Maker:</strong> Exactly. Start simply. As data accumulates and patterns of use become clearer, revise the categories if needed. We cannot predict every future requirement in advance.</p>
+<p><strong>AI:</strong> So a directory structure is not a rule that must never change. It can evolve as information accumulates and the way people use it changes.</p>
+<p><strong>Maker:</strong> Right. And remember that the person using the structure may not be the person who created it. Someone may open the project for the first time years later. If that person can tell where to start and how to trace the information they need, the structure has done something valuable.</p>
+<p><strong>AI:</strong> The overview document, activity history, data-accumulation method, and access paths all contribute to handover and reuse.</p>
+<p><strong>Maker:</strong> That is the point. The goal is not to make files look tidy. It is to help the next person avoid getting lost. We should store the information we need, where it is useful, in a way that people can maintain.</p>
+<p><strong>AI:</strong> And a structure that makes sense to people can also provide useful context for AI.</p>
+<p><strong>Maker:</strong> Exactly. Let’s try it with the next project.</p>
+<hr>
+<h2 id="an-example-project-structure">An Example Project Structure</h2>
+<p>The following is one possible structure based on the discussion. It is not a standard that every project must adopt. Create only the directories that contain information the project actually needs.</p>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-text" data-lang="text"><span style="display:flex;"><span>📁 Project-A/
+</span></span><span style="display:flex;"><span>├── 📄 Project-Overview.docx
+</span></span><span style="display:flex;"><span>├── 📁 ACT/
+</span></span><span style="display:flex;"><span>│   ├── 📁 2025-03-07-Improvement-Manufacturing-Process/
+</span></span><span style="display:flex;"><span>│   ├── 📁 2025-03-10-Meeting-Related-Departments/
+</span></span><span style="display:flex;"><span>│   └── 📁 2025-03-12-Investigation-Site-Review/
+</span></span><span style="display:flex;"><span>├── 📁 DATA/
+</span></span><span style="display:flex;"><span>├── 📁 DOC/
+</span></span><span style="display:flex;"><span>├── 📁 IMG/
+</span></span><span style="display:flex;"><span>├── 📁 MAIL/
+</span></span><span style="display:flex;"><span>├── 📁 REF/
+</span></span><span style="display:flex;"><span>├── 📁 REPORT/
+</span></span><span style="display:flex;"><span>└── 📁 SRC/
+</span></span></code></pre></div><p>This example shows the project root and its immediate directories, along with dated activity directories under <code>ACT</code>. The internal structure of <code>DATA</code> and the other directories is intentionally left open. The important point for <code>DATA</code> is to preserve raw data without modification and keep it separate from edited, processed, or analyzed data; the exact arrangement depends on the project and the team.</p>
+<p>Everyday access can be managed separately from the project’s actual location:</p>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-text" data-lang="text"><span style="display:flex;"><span>📁 MyProjects/
+</span></span><span style="display:flex;"><span>├── 📁 Active/
+</span></span><span style="display:flex;"><span>│   ├── 🔗 Project-A.lnk
+</span></span><span style="display:flex;"><span>│   └── 🔗 Project-B.lnk
+</span></span><span style="display:flex;"><span>└── 📁 LOG/
+</span></span><span style="display:flex;"><span>    └── 📁 2025/
+</span></span><span style="display:flex;"><span>        └── 🔗 Project-C.lnk
+</span></span></code></pre></div><p>The project itself remains in its designated storage location; shortcuts can be moved to organize the paths people use every day.</p>
+<h2 id="principles-for-accumulating-reusable-information">Principles for Accumulating Reusable Information</h2>
+<p>This discussion began with directory structures, but the ideas are not limited to a particular file system or cloud service.</p>
+<p>There are broader principles that help information remain understandable, searchable, and reusable.</p>
+<h3 id="1-make-the-entry-point-clear">1. Make the entry point clear</h3>
+<p>When a large amount of information has accumulated, the first need is not to read everything. It is to understand the overall picture and decide what to investigate next.</p>
+<p>A project overview can provide that entry point. In a database, it might be an overview or data definition; in a knowledge base, it might be an index or landing page.</p>
+<p><strong>The more information accumulates, the more valuable a clear starting point becomes.</strong></p>
+<h3 id="2-distinguish-the-history-of-an-activity-from-data-intended-for-reuse">2. Distinguish the history of an activity from data intended for reuse</h3>
+<p>Information produced by an activity includes context: what was happening, what was observed, and what decisions were made. The values or outputs produced by that activity may later be reused for another purpose.</p>
+<p>The activity record and the reusable dataset do not necessarily need to live in the same place. This distinction is useful not only for file placement, but also when designing databases and record-keeping systems.</p>
+<h3 id="3-choose-an-accumulation-method-based-on-how-the-information-will-be-used">3. Choose an accumulation method based on how the information will be used</h3>
+<p>The best way to store data depends on how people will find and use it later:</p>
+<ul>
+<li><strong>Chronological:</strong> when the date matters, or recent records are commonly accessed.</li>
+<li><strong>Fixed categories:</strong> when people usually search by stable attributes such as equipment, product, or department.</li>
+<li><strong>Database:</strong> when similarly structured data from multiple activities needs to be compared, filtered, or aggregated.</li>
+</ul>
+<p>It is often more practical to adapt the storage method to actual use than to design a perfect classification system at the beginning.</p>
+<h3 id="4-preserve-raw-data-and-keep-the-authoritative-original-clear">4. Preserve raw data and keep the authoritative original clear</h3>
+<p>Raw data should be preserved as collected, without modification, and kept separate from edited, processed, or analyzed data. This makes it possible to repeat the processing or verify a result against the original source.</p>
+<p>When the same information is managed in multiple places, updates can become inconsistent and it may be unclear which copy is authoritative. Whenever possible, keep one original and use links or references to access it from other contexts. This principle applies to databases and document-management systems as well as ordinary file storage.</p>
+<p><code>DOC</code>, <code>REF</code>, and <code>REPORT</code> can also be distinguished by their source and purpose. Procedures and forms created by project members belong in <code>DOC</code>; summaries of project activities and results belong in <code>REPORT</code>; material obtained from outside the project belongs in <code>REF</code>.</p>
+<h3 id="5-do-not-force-every-relationship-into-a-hierarchy">5. Do not force every relationship into a hierarchy</h3>
+<p>A directory tree generally places an item in one location. Real information, however, can relate to several activities, categories, or purposes at once.</p>
+<p>Rather than trying to express every relationship through folders, combine hierarchy with links, metadata, tags, search, and views.</p>
+<h3 id="6-support-both-quick-understanding-and-detailed-exploration">6. Support both quick understanding and detailed exploration</h3>
+<p>People need to understand the overall picture quickly, but they also need to reach detailed information when necessary.</p>
+<p>There is no need to expose everything at the starting point. Show the essential context first, then provide paths to the details.</p>
+<h3 id="7-standardize-how-to-find-information-not-every-detail-of-the-structure">7. Standardize how to find information, not every detail of the structure</h3>
+<p>When a team shares basic conventions, people can recognize where to start and how to find activity records across different projects.</p>
+<p>That does not mean every project needs an identical set of directories. Standardize the entry point and the basic principles; let the detailed classification adapt to the work.</p>
+<h2 id="closing">Closing</h2>
+<p>There is no universal project directory structure. The right arrangement depends on the size and nature of the project, the team, and the systems being used.</p>
+<p>Still, whatever system we choose, it should help someone encountering the information for the first time understand the overall picture, find what they need, and reuse it for another purpose.</p>
+<p>Make the starting point clear. Preserve the history of activities. Accumulate data according to how it will be used. Keep one authoritative original. Preserve the relationships that help people find the information.</p>
+<p>A directory structure is not simply a way to make files look tidy. <strong>It is a way to help the next person understand the information, find what they need, and put it to use without getting lost.</strong></p>
+<p>There is no need to design the perfect structure from the beginning. Start small, use it, and improve it as you learn.</p>
+<h2 id="links">Links</h2>
+<ul>
+<li><a href="../think-environment_working_directory_structure/index.html">Think-Environment &ldquo;Project Directory Structure&rdquo;</a>
+</li>
+</ul>
+
+		</div>
+		<footer class="post__footer">
+			
+<div class="post__tags tags clearfix">
+	<svg class="tags__badge icon icon-tag" width="16" height="16" viewBox="0 0 32 32"><path d="M4 0h8s2 0 4 2l15 15s2 2 0 4L21 31s-2 2-4 0L2 16s-2-2-2-4V3s0-3 4-3m3 10a3 3 0 0 0 0-6 3 3 0 0 0 0 6"/></svg>
+	<ul class="tags__list">
+		<li class="tags__item">
+			<a class="tags__link btn" href="../../../en/tags/verb/think/index.html" rel="tag">Verb / Think</a>
+		</li>
+		<li class="tags__item">
+			<a class="tags__link btn" href="../../../en/tags/noun/environment/index.html" rel="tag">Noun / Environment</a>
+		</li>
+	</ul>
+</div>
+		</footer>
+		
+
+		
+<nav class="pager flex">
+	<div class="pager__item pager__item--prev">
+		<a class="pager__link" href="../../../en/solve-the-problem/launch-software_execute_git_bash_commands_on_windows/index.html" rel="prev">
+			<span class="pager__subtitle">«&thinsp;Previous</span>
+			<p class="pager__title">Launch-Software &#34;Execute Linux Commands on Windows&#34;</p>
+		</a>
+	</div>
+</nav>
+		
+	</article>
+</main>
+
+			</div>
+			
+				
+			
+		</div>
+		<footer class="footer">
+    <div class="container footer__container flex">
+        
+        <div class="footer__copyright">
+            &copy; 2026 BtkLab&#39;s PowerShell Notes.
+            [<a href="../../../en/about/">
+                License
+            </a>].
+            <span class="footer__copyright-credits">Generated with <a href="https://gohugo.io/" rel="nofollow noopener" target="_blank">Hugo</a> and <a href="https://github.com/Vimux/Mainroad/" rel="nofollow noopener" target="_blank">Mainroad</a> theme, <a href="https://posit.co/downloads/" rel="nofollow noopener" target="_blank">RStudio IDE</a> and <a href="https://pkgs.rstudio.com/blogdown/" rel="nofollow noopener" target="_blank">blogdown</a> package.</span>
+        </div>
+    </div>
+    <script src="https://btklab.github.io/lightbox2/js/lightbox-plus-jquery.min.js"></script>
+</footer>
+	</div>
+<script async defer src="../../../js/menu.js"></script>
+<div class="bmc-float" aria-label="Buy Me a Coffee">
+  
+  <a
+    class="bmc-float__btn"
+    href="https://buymeacoffee.com/btklab"
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Buy me a coffee"
+  >
+    <svg class="bmc-float__icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" >
+      <path d="M18 8h1a4 4 0 0 1 0 8h-1"></path>
+      <path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"></path>
+      <line x1="6" y1="1" x2="6" y2="4"></line>
+      <line x1="10" y1="1" x2="10" y2="4"></line>
+      <line x1="14" y1="1" x2="14" y2="4"></line>
+    </svg>
+    <span class="bmc-float__label">Buy me a coffee</span>
+  </a>
+</div>
+
+</body>
+</html>
