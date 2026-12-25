@@ -126,6 +126,12 @@
 			<p class="pager__title">Launch-Software &#34;Windows上でLinuxコマンドを実行する&#34;</p>
 		</a>
 	</div>
+	<div class="pager__item pager__item--next">
+		<a class="pager__link" href="../../../ja/solve-the-problem/think_environment_a_square_display_for_reading_writing_and_thinking/index.html" rel="next">
+			<span class="pager__subtitle">次の投稿&thinsp;»</span>
+			<p class="pager__title">Think-Environment &#34;「読む・書く・考える」ための正方形ディスプレイ&#34;</p>
+		</a>
+	</div>
 </nav>
 		</div>
 		<header class="post__header">
@@ -192,19 +198,19 @@
 <p>ディレクトリの名前や階層を覚えることが目的ではない。自分のプロジェクトやチームに合った情報の蓄積方法を考えるための、ひとつの出発点にしたい。</p>
 <h2 id="先に全体像を見る">先に全体像を見る</h2>
 <p>まず、この記事で考えるプロジェクトディレクトリの完成形の一例を示す。プロジェクトディレクトリのルート直下には、プロジェクト全体を案内するファイルと、用途に応じたディレクトリ群を置く。<code>ACT</code>の下には、活動を日付順に並べる。</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-text" data-lang="text"><span style="display:flex;"><span>📁 2025-03-07-第3工場生産能力増強プロジェクト/
-</span></span><span style="display:flex;"><span>├── 📄 プロジェクト概要.docx
-</span></span><span style="display:flex;"><span>├── 📁 ACT/
-</span></span><span style="display:flex;"><span>│   ├── 📁 2025-03-07-改善-製造工程/
-</span></span><span style="display:flex;"><span>│   ├── 📁 2025-03-10-会議-関係部署との協議/
-</span></span><span style="display:flex;"><span>│   └── 📁 2025-03-12-調査-現場確認/
-</span></span><span style="display:flex;"><span>├── 📁 DATA/
-</span></span><span style="display:flex;"><span>├── 📁 DOC/
-</span></span><span style="display:flex;"><span>├── 📁 IMG/
-</span></span><span style="display:flex;"><span>├── 📁 MAIL/
-</span></span><span style="display:flex;"><span>├── 📁 REF/
-</span></span><span style="display:flex;"><span>├── 📁 REPORT/
-</span></span><span style="display:flex;"><span>└── 📁 SRC/
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;tab-size:4;-webkit-text-size-adjust:none"><code class="language-text" data-lang="text"><span style="display:flex"><span>📁 2025-03-07-第3工場生産能力増強プロジェクト/
+</span></span><span style="display:flex"><span>├── 📄 プロジェクト概要.docx
+</span></span><span style="display:flex"><span>├── 📁 ACT/
+</span></span><span style="display:flex"><span>│   ├── 📁 2025-03-07-改善-製造工程/
+</span></span><span style="display:flex"><span>│   ├── 📁 2025-03-10-会議-関係部署との協議/
+</span></span><span style="display:flex"><span>│   └── 📁 2025-03-12-調査-現場確認/
+</span></span><span style="display:flex"><span>├── 📁 DATA/
+</span></span><span style="display:flex"><span>├── 📁 DOC/
+</span></span><span style="display:flex"><span>├── 📁 IMG/
+</span></span><span style="display:flex"><span>├── 📁 MAIL/
+</span></span><span style="display:flex"><span>├── 📁 REF/
+</span></span><span style="display:flex"><span>├── 📁 REPORT/
+</span></span><span style="display:flex"><span>└── 📁 SRC/
 </span></span></code></pre></div><blockquote>
 <p>📁 ディレクトリ ／ 📄 ファイル ／ 🔗 ショートカット</p>
 </blockquote>
@@ -225,22 +231,22 @@
 <blockquote>
 <p>ツリー図のアイコン：📁 ディレクトリ ／ 📄 ファイル ／ 🔗 ショートカット</p>
 </blockquote>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-text" data-lang="text"><span style="display:flex;"><span>📁 Project-A/
-</span></span><span style="display:flex;"><span>├── 📄 最終レポート_レビュー用.docx
-</span></span><span style="display:flex;"><span>├── 📄 最終レポート_v2.docx
-</span></span><span style="display:flex;"><span>├── 📄 最終レポート_旧版.docx
-</span></span><span style="display:flex;"><span>├── 📄 プロジェクト計画書.docx
-</span></span><span style="display:flex;"><span>├── 📄 プロジェクト計画書_改訂版.docx
-</span></span><span style="display:flex;"><span>├── 📄 打ち合わせメモ.docx
-</span></span><span style="display:flex;"><span>├── 📄 打ち合わせメモ_修正.docx
-</span></span><span style="display:flex;"><span>├── 📄 2025年度_調査結果.xlsx
-</span></span><span style="display:flex;"><span>├── 📄 2025年度_調査結果_集計.xlsx
-</span></span><span style="display:flex;"><span>├── 📄 現場写真1.jpg
-</span></span><span style="display:flex;"><span>├── 📄 現場写真2.jpg
-</span></span><span style="display:flex;"><span>├── 📄 現場写真_追加.jpg
-</span></span><span style="display:flex;"><span>├── 📄 関係部署とのメール.msg
-</span></span><span style="display:flex;"><span>├── 📄 参考資料.pdf
-</span></span><span style="display:flex;"><span>└── ...
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;tab-size:4;-webkit-text-size-adjust:none"><code class="language-text" data-lang="text"><span style="display:flex"><span>📁 Project-A/
+</span></span><span style="display:flex"><span>├── 📄 最終レポート_レビュー用.docx
+</span></span><span style="display:flex"><span>├── 📄 最終レポート_v2.docx
+</span></span><span style="display:flex"><span>├── 📄 最終レポート_旧版.docx
+</span></span><span style="display:flex"><span>├── 📄 プロジェクト計画書.docx
+</span></span><span style="display:flex"><span>├── 📄 プロジェクト計画書_改訂版.docx
+</span></span><span style="display:flex"><span>├── 📄 打ち合わせメモ.docx
+</span></span><span style="display:flex"><span>├── 📄 打ち合わせメモ_修正.docx
+</span></span><span style="display:flex"><span>├── 📄 2025年度_調査結果.xlsx
+</span></span><span style="display:flex"><span>├── 📄 2025年度_調査結果_集計.xlsx
+</span></span><span style="display:flex"><span>├── 📄 現場写真1.jpg
+</span></span><span style="display:flex"><span>├── 📄 現場写真2.jpg
+</span></span><span style="display:flex"><span>├── 📄 現場写真_追加.jpg
+</span></span><span style="display:flex"><span>├── 📄 関係部署とのメール.msg
+</span></span><span style="display:flex"><span>├── 📄 参考資料.pdf
+</span></span><span style="display:flex"><span>└── ...
 </span></span></code></pre></div><p><strong>Maker:</strong> さて、どこから見ようか。</p>
 <p><strong>AI:</strong> まずは「最終レポート_レビュー用.docx」を開くのがよさそうです。そこから必要に応じて、計画書や調査結果を確認していくのはどうでしょう。</p>
 <p><strong>Maker:</strong> それはそうだね。ただ、最終レポートだけを読んでも、書かれている結論が妥当かどうかは判断できない。プロジェクトの目的は何だったのか。どのような計画で進めたのか。途中で方針を変更したなら、その理由は何だったのか。そういった経緯も知りたい。</p>
@@ -283,13 +289,13 @@
 <p><strong>Maker:</strong> だから、最初に見てほしいファイルはひとつに絞りたい。ほかにも重要な文書があるなら、それらは別の場所に保管すればよい。入口を増やすより、入口を明確にすることのほうが大切だ。</p>
 <p><strong>AI:</strong> なるほど。ルート直下に置くファイルは、単なる文書の一つではなく、プロジェクト全体への案内役ということですね。</p>
 <p><strong>Maker:</strong> そうだね。では、まずはこのような形にしてみよう。</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-text" data-lang="text"><span style="display:flex;"><span>📁 Project-A/
-</span></span><span style="display:flex;"><span>├── 📄 プロジェクト概要.docx
-</span></span><span style="display:flex;"><span>├── 📄 最終レポート_レビュー用.docx
-</span></span><span style="display:flex;"><span>├── 📄 プロジェクト計画書.docx
-</span></span><span style="display:flex;"><span>├── 📄 打ち合わせメモ.docx
-</span></span><span style="display:flex;"><span>├── 📄 2025年度_調査結果.xlsx
-</span></span><span style="display:flex;"><span>└── ...
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;tab-size:4;-webkit-text-size-adjust:none"><code class="language-text" data-lang="text"><span style="display:flex"><span>📁 Project-A/
+</span></span><span style="display:flex"><span>├── 📄 プロジェクト概要.docx
+</span></span><span style="display:flex"><span>├── 📄 最終レポート_レビュー用.docx
+</span></span><span style="display:flex"><span>├── 📄 プロジェクト計画書.docx
+</span></span><span style="display:flex"><span>├── 📄 打ち合わせメモ.docx
+</span></span><span style="display:flex"><span>├── 📄 2025年度_調査結果.xlsx
+</span></span><span style="display:flex"><span>└── ...
 </span></span></code></pre></div><p><strong>AI:</strong> 入口となる文書はできましたが、ほかのファイルはまだルートに並んだままですね。</p>
 <p><strong>Maker:</strong> うん。入口を決めただけでは、まだ十分ではない。次は、プロジェクトの活動や経緯を、どうやって後からたどれるようにするかを考えよう。</p>
 <blockquote>
@@ -301,13 +307,13 @@
 <p><strong>AI:</strong> では、活動ごとにディレクトリを作成するのはどうでしょう。活動の記録と、その活動で生まれた資料をまとめて保管できます。</p>
 <p><strong>Maker:</strong> それがよさそうだ。プロジェクトの活動は、基本的に時系列で進んでいく。活動ごとにディレクトリを作り、実施した日付を先頭に付けておけば、名前順に並べるだけで時間の流れが分かる。</p>
 <p><strong>AI:</strong> 例えば、次のような構造ですね。</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-text" data-lang="text"><span style="display:flex;"><span>📁 Project-A/
-</span></span><span style="display:flex;"><span>├── 📄 プロジェクト概要.docx
-</span></span><span style="display:flex;"><span>└── 📁 ACT/
-</span></span><span style="display:flex;"><span>    ├── 📁 2025-03-07-改善-製造工程/
-</span></span><span style="display:flex;"><span>    ├── 📁 2025-03-10-会議-関係部署との協議/
-</span></span><span style="display:flex;"><span>    ├── 📁 2025-03-12-調査-現場確認/
-</span></span><span style="display:flex;"><span>    └── 📁 2025-03-18-検証-改善効果の確認/
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;tab-size:4;-webkit-text-size-adjust:none"><code class="language-text" data-lang="text"><span style="display:flex"><span>📁 Project-A/
+</span></span><span style="display:flex"><span>├── 📄 プロジェクト概要.docx
+</span></span><span style="display:flex"><span>└── 📁 ACT/
+</span></span><span style="display:flex"><span>    ├── 📁 2025-03-07-改善-製造工程/
+</span></span><span style="display:flex"><span>    ├── 📁 2025-03-10-会議-関係部署との協議/
+</span></span><span style="display:flex"><span>    ├── 📁 2025-03-12-調査-現場確認/
+</span></span><span style="display:flex"><span>    └── 📁 2025-03-18-検証-改善効果の確認/
 </span></span></code></pre></div><p><strong>Maker:</strong> <code>ACT</code>はActivityの略。プロジェクトの活動を日付順に記録していく場所だ。</p>
 <p><strong>AI:</strong> 活動ごとのディレクトリには、どのようなファイルを格納しますか。</p>
 <p><strong>Maker:</strong> その活動で発生した記録や資料を、必要に応じて置けばいい。例えば現場調査なら、調査時の写真や測定結果、調査報告などだね。</p>
@@ -319,30 +325,30 @@
 <p><strong>Maker:</strong> それもひとつの方法だね。ただ、長期化したプロジェクトでは活動の数も増える。時系列のディレクトリをルート直下に並べていくと、どうなるだろう。</p>
 <p><strong>AI:</strong> 例えば、次のような状態ですね。</p>
 <p><strong>活動ディレクトリをルート直下に並べた例</strong></p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-text" data-lang="text"><span style="display:flex;"><span>📁 Project-A/
-</span></span><span style="display:flex;"><span>├── 📄 プロジェクト概要.docx
-</span></span><span style="display:flex;"><span>├── 📁 2025-03-07-改善-製造工程/
-</span></span><span style="display:flex;"><span>├── 📁 2025-03-10-会議-関係部署との協議/
-</span></span><span style="display:flex;"><span>├── 📁 2025-03-12-調査-現場確認/
-</span></span><span style="display:flex;"><span>├── 📁 2025-03-18-検証-改善効果の確認/
-</span></span><span style="display:flex;"><span>├── 📁 2025-03-25-会議-進捗確認/
-</span></span><span style="display:flex;"><span>├── 📁 2025-04-02-調査-追加測定/
-</span></span><span style="display:flex;"><span>├── 📁 2025-04-10-改善-追加対策/
-</span></span><span style="display:flex;"><span>├── 📁 2025-04-18-検証-効果確認/
-</span></span><span style="display:flex;"><span>└── ...
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;tab-size:4;-webkit-text-size-adjust:none"><code class="language-text" data-lang="text"><span style="display:flex"><span>📁 Project-A/
+</span></span><span style="display:flex"><span>├── 📄 プロジェクト概要.docx
+</span></span><span style="display:flex"><span>├── 📁 2025-03-07-改善-製造工程/
+</span></span><span style="display:flex"><span>├── 📁 2025-03-10-会議-関係部署との協議/
+</span></span><span style="display:flex"><span>├── 📁 2025-03-12-調査-現場確認/
+</span></span><span style="display:flex"><span>├── 📁 2025-03-18-検証-改善効果の確認/
+</span></span><span style="display:flex"><span>├── 📁 2025-03-25-会議-進捗確認/
+</span></span><span style="display:flex"><span>├── 📁 2025-04-02-調査-追加測定/
+</span></span><span style="display:flex"><span>├── 📁 2025-04-10-改善-追加対策/
+</span></span><span style="display:flex"><span>├── 📁 2025-04-18-検証-効果確認/
+</span></span><span style="display:flex"><span>└── ...
 </span></span></code></pre></div><p><strong>Maker:</strong> 活動が増えるほど、ルート直下が時系列ディレクトリで埋まっていく。画面に収まらずスクロールが必要になるかもしれないし、最初に見てほしいプロジェクト概要の存在感も薄れてしまう。</p>
 <p><strong>AI:</strong> ルート直下には、プロジェクト全体を案内するファイルや、プロジェクト全体で使う保管場所を置きたいわけですね。</p>
 <p><strong>Maker:</strong> そういう理由もあって、活動記録をACTの下にまとめておくと扱いやすい。ACTは活動の履歴を整理する役割と、ルート直下を見通しよく保つ役割の両方を持つことになる。</p>
 <p><strong>AI:</strong> 活動の数が増えても、ルート直下の構造は比較的安定しますね。</p>
 <p><strong>Maker:</strong> ただし、小さな案件で活動が数件しかないなら、必ずしもACTを作る必要はないと思う。ここも案件の規模に応じて決めればよい。</p>
 <p><strong>改善例</strong></p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-text" data-lang="text"><span style="display:flex;"><span>📁 Project-A/
-</span></span><span style="display:flex;"><span>├── 📄 プロジェクト概要.docx
-</span></span><span style="display:flex;"><span>└── 📁 ACT/
-</span></span><span style="display:flex;"><span>    ├── 📁 2025-03-07-改善-製造工程/
-</span></span><span style="display:flex;"><span>    ├── 📁 2025-03-10-会議-関係部署との協議/
-</span></span><span style="display:flex;"><span>    ├── 📁 2025-03-12-調査-現場確認/
-</span></span><span style="display:flex;"><span>    └── 📁 2025-03-18-検証-改善効果の確認/
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;tab-size:4;-webkit-text-size-adjust:none"><code class="language-text" data-lang="text"><span style="display:flex"><span>📁 Project-A/
+</span></span><span style="display:flex"><span>├── 📄 プロジェクト概要.docx
+</span></span><span style="display:flex"><span>└── 📁 ACT/
+</span></span><span style="display:flex"><span>    ├── 📁 2025-03-07-改善-製造工程/
+</span></span><span style="display:flex"><span>    ├── 📁 2025-03-10-会議-関係部署との協議/
+</span></span><span style="display:flex"><span>    ├── 📁 2025-03-12-調査-現場確認/
+</span></span><span style="display:flex"><span>    └── 📁 2025-03-18-検証-改善効果の確認/
 </span></span></code></pre></div><blockquote>
 <p><strong>このセクションの要点：</strong> 活動はACTに時系列でまとめる。ACTには活動履歴の整理だけでなく、ルート直下を見通しよく保つ役割もある。</p>
 </blockquote>
@@ -448,19 +454,19 @@
 <p><strong>AI:</strong> ディレクトリの名前や役割は、プロジェクトの内容やチームの運用に合わせて決めるわけですね。</p>
 <p><strong>Maker:</strong> そう。ディレクトリの名前を先に決めて、そこに無理やり情報を押し込むのではなく、情報を扱いやすくするために必要な場所を用意する。分類はそのための手段だよ。</p>
 <p>例えば、あるプロジェクトでは、必要に応じてルート直下に次のようなディレクトリ群を置くかもしれない。ここでは各ディレクトリの内部構造までは示さない。</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-text" data-lang="text"><span style="display:flex;"><span>📁 Project-A/
-</span></span><span style="display:flex;"><span>├── 📄 プロジェクト概要.docx
-</span></span><span style="display:flex;"><span>├── 📁 ACT/
-</span></span><span style="display:flex;"><span>│   ├── 📁 2025-03-07-改善-製造工程/
-</span></span><span style="display:flex;"><span>│   ├── 📁 2025-03-10-会議-関係部署との協議/
-</span></span><span style="display:flex;"><span>│   └── 📁 2025-03-12-調査-現場確認/
-</span></span><span style="display:flex;"><span>├── 📁 DATA/
-</span></span><span style="display:flex;"><span>├── 📁 DOC/
-</span></span><span style="display:flex;"><span>├── 📁 IMG/
-</span></span><span style="display:flex;"><span>├── 📁 MAIL/
-</span></span><span style="display:flex;"><span>├── 📁 REF/
-</span></span><span style="display:flex;"><span>├── 📁 REPORT/
-</span></span><span style="display:flex;"><span>└── 📁 SRC/
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;tab-size:4;-webkit-text-size-adjust:none"><code class="language-text" data-lang="text"><span style="display:flex"><span>📁 Project-A/
+</span></span><span style="display:flex"><span>├── 📄 プロジェクト概要.docx
+</span></span><span style="display:flex"><span>├── 📁 ACT/
+</span></span><span style="display:flex"><span>│   ├── 📁 2025-03-07-改善-製造工程/
+</span></span><span style="display:flex"><span>│   ├── 📁 2025-03-10-会議-関係部署との協議/
+</span></span><span style="display:flex"><span>│   └── 📁 2025-03-12-調査-現場確認/
+</span></span><span style="display:flex"><span>├── 📁 DATA/
+</span></span><span style="display:flex"><span>├── 📁 DOC/
+</span></span><span style="display:flex"><span>├── 📁 IMG/
+</span></span><span style="display:flex"><span>├── 📁 MAIL/
+</span></span><span style="display:flex"><span>├── 📁 REF/
+</span></span><span style="display:flex"><span>├── 📁 REPORT/
+</span></span><span style="display:flex"><span>└── 📁 SRC/
 </span></span></code></pre></div><p><strong>AI:</strong> これがすべてのプロジェクトに必要というわけではないのですね。</p>
 <p><strong>Maker:</strong> そのとおり。これはあくまで一例。必要な情報がなければ、そのディレクトリも作らない。</p>
 <blockquote>
@@ -470,33 +476,33 @@
 <p><strong>AI:</strong> それなら、最初にすべてのディレクトリを用意しておけば、担当者も保管場所に迷わずに済むのではないでしょうか。</p>
 <p><strong>Maker:</strong> 例えば、次のような構造だね。</p>
 <p><strong>あまりよくない例</strong></p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-text" data-lang="text"><span style="display:flex;"><span>📁 Project-A/
-</span></span><span style="display:flex;"><span>├── 📄 プロジェクト概要.docx
-</span></span><span style="display:flex;"><span>├── 📁 ACT/
-</span></span><span style="display:flex;"><span>├── 📁 DOC/
-</span></span><span style="display:flex;"><span>├── 📁 DATA/
-</span></span><span style="display:flex;"><span>├── 📁 IMG/
-</span></span><span style="display:flex;"><span>├── 📁 MAIL/
-</span></span><span style="display:flex;"><span>├── 📁 REF/
-</span></span><span style="display:flex;"><span>├── 📁 REPORT/
-</span></span><span style="display:flex;"><span>└── 📁 SRC/
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;tab-size:4;-webkit-text-size-adjust:none"><code class="language-text" data-lang="text"><span style="display:flex"><span>📁 Project-A/
+</span></span><span style="display:flex"><span>├── 📄 プロジェクト概要.docx
+</span></span><span style="display:flex"><span>├── 📁 ACT/
+</span></span><span style="display:flex"><span>├── 📁 DOC/
+</span></span><span style="display:flex"><span>├── 📁 DATA/
+</span></span><span style="display:flex"><span>├── 📁 IMG/
+</span></span><span style="display:flex"><span>├── 📁 MAIL/
+</span></span><span style="display:flex"><span>├── 📁 REF/
+</span></span><span style="display:flex"><span>├── 📁 REPORT/
+</span></span><span style="display:flex"><span>└── 📁 SRC/
 </span></span></code></pre></div><p><strong>AI:</strong> 中身が何もないディレクトリが並んでいますね。</p>
 <p><strong>Maker:</strong> そう。初めて開いた人は、何か入っているのかと思って一つずつ開くかもしれない。空なのは、まだ資料が作られていないからなのか、別の場所に保管されているからなのか、アクセス権がないからなのか。余計なことを考えることになる。</p>
 <p><strong>AI:</strong> では、実際に保管する情報が発生したときに、初めてディレクトリを作成するのですね。</p>
 <p><strong>Maker:</strong> そう。ディレクトリが存在するということは、そこに何らかの情報があるということにしたい。空のディレクトリを先回りして作る必要はない。</p>
 <p><strong>AI:</strong> 例えば、最初はこうだったものが、</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-text" data-lang="text"><span style="display:flex;"><span>📁 Project-A/
-</span></span><span style="display:flex;"><span>└── 📄 プロジェクト概要.docx
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;tab-size:4;-webkit-text-size-adjust:none"><code class="language-text" data-lang="text"><span style="display:flex"><span>📁 Project-A/
+</span></span><span style="display:flex"><span>└── 📄 プロジェクト概要.docx
 </span></span></code></pre></div><p>活動が始まり、文書が作られるにつれて、必要な場所が増えていくわけですね。</p>
 <p><strong>Maker:</strong> そうだね。</p>
 <p><strong>改善例</strong></p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-text" data-lang="text"><span style="display:flex;"><span>📁 Project-A/
-</span></span><span style="display:flex;"><span>├── 📄 プロジェクト概要.docx
-</span></span><span style="display:flex;"><span>├── 📁 ACT/
-</span></span><span style="display:flex;"><span>│   ├── 📁 2025-03-07-改善-製造工程/
-</span></span><span style="display:flex;"><span>│   ├── 📁 2025-03-10-会議-関係部署との協議/
-</span></span><span style="display:flex;"><span>│   └── 📁 2025-03-12-調査-現場確認/
-</span></span><span style="display:flex;"><span>└── 📁 DOC/
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;tab-size:4;-webkit-text-size-adjust:none"><code class="language-text" data-lang="text"><span style="display:flex"><span>📁 Project-A/
+</span></span><span style="display:flex"><span>├── 📄 プロジェクト概要.docx
+</span></span><span style="display:flex"><span>├── 📁 ACT/
+</span></span><span style="display:flex"><span>│   ├── 📁 2025-03-07-改善-製造工程/
+</span></span><span style="display:flex"><span>│   ├── 📁 2025-03-10-会議-関係部署との協議/
+</span></span><span style="display:flex"><span>│   └── 📁 2025-03-12-調査-現場確認/
+</span></span><span style="display:flex"><span>└── 📁 DOC/
 </span></span></code></pre></div><p><strong>AI:</strong> 必要な情報が生まれたら、その置き場所を作る。情報がない場所は、構造にも現れないということですね。</p>
 <p><strong>Maker:</strong> そう。空のディレクトリをなくすことは、小さなルールだけれど、開いた人に余計な判断をさせないためには大切だと思う。</p>
 <blockquote>
@@ -510,13 +516,13 @@
 <p><strong>AI:</strong> その場合は、プロジェクトのルート直下にDATAディレクトリを作り、そこに保管する方法もあります。</p>
 <p><strong>Maker:</strong> そうだね。情報が生まれた場所と、その情報を再利用するために保管する場所は、必ずしも一致しなくてよいと思う。</p>
 <p><strong>AI:</strong> 例えば、次のような構造でしょうか。</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-text" data-lang="text"><span style="display:flex;"><span>📁 Project-A/
-</span></span><span style="display:flex;"><span>├── 📄 プロジェクト概要.docx
-</span></span><span style="display:flex;"><span>├── 📁 ACT/
-</span></span><span style="display:flex;"><span>│   ├── 📁 2025-03-07-改善-製造工程/
-</span></span><span style="display:flex;"><span>│   ├── 📁 2025-03-10-会議-関係部署との協議/
-</span></span><span style="display:flex;"><span>│   └── 📁 2025-03-12-調査-現場確認/
-</span></span><span style="display:flex;"><span>└── 📁 DATA/
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;tab-size:4;-webkit-text-size-adjust:none"><code class="language-text" data-lang="text"><span style="display:flex"><span>📁 Project-A/
+</span></span><span style="display:flex"><span>├── 📄 プロジェクト概要.docx
+</span></span><span style="display:flex"><span>├── 📁 ACT/
+</span></span><span style="display:flex"><span>│   ├── 📁 2025-03-07-改善-製造工程/
+</span></span><span style="display:flex"><span>│   ├── 📁 2025-03-10-会議-関係部署との協議/
+</span></span><span style="display:flex"><span>│   └── 📁 2025-03-12-調査-現場確認/
+</span></span><span style="display:flex"><span>└── 📁 DATA/
 </span></span></code></pre></div><p><strong>Maker:</strong> そう。活動の記録には、測定データを取得したという事実や、そのときの状況を残す。一方、プロジェクト全体で再利用するデータはDATAに置く。ここで大切なのは、取得したままのRAWデータを改変せずに保管し、集計や分析をしたデータとは区別することだ。具体的な保管場所や分け方は、チームの運用に合わせて決めればよい。</p>
 <p><strong>AI:</strong> ACTとDATAの両方に同じファイルを置くのではなく、ACTからDATAにあるファイルを参照するのですね。</p>
 <p><strong>Maker:</strong> そう。ここで気をつけたいのは、同じファイルを複数の場所にコピーして置かないことだ。</p>
@@ -525,13 +531,13 @@
 <p><strong>AI:</strong> では、ACTとDATAのどちらか一方にだけファイルを置き、もう一方からはショートカットやリンクで参照するのでしょうか。</p>
 <p><strong>Maker:</strong> そう。例えば、測定データをプロジェクト全体で再利用するなら、取得したままのオリジナルを保管し、分析や集計を行った結果は別のデータとして保存する。ACTには、RAWデータを取得した活動の記録と、そのオリジナルへの参照を残せばいい。どのように分けて置くかは、チームや利用環境に合わせて決めればよい。</p>
 <p><strong>改善例</strong></p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-text" data-lang="text"><span style="display:flex;"><span>📁 Project-A/
-</span></span><span style="display:flex;"><span>├── 📄 プロジェクト概要.docx
-</span></span><span style="display:flex;"><span>├── 📁 ACT/
-</span></span><span style="display:flex;"><span>│   ├── 📁 2025-03-07-改善-製造工程/
-</span></span><span style="display:flex;"><span>│   ├── 📁 2025-03-10-会議-関係部署との協議/
-</span></span><span style="display:flex;"><span>│   └── 📁 2025-03-12-調査-現場確認/
-</span></span><span style="display:flex;"><span>└── 📁 DATA/
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;tab-size:4;-webkit-text-size-adjust:none"><code class="language-text" data-lang="text"><span style="display:flex"><span>📁 Project-A/
+</span></span><span style="display:flex"><span>├── 📄 プロジェクト概要.docx
+</span></span><span style="display:flex"><span>├── 📁 ACT/
+</span></span><span style="display:flex"><span>│   ├── 📁 2025-03-07-改善-製造工程/
+</span></span><span style="display:flex"><span>│   ├── 📁 2025-03-10-会議-関係部署との協議/
+</span></span><span style="display:flex"><span>│   └── 📁 2025-03-12-調査-現場確認/
+</span></span><span style="display:flex"><span>└── 📁 DATA/
 </span></span></code></pre></div><p><strong>AI:</strong> これなら、活動の経緯をたどるときにも元の測定結果にアクセスできますし、加工・分析したデータも区別して確認できますね。</p>
 <p><strong>Maker:</strong> そういうこと。逆に、特定の活動の記録として保管することが主な目的なら、ACTの中にオリジナルを置けばいい。どこに置くかは、そのファイルの主な用途や管理のしやすさで決めればよい。</p>
 <p><strong>AI:</strong> どうしても複数の場所に同じファイルが必要な場合はどうしますか。</p>
@@ -552,13 +558,13 @@
 <p><strong>Maker:</strong> そうだね。ここからは、プロジェクトの中身というより、プロジェクトそのものの置き場所の話になる。</p>
 <p><strong>AI:</strong> 例えば、年度ごとにディレクトリを作成し、その中にプロジェクトを配置する方法があります。</p>
 <p><strong>Maker:</strong> 私はその方法を使っている。プロジェクトを開始した日付と名称を組み合わせて、<code>yyyy-mm-dd-案件名</code> という名前にする。例えば、こんな感じだ。</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-text" data-lang="text"><span style="display:flex;"><span>📁 Projects/
-</span></span><span style="display:flex;"><span>├── 📁 2025/
-</span></span><span style="display:flex;"><span>│   ├── 📁 2025-03-07-第3工場生産能力増強プロジェクト/
-</span></span><span style="display:flex;"><span>│   └── 📁 2025-11-12-基幹製造設備更新プロジェクト/
-</span></span><span style="display:flex;"><span>└── 📁 2026/
-</span></span><span style="display:flex;"><span>    ├── 📁 2026-04-15-品質保証体制強化プロジェクト/
-</span></span><span style="display:flex;"><span>    └── 📁 2026-12-20-新製品量産化推進プロジェクト/
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;tab-size:4;-webkit-text-size-adjust:none"><code class="language-text" data-lang="text"><span style="display:flex"><span>📁 Projects/
+</span></span><span style="display:flex"><span>├── 📁 2025/
+</span></span><span style="display:flex"><span>│   ├── 📁 2025-03-07-第3工場生産能力増強プロジェクト/
+</span></span><span style="display:flex"><span>│   └── 📁 2025-11-12-基幹製造設備更新プロジェクト/
+</span></span><span style="display:flex"><span>└── 📁 2026/
+</span></span><span style="display:flex"><span>    ├── 📁 2026-04-15-品質保証体制強化プロジェクト/
+</span></span><span style="display:flex"><span>    └── 📁 2026-12-20-新製品量産化推進プロジェクト/
 </span></span></code></pre></div><p><strong>AI:</strong> 年度ごとに分けておけば、プロジェクトを探すときにも分かりやすそうです。日付が先頭にあるので、名前順に並べても時間の順になりますね。</p>
 <p><strong>Maker:</strong> そう。ただし、年度別に分けることや日付を付けることが、すべての組織に適しているとは限らない。プロジェクトの数や管理方法に合わせればよいと思う。</p>
 <p><strong>AI:</strong> では、進行中のプロジェクトと完了したプロジェクトは、別のディレクトリに移動して管理しますか。</p>
@@ -569,16 +575,16 @@
 <p><strong>Maker:</strong> そう。ただし、これも利用するシステムによる。クラウドサービスによっては移動後もリンクが維持されることがあるから、必ず移動してはいけないという話ではない。私の場合は、最初に保管場所を決めて、できるだけ実体を動かさない運用にしている。</p>
 <p><strong>AI:</strong> では、進行中のプロジェクトへのアクセスはどう管理するのでしょうか。</p>
 <p><strong>Maker:</strong> 私は、自分が関与しているプロジェクトへのショートカットを、別のディレクトリに集めている。プロジェクトの実体は年度別の保管場所に置いたまま、普段使う入口だけを手元に集めるんだ。</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-text" data-lang="text"><span style="display:flex;"><span>📁 MyProjects/
-</span></span><span style="display:flex;"><span>├── 📁 Active/
-</span></span><span style="display:flex;"><span>│   ├── 🔗 第3工場生産能力増強プロジェクト.lnk
-</span></span><span style="display:flex;"><span>│   ├── 🔗 品質保証体制強化プロジェクト.lnk
-</span></span><span style="display:flex;"><span>│   └── 🔗 新製品量産化推進プロジェクト.lnk
-</span></span><span style="display:flex;"><span>└── 📁 LOG/
-</span></span><span style="display:flex;"><span>    ├── 📁 2025/
-</span></span><span style="display:flex;"><span>    │   └── 🔗 基幹製造設備更新プロジェクト.lnk
-</span></span><span style="display:flex;"><span>    └── 📁 2026/
-</span></span><span style="display:flex;"><span>        └── 🔗 終了した案件.lnk
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;tab-size:4;-webkit-text-size-adjust:none"><code class="language-text" data-lang="text"><span style="display:flex"><span>📁 MyProjects/
+</span></span><span style="display:flex"><span>├── 📁 Active/
+</span></span><span style="display:flex"><span>│   ├── 🔗 第3工場生産能力増強プロジェクト.lnk
+</span></span><span style="display:flex"><span>│   ├── 🔗 品質保証体制強化プロジェクト.lnk
+</span></span><span style="display:flex"><span>│   └── 🔗 新製品量産化推進プロジェクト.lnk
+</span></span><span style="display:flex"><span>└── 📁 LOG/
+</span></span><span style="display:flex"><span>    ├── 📁 2025/
+</span></span><span style="display:flex"><span>    │   └── 🔗 基幹製造設備更新プロジェクト.lnk
+</span></span><span style="display:flex"><span>    └── 📁 2026/
+</span></span><span style="display:flex"><span>        └── 🔗 終了した案件.lnk
 </span></span></code></pre></div><p><strong>AI:</strong> Activeには進行中のプロジェクトへのショートカットが並び、完了したらLOGに移すのですね。</p>
 <p><strong>Maker:</strong> そう。プロジェクトの実体を移動するのではなく、ショートカットを移動する。これなら、保管場所を変えずに、自分の作業環境だけを整理できる。</p>
 <p><strong>AI:</strong> このショートカットの管理は、個人単位で行うのでしょうか。それともチームで共有するのでしょうか。</p>
@@ -655,28 +661,28 @@
 <hr>
 <h2 id="ディレクトリ構造の一例">ディレクトリ構造の一例</h2>
 <p>ここまでの対話を踏まえ、プロジェクトのルート直下に置くディレクトリ群を例示する。これはすべての案件に適用する標準でも、各ディレクトリの内部構造を定めるものでもない。実際に必要なものだけを選び、詳細は案件やチームの運用に合わせて決める。</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-text" data-lang="text"><span style="display:flex;"><span>📁 Project-A/
-</span></span><span style="display:flex;"><span>├── 📄 プロジェクト概要.docx
-</span></span><span style="display:flex;"><span>├── 📁 ACT/
-</span></span><span style="display:flex;"><span>│   ├── 📁 2025-03-07-改善-製造工程/
-</span></span><span style="display:flex;"><span>│   ├── 📁 2025-03-10-会議-関係部署との協議/
-</span></span><span style="display:flex;"><span>│   └── 📁 2025-03-12-調査-現場確認/
-</span></span><span style="display:flex;"><span>├── 📁 DATA/
-</span></span><span style="display:flex;"><span>├── 📁 DOC/
-</span></span><span style="display:flex;"><span>├── 📁 IMG/
-</span></span><span style="display:flex;"><span>├── 📁 MAIL/
-</span></span><span style="display:flex;"><span>├── 📁 REF/
-</span></span><span style="display:flex;"><span>├── 📁 REPORT/
-</span></span><span style="display:flex;"><span>└── 📁 SRC/
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;tab-size:4;-webkit-text-size-adjust:none"><code class="language-text" data-lang="text"><span style="display:flex"><span>📁 Project-A/
+</span></span><span style="display:flex"><span>├── 📄 プロジェクト概要.docx
+</span></span><span style="display:flex"><span>├── 📁 ACT/
+</span></span><span style="display:flex"><span>│   ├── 📁 2025-03-07-改善-製造工程/
+</span></span><span style="display:flex"><span>│   ├── 📁 2025-03-10-会議-関係部署との協議/
+</span></span><span style="display:flex"><span>│   └── 📁 2025-03-12-調査-現場確認/
+</span></span><span style="display:flex"><span>├── 📁 DATA/
+</span></span><span style="display:flex"><span>├── 📁 DOC/
+</span></span><span style="display:flex"><span>├── 📁 IMG/
+</span></span><span style="display:flex"><span>├── 📁 MAIL/
+</span></span><span style="display:flex"><span>├── 📁 REF/
+</span></span><span style="display:flex"><span>├── 📁 REPORT/
+</span></span><span style="display:flex"><span>└── 📁 SRC/
 </span></span></code></pre></div><p>この例では、ルート直下に置くディレクトリ群と、ACT配下の時系列フォルダだけを示している。DATAを含む各ディレクトリの内部構造は、ここでは定めない。DATAでは、取得したままのRAWデータを改変せずに保管し、編集・加工・分析後のデータとは区別することが大切だが、具体的な分け方は案件やチームの運用に合わせればよい。</p>
 <p>日常のアクセス経路は、プロジェクトの実体とは別に管理できる。</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-text" data-lang="text"><span style="display:flex;"><span>📁 MyProjects/
-</span></span><span style="display:flex;"><span>├── 📁 Active/
-</span></span><span style="display:flex;"><span>│   ├── 🔗 Project-A.lnk
-</span></span><span style="display:flex;"><span>│   └── 🔗 Project-B.lnk
-</span></span><span style="display:flex;"><span>└── 📁 LOG/
-</span></span><span style="display:flex;"><span>    └── 📁 2025/
-</span></span><span style="display:flex;"><span>        └── 🔗 Project-C.lnk
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;tab-size:4;-webkit-text-size-adjust:none"><code class="language-text" data-lang="text"><span style="display:flex"><span>📁 MyProjects/
+</span></span><span style="display:flex"><span>├── 📁 Active/
+</span></span><span style="display:flex"><span>│   ├── 🔗 Project-A.lnk
+</span></span><span style="display:flex"><span>│   └── 🔗 Project-B.lnk
+</span></span><span style="display:flex"><span>└── 📁 LOG/
+</span></span><span style="display:flex"><span>    └── 📁 2025/
+</span></span><span style="display:flex"><span>        └── 🔗 Project-C.lnk
 </span></span></code></pre></div><p>プロジェクトの実体は所定の保管場所に置いたまま、ショートカットを移動してアクセス経路を整理する。</p>
 <h2 id="対話から得られた情報を蓄積するための考え方">対話から得られた、情報を蓄積するための考え方</h2>
 <p>今回の議論は、ディレクトリ構造の話から始まった。しかし、ここで考えたことは、特定のファイルシステムやクラウドサービスに限ったものではない。</p>
@@ -755,6 +761,12 @@
 		<a class="pager__link" href="../../../ja/solve-the-problem/launch-software_execute_git_bash_commands_on_windows/index.html" rel="prev">
 			<span class="pager__subtitle">«&thinsp;前の投稿</span>
 			<p class="pager__title">Launch-Software &#34;Windows上でLinuxコマンドを実行する&#34;</p>
+		</a>
+	</div>
+	<div class="pager__item pager__item--next">
+		<a class="pager__link" href="../../../ja/solve-the-problem/think_environment_a_square_display_for_reading_writing_and_thinking/index.html" rel="next">
+			<span class="pager__subtitle">次の投稿&thinsp;»</span>
+			<p class="pager__title">Think-Environment &#34;「読む・書く・考える」ための正方形ディスプレイ&#34;</p>
 		</a>
 	</div>
 </nav>

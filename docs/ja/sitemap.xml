@@ -3,7 +3,7 @@
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://btklab.github.io/ja/archives/2026-12/</loc>
-    <lastmod>2026-12-20T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-25T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="ja-jp"
@@ -16,7 +16,7 @@
                 />
   </url><url>
     <loc>https://btklab.github.io/ja/archives/</loc>
-    <lastmod>2026-12-20T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-25T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="ja-jp"
@@ -29,7 +29,7 @@
                 />
   </url><url>
     <loc>https://btklab.github.io/ja/</loc>
-    <lastmod>2026-12-22T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-25T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="ja-jp"
@@ -42,7 +42,7 @@
                 />
   </url><url>
     <loc>https://btklab.github.io/ja/categories/</loc>
-    <lastmod>2026-12-20T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-25T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="ja-jp"
@@ -55,7 +55,7 @@
                 />
   </url><url>
     <loc>https://btklab.github.io/ja/tags/noun/environment/</loc>
-    <lastmod>2026-12-20T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-25T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="ja-jp"
@@ -68,7 +68,7 @@
                 />
   </url><url>
     <loc>https://btklab.github.io/ja/categories/solve-the-problem/</loc>
-    <lastmod>2026-12-20T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-25T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="ja-jp"
@@ -81,7 +81,7 @@
                 />
   </url><url>
     <loc>https://btklab.github.io/ja/solve-the-problem/</loc>
-    <lastmod>2026-12-20T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-25T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="ja-jp"
@@ -94,7 +94,7 @@
                 />
   </url><url>
     <loc>https://btklab.github.io/ja/tags/</loc>
-    <lastmod>2026-12-20T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-25T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="ja-jp"
@@ -104,6 +104,32 @@
                 rel="alternate"
                 hreflang="en-us"
                 href="https://btklab.github.io/en/tags/"
+                />
+  </url><url>
+    <loc>https://btklab.github.io/ja/solve-the-problem/think_environment_a_square_display_for_reading_writing_and_thinking/</loc>
+    <lastmod>2026-12-25T00:00:00+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="ja-jp"
+                href="https://btklab.github.io/ja/solve-the-problem/think_environment_a_square_display_for_reading_writing_and_thinking/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en-us"
+                href="https://btklab.github.io/en/solve-the-problem/think_environment_a_square_display_for_reading_writing_and_thinking/"
+                />
+  </url><url>
+    <loc>https://btklab.github.io/ja/tags/verb/think/</loc>
+    <lastmod>2026-12-25T00:00:00+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="ja-jp"
+                href="https://btklab.github.io/ja/tags/verb/think/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en-us"
+                href="https://btklab.github.io/en/tags/verb/think/"
                 />
   </url><url>
     <loc>https://btklab.github.io/ja/solve-the-problem/think-environment_project_directory_structure/</loc>
@@ -117,19 +143,6 @@
                 rel="alternate"
                 hreflang="en-us"
                 href="https://btklab.github.io/en/solve-the-problem/think-environment_project_directory_structure/"
-                />
-  </url><url>
-    <loc>https://btklab.github.io/ja/tags/verb/think/</loc>
-    <lastmod>2026-12-20T00:00:00+00:00</lastmod>
-    <xhtml:link
-                rel="alternate"
-                hreflang="ja-jp"
-                href="https://btklab.github.io/ja/tags/verb/think/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="en-us"
-                href="https://btklab.github.io/en/tags/verb/think/"
                 />
   </url><url>
     <loc>https://btklab.github.io/ja/archives/2025-06/</loc>

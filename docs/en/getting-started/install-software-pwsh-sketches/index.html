@@ -251,20 +251,20 @@
 <li>Installation completed</li>
 </ol>
 <p>↓ Directory structure after installation (example)</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-cmd" data-lang="cmd"><span style="display:flex;"><span>home
-</span></span><span style="display:flex;"><span>└─cms
-</span></span><span style="display:flex;"><span>  ├─bin
-</span></span><span style="display:flex;"><span>  │  └─pwsh-sketches  &lt;-- Repository cloned from GitHub
-</span></span><span style="display:flex;"><span>  │
-</span></span><span style="display:flex;"><span>  └─drafts
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;tab-size:4;-webkit-text-size-adjust:none"><code class="language-cmd" data-lang="cmd"><span style="display:flex"><span>home
+</span></span><span style="display:flex"><span>└─cms
+</span></span><span style="display:flex"><span>  ├─bin
+</span></span><span style="display:flex"><span>  │  └─pwsh-sketches  &lt;-- Repository cloned from GitHub
+</span></span><span style="display:flex"><span>  │
+</span></span><span style="display:flex"><span>  └─drafts
 </span></span></code></pre></div><h2 id="install-minimum">Installation: Minimum</h2>
 <blockquote>
 <p><strong>Key point</strong>: With minimal installation, you can load only the functions you want (via <strong>dot-source</strong>).</p>
 </blockquote>
 <p>Move into the cloned repository and ensure that the files and folders are in place.
 First, Move into the cloned repository using the <code>cd</code> or <code>pushd</code> command:</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-powershell" data-lang="powershell"><span style="display:flex;"><span><span style="color:#75715e"># Move into the cloned repository</span>
-</span></span><span style="display:flex;"><span>pushd ~/cms/bin/pwsh-sketches
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;tab-size:4;-webkit-text-size-adjust:none"><code class="language-powershell" data-lang="powershell"><span style="display:flex"><span><span style="color:#75715e"># Move into the cloned repository</span>
+</span></span><span style="display:flex"><span>pushd ~/cms/bin/pwsh-sketches
 </span></span></code></pre></div><p>By the way, you can quickly and accurately enter the path using <strong>TAB completion</strong>.
 If there are multiple candidates, pressing <kbd>TAB</kbd>, <kbd>TAB</kbd>, &hellip; will display the candidates sequentially:</p>
 <ul>
@@ -273,28 +273,28 @@ If there are multiple candidates, pressing <kbd>TAB</kbd>, <kbd>TAB</kbd>, &hell
 <li>Enter <code>~/cms/bin/pw</code><kbd>&lt;TAB&gt;</kbd>, and the rest is completed</li>
 </ul>
 <p>Next, use the <code>ls</code> command to see if the repository files and folders have been cloned correctly:</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-powershell" data-lang="powershell"><span style="display:flex;"><span><span style="color:#75715e">## at ~/cms/bin/pwsh-sketches</span>
-</span></span><span style="display:flex;"><span>ls
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;tab-size:4;-webkit-text-size-adjust:none"><code class="language-powershell" data-lang="powershell"><span style="display:flex"><span><span style="color:#75715e">## at ~/cms/bin/pwsh-sketches</span>
+</span></span><span style="display:flex"><span>ls
 </span></span></code></pre></div><p>Output:</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-powershell" data-lang="powershell"><span style="display:flex;"><span>    Directory<span style="color:#960050;background-color:#1e0010">:</span> C:/Users/btklab/cms/bin/pwsh-sketches
-</span></span><span style="display:flex;"><span>
-</span></span><span style="display:flex;"><span>Mode         LastWriteTime  Length Name
-</span></span><span style="display:flex;"><span>----         -------------  ------ ----
-</span></span><span style="display:flex;"><span>d-r--  <span style="color:#ae81ff">2024</span>/<span style="color:#ae81ff">04</span>/<span style="color:#ae81ff">27</span>    <span style="color:#ae81ff">10</span><span style="color:#960050;background-color:#1e0010">:</span><span style="color:#ae81ff">00</span>         .github
-</span></span><span style="display:flex;"><span>d-r--  <span style="color:#ae81ff">2024</span>/<span style="color:#ae81ff">10</span>/<span style="color:#ae81ff">31</span>    <span style="color:#ae81ff">14</span><span style="color:#960050;background-color:#1e0010">:</span><span style="color:#ae81ff">43</span>         examples
-</span></span><span style="display:flex;"><span>d-r--  <span style="color:#ae81ff">2024</span>/<span style="color:#ae81ff">04</span>/<span style="color:#ae81ff">27</span>    <span style="color:#ae81ff">10</span><span style="color:#960050;background-color:#1e0010">:</span><span style="color:#ae81ff">00</span>         img
-</span></span><span style="display:flex;"><span>d-r--  <span style="color:#ae81ff">2025</span>/<span style="color:#ae81ff">03</span>/<span style="color:#ae81ff">02</span>    <span style="color:#ae81ff">22</span><span style="color:#960050;background-color:#1e0010">:</span><span style="color:#ae81ff">31</span>         src
-</span></span><span style="display:flex;"><span>d-r--  <span style="color:#ae81ff">2024</span>/<span style="color:#ae81ff">04</span>/<span style="color:#ae81ff">27</span>    <span style="color:#ae81ff">10</span><span style="color:#960050;background-color:#1e0010">:</span><span style="color:#ae81ff">00</span>         tests
-</span></span><span style="display:flex;"><span>-a---  <span style="color:#ae81ff">2023</span>/<span style="color:#ae81ff">10</span>/<span style="color:#ae81ff">18</span>     <span style="color:#ae81ff">6</span><span style="color:#960050;background-color:#1e0010">:</span><span style="color:#ae81ff">57</span>     <span style="color:#ae81ff">107</span> .gitignore
-</span></span><span style="display:flex;"><span>-a---  <span style="color:#ae81ff">2025</span>/<span style="color:#ae81ff">03</span>/<span style="color:#ae81ff">06</span>     <span style="color:#ae81ff">1</span><span style="color:#960050;background-color:#1e0010">:</span><span style="color:#ae81ff">01</span>    <span style="color:#ae81ff">7595</span> CHANGELOG.md
-</span></span><span style="display:flex;"><span>-a---  <span style="color:#ae81ff">2024</span>/<span style="color:#ae81ff">08</span>/<span style="color:#ae81ff">06</span>    <span style="color:#ae81ff">16</span><span style="color:#960050;background-color:#1e0010">:</span><span style="color:#ae81ff">54</span>     <span style="color:#ae81ff">106</span> examples.md
-</span></span><span style="display:flex;"><span>-a---  <span style="color:#ae81ff">2023</span>/<span style="color:#ae81ff">01</span>/<span style="color:#ae81ff">04</span>    <span style="color:#ae81ff">11</span><span style="color:#960050;background-color:#1e0010">:</span><span style="color:#ae81ff">50</span>    <span style="color:#ae81ff">1084</span> LICENSE
-</span></span><span style="display:flex;"><span>-a---  <span style="color:#ae81ff">2023</span>/<span style="color:#ae81ff">12</span>/<span style="color:#ae81ff">05</span>     <span style="color:#ae81ff">7</span><span style="color:#960050;background-color:#1e0010">:</span><span style="color:#ae81ff">39</span>    <span style="color:#ae81ff">2357</span> operator-extra.ps1
-</span></span><span style="display:flex;"><span>-a---  <span style="color:#ae81ff">2025</span>/<span style="color:#ae81ff">02</span>/<span style="color:#ae81ff">15</span>    <span style="color:#ae81ff">10</span><span style="color:#960050;background-color:#1e0010">:</span><span style="color:#ae81ff">33</span>     <span style="color:#ae81ff">378</span> operator-minimum.ps1
-</span></span><span style="display:flex;"><span>-a---  <span style="color:#ae81ff">2025</span>/<span style="color:#ae81ff">03</span>/<span style="color:#ae81ff">02</span>    <span style="color:#ae81ff">22</span><span style="color:#960050;background-color:#1e0010">:</span><span style="color:#ae81ff">49</span>    <span style="color:#ae81ff">7580</span> operator.ps1
-</span></span><span style="display:flex;"><span>-a---  <span style="color:#ae81ff">2025</span>/<span style="color:#ae81ff">03</span>/<span style="color:#ae81ff">02</span>    <span style="color:#ae81ff">22</span><span style="color:#960050;background-color:#1e0010">:</span><span style="color:#ae81ff">50</span>  <span style="color:#ae81ff">387678</span> README.md
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;tab-size:4;-webkit-text-size-adjust:none"><code class="language-powershell" data-lang="powershell"><span style="display:flex"><span>    Directory<span style="color:#960050;background-color:#1e0010">:</span> C:/Users/btklab/cms/bin/pwsh-sketches
+</span></span><span style="display:flex"><span>
+</span></span><span style="display:flex"><span>Mode         LastWriteTime  Length Name
+</span></span><span style="display:flex"><span>----         -------------  ------ ----
+</span></span><span style="display:flex"><span>d-r--  <span style="color:#ae81ff">2024</span>/<span style="color:#ae81ff">04</span>/<span style="color:#ae81ff">27</span>    <span style="color:#ae81ff">10</span><span style="color:#960050;background-color:#1e0010">:</span><span style="color:#ae81ff">00</span>         .github
+</span></span><span style="display:flex"><span>d-r--  <span style="color:#ae81ff">2024</span>/<span style="color:#ae81ff">10</span>/<span style="color:#ae81ff">31</span>    <span style="color:#ae81ff">14</span><span style="color:#960050;background-color:#1e0010">:</span><span style="color:#ae81ff">43</span>         examples
+</span></span><span style="display:flex"><span>d-r--  <span style="color:#ae81ff">2024</span>/<span style="color:#ae81ff">04</span>/<span style="color:#ae81ff">27</span>    <span style="color:#ae81ff">10</span><span style="color:#960050;background-color:#1e0010">:</span><span style="color:#ae81ff">00</span>         img
+</span></span><span style="display:flex"><span>d-r--  <span style="color:#ae81ff">2025</span>/<span style="color:#ae81ff">03</span>/<span style="color:#ae81ff">02</span>    <span style="color:#ae81ff">22</span><span style="color:#960050;background-color:#1e0010">:</span><span style="color:#ae81ff">31</span>         src
+</span></span><span style="display:flex"><span>d-r--  <span style="color:#ae81ff">2024</span>/<span style="color:#ae81ff">04</span>/<span style="color:#ae81ff">27</span>    <span style="color:#ae81ff">10</span><span style="color:#960050;background-color:#1e0010">:</span><span style="color:#ae81ff">00</span>         tests
+</span></span><span style="display:flex"><span>-a---  <span style="color:#ae81ff">2023</span>/<span style="color:#ae81ff">10</span>/<span style="color:#ae81ff">18</span>     <span style="color:#ae81ff">6</span><span style="color:#960050;background-color:#1e0010">:</span><span style="color:#ae81ff">57</span>     <span style="color:#ae81ff">107</span> .gitignore
+</span></span><span style="display:flex"><span>-a---  <span style="color:#ae81ff">2025</span>/<span style="color:#ae81ff">03</span>/<span style="color:#ae81ff">06</span>     <span style="color:#ae81ff">1</span><span style="color:#960050;background-color:#1e0010">:</span><span style="color:#ae81ff">01</span>    <span style="color:#ae81ff">7595</span> CHANGELOG.md
+</span></span><span style="display:flex"><span>-a---  <span style="color:#ae81ff">2024</span>/<span style="color:#ae81ff">08</span>/<span style="color:#ae81ff">06</span>    <span style="color:#ae81ff">16</span><span style="color:#960050;background-color:#1e0010">:</span><span style="color:#ae81ff">54</span>     <span style="color:#ae81ff">106</span> examples.md
+</span></span><span style="display:flex"><span>-a---  <span style="color:#ae81ff">2023</span>/<span style="color:#ae81ff">01</span>/<span style="color:#ae81ff">04</span>    <span style="color:#ae81ff">11</span><span style="color:#960050;background-color:#1e0010">:</span><span style="color:#ae81ff">50</span>    <span style="color:#ae81ff">1084</span> LICENSE
+</span></span><span style="display:flex"><span>-a---  <span style="color:#ae81ff">2023</span>/<span style="color:#ae81ff">12</span>/<span style="color:#ae81ff">05</span>     <span style="color:#ae81ff">7</span><span style="color:#960050;background-color:#1e0010">:</span><span style="color:#ae81ff">39</span>    <span style="color:#ae81ff">2357</span> operator-extra.ps1
+</span></span><span style="display:flex"><span>-a---  <span style="color:#ae81ff">2025</span>/<span style="color:#ae81ff">02</span>/<span style="color:#ae81ff">15</span>    <span style="color:#ae81ff">10</span><span style="color:#960050;background-color:#1e0010">:</span><span style="color:#ae81ff">33</span>     <span style="color:#ae81ff">378</span> operator-minimum.ps1
+</span></span><span style="display:flex"><span>-a---  <span style="color:#ae81ff">2025</span>/<span style="color:#ae81ff">03</span>/<span style="color:#ae81ff">02</span>    <span style="color:#ae81ff">22</span><span style="color:#960050;background-color:#1e0010">:</span><span style="color:#ae81ff">49</span>    <span style="color:#ae81ff">7580</span> operator.ps1
+</span></span><span style="display:flex"><span>-a---  <span style="color:#ae81ff">2025</span>/<span style="color:#ae81ff">03</span>/<span style="color:#ae81ff">02</span>    <span style="color:#ae81ff">22</span><span style="color:#960050;background-color:#1e0010">:</span><span style="color:#ae81ff">50</span>  <span style="color:#ae81ff">387678</span> README.md
 </span></span></code></pre></div><p>Return to the original directory</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-powershell" data-lang="powershell"><span style="display:flex;"><span>popd
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;tab-size:4;-webkit-text-size-adjust:none"><code class="language-powershell" data-lang="powershell"><span style="display:flex"><span>popd
 </span></span></code></pre></div><p>Let&rsquo;s try executing a command as a test.
 Before that, some points to note:</p>
 <ul>
@@ -323,22 +323,22 @@ Before that, some points to note:</p>
 <li>I use PowerShell as a <strong>glue language</strong> with other programming languages, so I explicitly specify and unify the character encoding used in all languages.</li>
 <li>However, if you are using Windows PowerShell (PowerShell 5), this operation is necessary.</li>
 </ul>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-powershell" data-lang="powershell"><span style="display:flex;"><span><span style="color:#75715e"># Move to the repository</span>
-</span></span><span style="display:flex;"><span>pushd ~/cms/bin/pwsh-sketches
-</span></span><span style="display:flex;"><span>
-</span></span><span style="display:flex;"><span><span style="color:#75715e"># Dot-source the script to change the character encoding to UTF-8</span>
-</span></span><span style="display:flex;"><span>. ./operator-minimum.ps1
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;tab-size:4;-webkit-text-size-adjust:none"><code class="language-powershell" data-lang="powershell"><span style="display:flex"><span><span style="color:#75715e"># Move to the repository</span>
+</span></span><span style="display:flex"><span>pushd ~/cms/bin/pwsh-sketches
+</span></span><span style="display:flex"><span>
+</span></span><span style="display:flex"><span><span style="color:#75715e"># Dot-source the script to change the character encoding to UTF-8</span>
+</span></span><span style="display:flex"><span>. ./operator-minimum.ps1
 </span></span></code></pre></div><p>Here is the content of <code>operator-minimum.ps1</code>:</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-powershell" data-lang="powershell"><span style="display:flex;"><span><span style="color:#75715e"># for windows only</span>
-</span></span><span style="display:flex;"><span><span style="color:#66d9ef">if</span> ($IsWindows){
-</span></span><span style="display:flex;"><span>    <span style="color:#75715e">## set encode to utf8</span>
-</span></span><span style="display:flex;"><span>    chcp <span style="color:#ae81ff">65001</span>
-</span></span><span style="display:flex;"><span>    <span style="color:#75715e">#$OutputEncoding = [System.Text.Encoding]::UTF8</span>
-</span></span><span style="display:flex;"><span>    [<span style="color:#66d9ef">System.Console</span>]::OutputEncoding = [<span style="color:#66d9ef">System.Text.Encoding</span>]::GetEncoding(<span style="color:#e6db74">&#34;utf-8&#34;</span>)
-</span></span><span style="display:flex;"><span>    [<span style="color:#66d9ef">System.Console</span>]::InputEncoding  = [<span style="color:#66d9ef">System.Text.Encoding</span>]::GetEncoding(<span style="color:#e6db74">&#34;utf-8&#34;</span>)
-</span></span><span style="display:flex;"><span>    <span style="color:#75715e"># compartible with multi byte code</span>
-</span></span><span style="display:flex;"><span>    $env:LESSCHARSET = <span style="color:#e6db74">&#34;utf-8&#34;</span>
-</span></span><span style="display:flex;"><span>}
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;tab-size:4;-webkit-text-size-adjust:none"><code class="language-powershell" data-lang="powershell"><span style="display:flex"><span><span style="color:#75715e"># for windows only</span>
+</span></span><span style="display:flex"><span><span style="color:#66d9ef">if</span> ($IsWindows){
+</span></span><span style="display:flex"><span>    <span style="color:#75715e">## set encode to utf8</span>
+</span></span><span style="display:flex"><span>    chcp <span style="color:#ae81ff">65001</span>
+</span></span><span style="display:flex"><span>    <span style="color:#75715e">#$OutputEncoding = [System.Text.Encoding]::UTF8</span>
+</span></span><span style="display:flex"><span>    [<span style="color:#66d9ef">System.Console</span>]::OutputEncoding = [<span style="color:#66d9ef">System.Text.Encoding</span>]::GetEncoding(<span style="color:#e6db74">&#34;utf-8&#34;</span>)
+</span></span><span style="display:flex"><span>    [<span style="color:#66d9ef">System.Console</span>]::InputEncoding  = [<span style="color:#66d9ef">System.Text.Encoding</span>]::GetEncoding(<span style="color:#e6db74">&#34;utf-8&#34;</span>)
+</span></span><span style="display:flex"><span>    <span style="color:#75715e"># compartible with multi byte code</span>
+</span></span><span style="display:flex"><span>    $env:LESSCHARSET = <span style="color:#e6db74">&#34;utf-8&#34;</span>
+</span></span><span style="display:flex"><span>}
 </span></span></code></pre></div><p>Next, load the function file to be used with <strong>dot-source</strong>:</p>
 <ul>
 <li>&ldquo;<strong>Load with dot-source</strong>&rdquo; refers to the method of specifying the file name after a dot (<code>.</code>) and a space.</li>
@@ -350,128 +350,128 @@ Before that, some points to note:</p>
 </ul>
 <p>Let&rsquo;s try it. Here is an example of Dot-Source the <a href="https://github.com/btklab/pwsh-sketches/blob/main/src/grep_function.ps1" target="_blank">grep</a>
  command:</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-powershell" data-lang="powershell"><span style="display:flex;"><span><span style="color:#75715e">## Case.1 Dot-Source from the root repository of pwsh-sketches</span>
-</span></span><span style="display:flex;"><span><span style="color:#75715e">## Note the dot &#34;.&#34; and space before the filename!</span>
-</span></span><span style="display:flex;"><span>
-</span></span><span style="display:flex;"><span><span style="color:#75715e">## at ~/cms/bin/pwsh-sketches</span>
-</span></span><span style="display:flex;"><span>. ./src/grep_function.ps1
-</span></span></code></pre></div><div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-powershell" data-lang="powershell"><span style="display:flex;"><span><span style="color:#75715e">## Case.2 Dot-Source from any other location</span>
-</span></span><span style="display:flex;"><span><span style="color:#75715e">## Note the dot &#34;.&#34; and space before the filename!</span>
-</span></span><span style="display:flex;"><span>
-</span></span><span style="display:flex;"><span><span style="color:#75715e">## at ~</span>
-</span></span><span style="display:flex;"><span>. ~/cms/bin/pwsh-sketches/src/grep_function.ps1
-</span></span></code></pre></div><div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-powershell" data-lang="powershell"><span style="display:flex;"><span><span style="color:#75715e">## Case.3 Dot-Source from the Working Directory &#34;drafts&#34;</span>
-</span></span><span style="display:flex;"><span><span style="color:#75715e">## Specify with a Relative Path</span>
-</span></span><span style="display:flex;"><span>
-</span></span><span style="display:flex;"><span><span style="color:#75715e">## at ~/cms/drafts</span>
-</span></span><span style="display:flex;"><span>. ../bin/pwsh-sketches/src/grep_function.ps1
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;tab-size:4;-webkit-text-size-adjust:none"><code class="language-powershell" data-lang="powershell"><span style="display:flex"><span><span style="color:#75715e">## Case.1 Dot-Source from the root repository of pwsh-sketches</span>
+</span></span><span style="display:flex"><span><span style="color:#75715e">## Note the dot &#34;.&#34; and space before the filename!</span>
+</span></span><span style="display:flex"><span>
+</span></span><span style="display:flex"><span><span style="color:#75715e">## at ~/cms/bin/pwsh-sketches</span>
+</span></span><span style="display:flex"><span>. ./src/grep_function.ps1
+</span></span></code></pre></div><div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;tab-size:4;-webkit-text-size-adjust:none"><code class="language-powershell" data-lang="powershell"><span style="display:flex"><span><span style="color:#75715e">## Case.2 Dot-Source from any other location</span>
+</span></span><span style="display:flex"><span><span style="color:#75715e">## Note the dot &#34;.&#34; and space before the filename!</span>
+</span></span><span style="display:flex"><span>
+</span></span><span style="display:flex"><span><span style="color:#75715e">## at ~</span>
+</span></span><span style="display:flex"><span>. ~/cms/bin/pwsh-sketches/src/grep_function.ps1
+</span></span></code></pre></div><div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;tab-size:4;-webkit-text-size-adjust:none"><code class="language-powershell" data-lang="powershell"><span style="display:flex"><span><span style="color:#75715e">## Case.3 Dot-Source from the Working Directory &#34;drafts&#34;</span>
+</span></span><span style="display:flex"><span><span style="color:#75715e">## Specify with a Relative Path</span>
+</span></span><span style="display:flex"><span>
+</span></span><span style="display:flex"><span><span style="color:#75715e">## at ~/cms/drafts</span>
+</span></span><span style="display:flex"><span>. ../bin/pwsh-sketches/src/grep_function.ps1
 </span></span></code></pre></div><p><strong>Note</strong>: The relative positions of the working directories <code>drafts</code> and <code>pwsh-sketches</code> assumed in &ldquo;Case.3&rdquo; are shown below. As an aside, <code>../</code> in a relative path means &ldquo;the directory one level above the current location&rdquo; (the parent directory). And <code>../../</code> means &ldquo;the directory two levels above the current location.&rdquo;</p>
 <ul>
 <li>from <a href="../think-environment-directory-structure/index.html">Create: Working Directory</a>
 </li>
 </ul>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-cmd" data-lang="cmd"><span style="display:flex;"><span>home
-</span></span><span style="display:flex;"><span>└─cms
-</span></span><span style="display:flex;"><span>  ├─bin
-</span></span><span style="display:flex;"><span>  │  └─pwsh-sketches &lt;-- Repository cloned from GitHub
-</span></span><span style="display:flex;"><span>  │     └─src
-</span></span><span style="display:flex;"><span>  │        └─grep_function.ps1
-</span></span><span style="display:flex;"><span>  │
-</span></span><span style="display:flex;"><span>  └─drafts &lt;-- Working directory
-</span></span><span style="display:flex;"><span>     └─here_you_are
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;tab-size:4;-webkit-text-size-adjust:none"><code class="language-cmd" data-lang="cmd"><span style="display:flex"><span>home
+</span></span><span style="display:flex"><span>└─cms
+</span></span><span style="display:flex"><span>  ├─bin
+</span></span><span style="display:flex"><span>  │  └─pwsh-sketches &lt;-- Repository cloned from GitHub
+</span></span><span style="display:flex"><span>  │     └─src
+</span></span><span style="display:flex"><span>  │        └─grep_function.ps1
+</span></span><span style="display:flex"><span>  │
+</span></span><span style="display:flex"><span>  └─drafts &lt;-- Working directory
+</span></span><span style="display:flex"><span>     └─here_you_are
 </span></span></code></pre></div><p>The <code>grep</code> command is a filter command that returns only lines that match a specified pattern ([regular expression][]) for each line of input text (text object) that comes through the pipeline. Simply put, <code>grep</code> is a “pattern-match searcher for the input text.”</p>
 <p>Let&rsquo;s use the <code>grep</code> command. First, create the input for the <code>grep</code> command. Enumerate numbers from <code>22</code> to <code>26</code> (reference: <a href="https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_operators#range-operator-" target="_blank">Microsoft.Learn &ndash; Range Operator <code>..</code> from <code>about_Operators</code></a>
 ):</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-powershell" data-lang="powershell"><span style="display:flex;"><span><span style="color:#ae81ff">22</span>.<span style="color:#ae81ff">.26</span>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;tab-size:4;-webkit-text-size-adjust:none"><code class="language-powershell" data-lang="powershell"><span style="display:flex"><span><span style="color:#ae81ff">22</span>.<span style="color:#ae81ff">.26</span>
 </span></span></code></pre></div><p>Output:</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-powershell" data-lang="powershell"><span style="display:flex;"><span><span style="color:#ae81ff">22</span>
-</span></span><span style="display:flex;"><span><span style="color:#ae81ff">23</span>
-</span></span><span style="display:flex;"><span><span style="color:#ae81ff">24</span>
-</span></span><span style="display:flex;"><span><span style="color:#ae81ff">25</span>
-</span></span><span style="display:flex;"><span><span style="color:#ae81ff">26</span>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;tab-size:4;-webkit-text-size-adjust:none"><code class="language-powershell" data-lang="powershell"><span style="display:flex"><span><span style="color:#ae81ff">22</span>
+</span></span><span style="display:flex"><span><span style="color:#ae81ff">23</span>
+</span></span><span style="display:flex"><span><span style="color:#ae81ff">24</span>
+</span></span><span style="display:flex"><span><span style="color:#ae81ff">25</span>
+</span></span><span style="display:flex"><span><span style="color:#ae81ff">26</span>
 </span></span></code></pre></div><p>Pass this output to the <code>grep</code> command using the pipeline (<code>|</code>):</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-powershell" data-lang="powershell"><span style="display:flex;"><span><span style="color:#ae81ff">22</span>.<span style="color:#ae81ff">.26</span> | grep <span style="color:#e6db74">&#39;3&#39;</span>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;tab-size:4;-webkit-text-size-adjust:none"><code class="language-powershell" data-lang="powershell"><span style="display:flex"><span><span style="color:#ae81ff">22</span>.<span style="color:#ae81ff">.26</span> | grep <span style="color:#e6db74">&#39;3&#39;</span>
 </span></span></code></pre></div><p>Output. Line numbers and single spaces are added to the beginning of each line:</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-powershell" data-lang="powershell"><span style="display:flex;"><span><span style="color:#ae81ff">23</span>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;tab-size:4;-webkit-text-size-adjust:none"><code class="language-powershell" data-lang="powershell"><span style="display:flex"><span><span style="color:#ae81ff">23</span>
 </span></span></code></pre></div><blockquote>
 <p><strong>Key point</strong>: The <code>grep</code> function in <code>pwsh-sketches</code> is a wrapper command for the PowerShell cmdlet &ldquo;<a href="https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.utility/select-string" target="_blank">Select-String</a>
 &rdquo;. The behavior of its options is based on the Linux &ldquo;<a href="https://www.gnu.org/software/grep/" target="_blank">grep</a>
 &rdquo; command.</p>
 </blockquote>
 <p>You can get help for the <code>grep</code> command as follows:</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-powershell" data-lang="powershell"><span style="display:flex;"><span>Get-Help grep
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;tab-size:4;-webkit-text-size-adjust:none"><code class="language-powershell" data-lang="powershell"><span style="display:flex"><span>Get-Help grep
 </span></span></code></pre></div><p>You can also use the alias <code>man</code> for the <a href="https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/get-help" target="_blank">Get-Help</a>
  command:</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-powershell" data-lang="powershell"><span style="display:flex;"><span>man grep
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;tab-size:4;-webkit-text-size-adjust:none"><code class="language-powershell" data-lang="powershell"><span style="display:flex"><span>man grep
 </span></span></code></pre></div><h2 id="install-bulk">Installation: Bulk</h2>
 <blockquote>
 <p><strong>Key point</strong>: Bulk installation loads all functions <strong>at once</strong>, eliminating the need to be aware of individual function names, but it takes longer to load than minimal installation.</p>
 </blockquote>
 <p>Function files in <code>pwsh-sketches</code> can be loaded all at once. The following is an example of loading <code>pwsh-sketches</code> function files all at once using <code>operator.ps1</code> in the repository root. Again, the loaded functions are initialized by closing the current session (i.e. closing a window, executing an <code>exit</code> command, starting a new session, etc.).</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-powershell" data-lang="powershell"><span style="display:flex;"><span><span style="color:#75715e">## Case.1 Running from the Root Directory of pwsh-sketches</span>
-</span></span><span style="display:flex;"><span><span style="color:#75715e">## Note: There is a dot (.) and a space before the file name!</span>
-</span></span><span style="display:flex;"><span>
-</span></span><span style="display:flex;"><span><span style="color:#75715e">## at ~/cms/bin/pwsh-sketches</span>
-</span></span><span style="display:flex;"><span>. ./operator.ps1
-</span></span></code></pre></div><div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-powershell" data-lang="powershell"><span style="display:flex;"><span><span style="color:#75715e">## Case.2 Running from Another Directory</span>
-</span></span><span style="display:flex;"><span><span style="color:#75715e">## Note: There is a dot (.) and a space before the file name!</span>
-</span></span><span style="display:flex;"><span>
-</span></span><span style="display:flex;"><span><span style="color:#75715e">## at ~</span>
-</span></span><span style="display:flex;"><span>. ~/cms/bin/pwsh-sketches/operator.ps1
-</span></span></code></pre></div><div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-powershell" data-lang="powershell"><span style="display:flex;"><span><span style="color:#75715e">## Case.3 Running from the Working Directory &#34;drafts&#34;</span>
-</span></span><span style="display:flex;"><span><span style="color:#75715e">## Specify with a Relative Path</span>
-</span></span><span style="display:flex;"><span>
-</span></span><span style="display:flex;"><span><span style="color:#75715e">## at ~/cms/drafts</span>
-</span></span><span style="display:flex;"><span>. ../bin/pwsh-sketches/operator.ps1
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;tab-size:4;-webkit-text-size-adjust:none"><code class="language-powershell" data-lang="powershell"><span style="display:flex"><span><span style="color:#75715e">## Case.1 Running from the Root Directory of pwsh-sketches</span>
+</span></span><span style="display:flex"><span><span style="color:#75715e">## Note: There is a dot (.) and a space before the file name!</span>
+</span></span><span style="display:flex"><span>
+</span></span><span style="display:flex"><span><span style="color:#75715e">## at ~/cms/bin/pwsh-sketches</span>
+</span></span><span style="display:flex"><span>. ./operator.ps1
+</span></span></code></pre></div><div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;tab-size:4;-webkit-text-size-adjust:none"><code class="language-powershell" data-lang="powershell"><span style="display:flex"><span><span style="color:#75715e">## Case.2 Running from Another Directory</span>
+</span></span><span style="display:flex"><span><span style="color:#75715e">## Note: There is a dot (.) and a space before the file name!</span>
+</span></span><span style="display:flex"><span>
+</span></span><span style="display:flex"><span><span style="color:#75715e">## at ~</span>
+</span></span><span style="display:flex"><span>. ~/cms/bin/pwsh-sketches/operator.ps1
+</span></span></code></pre></div><div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;tab-size:4;-webkit-text-size-adjust:none"><code class="language-powershell" data-lang="powershell"><span style="display:flex"><span><span style="color:#75715e">## Case.3 Running from the Working Directory &#34;drafts&#34;</span>
+</span></span><span style="display:flex"><span><span style="color:#75715e">## Specify with a Relative Path</span>
+</span></span><span style="display:flex"><span>
+</span></span><span style="display:flex"><span><span style="color:#75715e">## at ~/cms/drafts</span>
+</span></span><span style="display:flex"><span>. ../bin/pwsh-sketches/operator.ps1
 </span></span></code></pre></div><p><strong>Note</strong>: As written before, the location relationship between the working directory <code>drafts</code> and <code>pwsh-sketches</code> assumed in &ldquo;Case.3&rdquo; is shown below. Also, as written before, <code>../</code> in a relative path means &ldquo;the directory one level up from the current location&rdquo; (parent directory), and <code>../../</code> means &ldquo;the directory two levels up from the current location&rdquo;.</p>
 <ul>
 <li>from <a href="../think-environment-directory-structure/index.html">Create: Working Directory</a>
 </li>
 </ul>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-cmd" data-lang="cmd"><span style="display:flex;"><span>home
-</span></span><span style="display:flex;"><span>└─cms
-</span></span><span style="display:flex;"><span>  ├─bin
-</span></span><span style="display:flex;"><span>  │  └─pwsh-sketches  &lt;-- Repository cloned from GitHub
-</span></span><span style="display:flex;"><span>  │     └─operator.ps1
-</span></span><span style="display:flex;"><span>  │
-</span></span><span style="display:flex;"><span>  └─drafts &lt;-- Working directory
-</span></span><span style="display:flex;"><span>     └─here_you_are
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;tab-size:4;-webkit-text-size-adjust:none"><code class="language-cmd" data-lang="cmd"><span style="display:flex"><span>home
+</span></span><span style="display:flex"><span>└─cms
+</span></span><span style="display:flex"><span>  ├─bin
+</span></span><span style="display:flex"><span>  │  └─pwsh-sketches  &lt;-- Repository cloned from GitHub
+</span></span><span style="display:flex"><span>  │     └─operator.ps1
+</span></span><span style="display:flex"><span>  │
+</span></span><span style="display:flex"><span>  └─drafts &lt;-- Working directory
+</span></span><span style="display:flex"><span>     └─here_you_are
 </span></span></code></pre></div><p><strong>Note</strong>: Some functions in <code>pwsh-sketches</code> have aliases. When you load <code>operator.ps1</code>, the aliases are also loaded simultaneously. If an alias with the same name already exists, an error message will be displayed during the loading of <code>operator.ps1</code>. In that case, you need to either rename the alias in the <code>pwsh-sketches</code> function file or delete the existing alias.</p>
 <p>Verify the installation of <code>pwsh-sketches</code>. Try running the command <code>man2</code>, which lists the functions loaded by <code>pwsh-sketches</code>:</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-powershell" data-lang="powershell"><span style="display:flex;"><span>man2
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;tab-size:4;-webkit-text-size-adjust:none"><code class="language-powershell" data-lang="powershell"><span style="display:flex"><span>man2
 </span></span></code></pre></div><p>Output:</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-powershell" data-lang="powershell"><span style="display:flex;"><span>Add-ForEach              Get-Last              Unique-Object  getfirst    pwsync
-</span></span><span style="display:flex;"><span>Add-ID                   Get-OGP               Unzip-Archive  getlast     retu
-</span></span><span style="display:flex;"><span>Add-LineBreakEndOfFile   Get-Ticket            addb           grep        rev2
-</span></span><span style="display:flex;"><span>Add-LineBreak            GetValueFrom-Key      addl           gyo         rev
-</span></span><span style="display:flex;"><span>Add-Quartile             Grep-Block            addr           han         say
-</span></span><span style="display:flex;"><span>Add-Stats                GroupBy-Object        addt           head        sed-i
-</span></span><span style="display:flex;"><span>Apply-Function           Inkscape-Converter    cat2           image2md    sed
-</span></span><span style="display:flex;"><span>Auto-Clip                Invoke-Link           catcsv         jl          self
-</span></span><span style="display:flex;"><span>Cast-Date                Join-Line2            chead          json2txt    seq2pu
-</span></span><span style="display:flex;"><span>Cast-Decimal             Join2-Object          clip2file      juni        sleepy
-</span></span><span style="display:flex;"><span>Cast-Double              Measure-Quartile      clip2hyperlink keta        sm2
-</span></span><span style="display:flex;"><span>Cast-Integer             Measure-Stats         clip2img       kinsoku     summary
-</span></span><span style="display:flex;"><span>ClipImageFrom-File       Measure-Summary       clip2normalize lcalc2      table2md
-</span></span><span style="display:flex;"><span>ConvImage                Override-Yaml         clip2push      lcalc       tac
-</span></span><span style="display:flex;"><span>Decode-Uri               Plot-BarChart         clip2shortcut  linkcheck   tail-f
-</span></span><span style="display:flex;"><span>Decrease-Indent          PullOut-String        conv           linkextract tail
-</span></span><span style="display:flex;"><span>Delete-Field             Rename-Normalize      count          list2table  tarr
-</span></span><span style="display:flex;"><span>Detect-XrsAnomaly        Replace-ForEach       csv2sqlite     logi2dot    tateyoko
-</span></span><span style="display:flex;"><span>Drop-NA                  Replace-NA            csv2txt        logi2pu     teatimer
-</span></span><span style="display:flex;"><span>Edit-Function            Select-Field          ctail2         man2        tenki
-</span></span><span style="display:flex;"><span>Edit-Property            Set-DotEnv            ctail          map2        tex2pdf
-</span></span><span style="display:flex;"><span>Encode-Uri               Set-Lang              decil          math2tex    toml2psobject
-</span></span><span style="display:flex;"><span>Execute-Lang             Set-NowTime2Clipboard delf           mdfocus     uniq
-</span></span><span style="display:flex;"><span>Execute-RMarkdown        Shorten-PropertyName  dot2gviz       mdgrep      vbStrConv
-</span></span><span style="display:flex;"><span>Execute-TinyTex          Shutdown-ComputerAFM  filehame       mind2dot    watercss
-</span></span><span style="display:flex;"><span>ForEach-Block            Sleep-ComputerAFM     fillretu       mind2pu     wrap
-</span></span><span style="display:flex;"><span>ForEach-Step             Sleep-Computer        flat           movw        yarr
-</span></span><span style="display:flex;"><span>Get-AppShortcut          Sort-Block            flow2pu        pawk        ycalc
-</span></span><span style="display:flex;"><span>Get-ClipboardAlternative Tee-Clip              fpath          percentile  ysort
-</span></span><span style="display:flex;"><span>Get-DateAlternative      Test-isAsciiLine      fval           pu2java     zen
-</span></span><span style="display:flex;"><span>Get-First                Transpose-Property    fwatch         push2loc
-</span></span><span style="display:flex;"><span>Get-Histogram            Trim-EmptyLine        gantt2pu       pwmake
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;tab-size:4;-webkit-text-size-adjust:none"><code class="language-powershell" data-lang="powershell"><span style="display:flex"><span>Add-ForEach              Get-Last              Unique-Object  getfirst    pwsync
+</span></span><span style="display:flex"><span>Add-ID                   Get-OGP               Unzip-Archive  getlast     retu
+</span></span><span style="display:flex"><span>Add-LineBreakEndOfFile   Get-Ticket            addb           grep        rev2
+</span></span><span style="display:flex"><span>Add-LineBreak            GetValueFrom-Key      addl           gyo         rev
+</span></span><span style="display:flex"><span>Add-Quartile             Grep-Block            addr           han         say
+</span></span><span style="display:flex"><span>Add-Stats                GroupBy-Object        addt           head        sed-i
+</span></span><span style="display:flex"><span>Apply-Function           Inkscape-Converter    cat2           image2md    sed
+</span></span><span style="display:flex"><span>Auto-Clip                Invoke-Link           catcsv         jl          self
+</span></span><span style="display:flex"><span>Cast-Date                Join-Line2            chead          json2txt    seq2pu
+</span></span><span style="display:flex"><span>Cast-Decimal             Join2-Object          clip2file      juni        sleepy
+</span></span><span style="display:flex"><span>Cast-Double              Measure-Quartile      clip2hyperlink keta        sm2
+</span></span><span style="display:flex"><span>Cast-Integer             Measure-Stats         clip2img       kinsoku     summary
+</span></span><span style="display:flex"><span>ClipImageFrom-File       Measure-Summary       clip2normalize lcalc2      table2md
+</span></span><span style="display:flex"><span>ConvImage                Override-Yaml         clip2push      lcalc       tac
+</span></span><span style="display:flex"><span>Decode-Uri               Plot-BarChart         clip2shortcut  linkcheck   tail-f
+</span></span><span style="display:flex"><span>Decrease-Indent          PullOut-String        conv           linkextract tail
+</span></span><span style="display:flex"><span>Delete-Field             Rename-Normalize      count          list2table  tarr
+</span></span><span style="display:flex"><span>Detect-XrsAnomaly        Replace-ForEach       csv2sqlite     logi2dot    tateyoko
+</span></span><span style="display:flex"><span>Drop-NA                  Replace-NA            csv2txt        logi2pu     teatimer
+</span></span><span style="display:flex"><span>Edit-Function            Select-Field          ctail2         man2        tenki
+</span></span><span style="display:flex"><span>Edit-Property            Set-DotEnv            ctail          map2        tex2pdf
+</span></span><span style="display:flex"><span>Encode-Uri               Set-Lang              decil          math2tex    toml2psobject
+</span></span><span style="display:flex"><span>Execute-Lang             Set-NowTime2Clipboard delf           mdfocus     uniq
+</span></span><span style="display:flex"><span>Execute-RMarkdown        Shorten-PropertyName  dot2gviz       mdgrep      vbStrConv
+</span></span><span style="display:flex"><span>Execute-TinyTex          Shutdown-ComputerAFM  filehame       mind2dot    watercss
+</span></span><span style="display:flex"><span>ForEach-Block            Sleep-ComputerAFM     fillretu       mind2pu     wrap
+</span></span><span style="display:flex"><span>ForEach-Step             Sleep-Computer        flat           movw        yarr
+</span></span><span style="display:flex"><span>Get-AppShortcut          Sort-Block            flow2pu        pawk        ycalc
+</span></span><span style="display:flex"><span>Get-ClipboardAlternative Tee-Clip              fpath          percentile  ysort
+</span></span><span style="display:flex"><span>Get-DateAlternative      Test-isAsciiLine      fval           pu2java     zen
+</span></span><span style="display:flex"><span>Get-First                Transpose-Property    fwatch         push2loc
+</span></span><span style="display:flex"><span>Get-Histogram            Trim-EmptyLine        gantt2pu       pwmake
 </span></span></code></pre></div><h2 id="terms">Terms</h2>
 <dl>
 <dt><a href="https://github.com/btklab/pwsh-sketches" target="_blank">pwsh-sketches</a>
