@@ -183,17 +183,17 @@
 </ul>
 <h2 id="structure-of-the-working-directory">Structure of the Working Directory</h2>
 <p>The following is a proposed structure for the working directory. First, create a directory named <code>cms</code> under the home directory (the origin of <code>cms</code> is the initials of <strong>C</strong>ontents <strong>M</strong>anagement <strong>S</strong>ystem). Next, create a <code>drafts</code> directory under the <code>cms</code> directory, which will serve as the working directory for shell operations. Additionally, under the <code>cms</code> directory, you can create directories such as <code>bin</code> and <code>templates</code> to store scripts and templates.</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-cmd" data-lang="cmd"><span style="display:flex;"><span>home
-</span></span><span style="display:flex;"><span> └─cms
-</span></span><span style="display:flex;"><span>    ├─bin
-</span></span><span style="display:flex;"><span>    │  ├─pwsh-sketches   &lt;-- cloned github repository
-</span></span><span style="display:flex;"><span>    │  ├─python-sketches &lt;-- cloned github repository
-</span></span><span style="display:flex;"><span>    │  ├─r-sketches      &lt;-- cloned github repository
-</span></span><span style="display:flex;"><span>    │  └─...
-</span></span><span style="display:flex;"><span>    ├─drafts    &lt;-- working directory
-</span></span><span style="display:flex;"><span>    ├─templates &lt;-- report templates
-</span></span><span style="display:flex;"><span>    ├─tools     &lt;-- toolbox
-</span></span><span style="display:flex;"><span>    └─...
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;tab-size:4;-webkit-text-size-adjust:none"><code class="language-cmd" data-lang="cmd"><span style="display:flex"><span>home
+</span></span><span style="display:flex"><span> └─cms
+</span></span><span style="display:flex"><span>    ├─bin
+</span></span><span style="display:flex"><span>    │  ├─pwsh-sketches   &lt;-- cloned github repository
+</span></span><span style="display:flex"><span>    │  ├─python-sketches &lt;-- cloned github repository
+</span></span><span style="display:flex"><span>    │  ├─r-sketches      &lt;-- cloned github repository
+</span></span><span style="display:flex"><span>    │  └─...
+</span></span><span style="display:flex"><span>    ├─drafts    &lt;-- working directory
+</span></span><span style="display:flex"><span>    ├─templates &lt;-- report templates
+</span></span><span style="display:flex"><span>    ├─tools     &lt;-- toolbox
+</span></span><span style="display:flex"><span>    └─...
 </span></span></code></pre></div><p>The main purpose of this structure is to reduce the risk of file corruption due to shell operation mistakes. The <code>drafts</code> working directory should be used to store only the minimum necessary files. By placing frequently used tools one level above the <code>drafts</code> directory, most shell operations can be performed <strong>without leaving the <code>drafts</code> directory</strong>. For example, a script placed in the <code>bin</code> directory can be executed from the <code>drafts</code> directory with a command like: <code>../bin/my-script.ps1</code>.</p>
 
 <figure style="margin-left: auto; margin-right: auto;" >

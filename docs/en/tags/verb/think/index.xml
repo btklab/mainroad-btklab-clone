@@ -10,9 +10,16 @@
 		
 		
 		
-			<lastBuildDate>Sun, 20 Dec 2026 00:00:00 +0000</lastBuildDate>
+			<lastBuildDate>Fri, 25 Dec 2026 00:00:00 +0000</lastBuildDate>
 		
 			<atom:link href="https://btklab.github.io/en/tags/verb/think/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Think-Environment &#34;A Square-ish Display for Reading, Writing, and Thinking&#34;</title>
+				<link>https://btklab.github.io/en/solve-the-problem/think_environment_a_square_display_for_reading_writing_and_thinking/</link>
+				<pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+				<guid>https://btklab.github.io/en/solve-the-problem/think_environment_a_square_display_for_reading_writing_and_thinking/</guid>
+				<description>&lt;p&gt;Widescreen monitors are the default today. Even so, let’s put into words why I still love working on a near-square display (&lt;strong&gt;the Dell Pro P 19 Monitor - P1917S&lt;/strong&gt;) from the standpoint of comfort, focus, and posture.&lt;/p&gt;&#xA;&lt;h2 id=&#34;about-this-article&#34;&gt;About This Article&lt;/h2&gt;&#xA;&lt;p&gt;When choosing a PC monitor, most of us assume “wider is better.” Wide screens are undeniably convenient for placing two windows side by side, watching videos in full size, or seeing many columns in a spreadsheet at once.&lt;/p&gt;</description>
+			</item>
 			<item>
 				<title>Think-Environment &#34;Project Directory Structure&#34;</title>
 				<link>https://btklab.github.io/en/solve-the-problem/think-environment_project_directory_structure/</link>

@@ -10,9 +10,16 @@
 		
 		
 		
-			<lastBuildDate>Sun, 20 Dec 2026 00:00:00 +0000</lastBuildDate>
+			<lastBuildDate>Fri, 25 Dec 2026 00:00:00 +0000</lastBuildDate>
 		
 			<atom:link href="https://btklab.github.io/ja/tags/noun/environment/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Think-Environment &#34;「読む・書く・考える」ための正方形ディスプレイ&#34;</title>
+				<link>https://btklab.github.io/ja/solve-the-problem/think_environment_a_square_display_for_reading_writing_and_thinking/</link>
+				<pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+				<guid>https://btklab.github.io/ja/solve-the-problem/think_environment_a_square_display_for_reading_writing_and_thinking/</guid>
+				<description>&lt;p&gt;横長（ワイド）のモニターが当たり前になった今、あえて「正方形に近いディスプレイ（Dell Pro P 19モニター - P1917S）」が好きな理由を、使い心地や体の動かし方から言葉にしてみます。&lt;/p&gt;</description>
+			</item>
 			<item>
 				<title>Think-Environment &#34;プロジェクトのディレクトリ構造を考える&#34;</title>
 				<link>https://btklab.github.io/ja/solve-the-problem/think-environment_project_directory_structure/</link>
