@@ -16,14 +16,21 @@
 			<item>
 				<title>Noun/Environment</title>
 				<link>https://btklab.github.io/ja/tags/noun/environment/</link>
-				<pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+				<pubDate>Sun, 27 Dec 2026 00:00:00 +0000</pubDate>
 				<guid>https://btklab.github.io/ja/tags/noun/environment/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Type/Dialogue</title>
+				<link>https://btklab.github.io/ja/tags/type/dialogue/</link>
+				<pubDate>Sun, 27 Dec 2026 00:00:00 +0000</pubDate>
+				<guid>https://btklab.github.io/ja/tags/type/dialogue/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>Verb/Think</title>
 				<link>https://btklab.github.io/ja/tags/verb/think/</link>
-				<pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+				<pubDate>Sun, 27 Dec 2026 00:00:00 +0000</pubDate>
 				<guid>https://btklab.github.io/ja/tags/verb/think/</guid>
 				<description></description>
 			</item>
@@ -74,13 +81,6 @@
 				<link>https://btklab.github.io/ja/tags/verb/launch/</link>
 				<pubDate>Sun, 15 Jun 2025 00:00:00 +0000</pubDate>
 				<guid>https://btklab.github.io/ja/tags/verb/launch/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>Name/Graphviz</title>
-				<link>https://btklab.github.io/ja/tags/name/graphviz/</link>
-				<pubDate>Sun, 20 Apr 2025 00:00:00 +0000</pubDate>
-				<guid>https://btklab.github.io/ja/tags/name/graphviz/</guid>
 				<description></description>
 			</item>
 	</channel>
