@@ -14,21 +14,21 @@
 		
 			<atom:link href="https://btklab.github.io/ja/tags/name/git/index.xml" rel="self" type="application/rss+xml" />
 			<item>
-				<title>Launch-Software &#34;Windows上でLinuxコマンドを実行する&#34;</title>
+				<title>Windows上でLinuxコマンドを実行する</title>
 				<link>https://btklab.github.io/ja/solve-the-problem/launch-software_execute_git_bash_commands_on_windows/</link>
 				<pubDate>Sun, 15 Jun 2025 00:00:00 +0000</pubDate>
 				<guid>https://btklab.github.io/ja/solve-the-problem/launch-software_execute_git_bash_commands_on_windows/</guid>
 				<description>&lt;h2 id=&#34;intro&#34;&gt;はじめに&lt;/h2&gt;&#xA;&lt;blockquote&gt;&#xA;&lt;p&gt;&lt;strong&gt;Summary&lt;/strong&gt;: PowerShell上でGit Bashのコマンド群（&lt;code&gt;diff&lt;/code&gt;, &lt;code&gt;sed&lt;/code&gt;, &lt;code&gt;grep&lt;/code&gt;, &lt;code&gt;awk&lt;/code&gt;, &lt;code&gt;xxd&lt;/code&gt;, &lt;code&gt;file&lt;/code&gt;など）を実行するためのPowerShellスクリプト「&lt;a href=&#34;https://github.com/btklab/pwsh-sketches/blob/main/src/Invoke-GitBash_function.ps1&#34; target=&#34;_blank&#34;&gt;Invoke-GitBash&lt;/a&gt;&#xD;&#xA;」(Alias: &lt;code&gt;gitbash&lt;/code&gt;)を紹介する。Windows環境でLinuxコマンドを気軽に利用したい、というニーズに応えてくれるだろう。&lt;/p&gt;&#xA;&lt;/blockquote&gt;</description>
 			</item>
 			<item>
-				<title>Install-Software &#34;pwsh-sketches&#34;</title>
+				<title>Install pwsh-sketches</title>
 				<link>https://btklab.github.io/ja/getting-started/install-software-pwsh-sketches/</link>
 				<pubDate>Fri, 07 Mar 2025 00:00:00 +0000</pubDate>
 				<guid>https://btklab.github.io/ja/getting-started/install-software-pwsh-sketches/</guid>
 				<description>&lt;h2 id=&#34;intro&#34;&gt;はじめに&lt;/h2&gt;&#xA;&#xD;&#xA;&lt;figure style=&#34;float:right; margin:1em 1em 0 1em;&#34; &gt;&#xD;&#xA;    &lt;a href=&#34;../../../../img/2025/2025-02-12-powershell-scripting-as-an-open-ended-craft.svg&#34; data-lightbox=&#34;image-gallery&#34; data-title=&#34;fig. Pwsh as a Craft.&#34; &gt;&#xD;&#xA;        &lt;img src=&#34;../../../../img/2025/2025-02-12-powershell-scripting-as-an-open-ended-craft.svg&#34; width=150 /&gt;&#xD;&#xA;    &lt;/a&gt;&#xD;&#xA;    &lt;figcaption&gt;&#xD;&#xA;        fig. Pwsh as a Craft.&#xD;&#xA;    &lt;/figcaption&gt; &#xD;&#xA;&lt;/figure&gt;&#xD;&#xA;&#xA;&lt;p&gt;日常のシェル操作を少しだけ便利にしたり、ちょっとしたアイディアを形にするためのぼくの自家製スクリプトセット：&amp;quot;&lt;a href=&#34;https://github.com/btklab/pwsh-sketches&#34; target=&#34;_blank&#34;&gt;pwsh-sketches&lt;/a&gt;&#xD;&#xA;&amp;ldquo;をインストールする。同スクリプトセットは&lt;a href=&#34;https://github.com/&#34; target=&#34;_blank&#34;&gt;GitHub&lt;/a&gt;&#xD;&#xA;上に設置しており、そこからバージョン管理システム「&lt;a href=&#34;https://git-scm.com/&#34; target=&#34;_blank&#34;&gt;Git&lt;/a&gt;&#xD;&#xA;」を用いてPCにインストールする。&lt;/p&gt;</description>
 			</item>
 			<item>
-				<title>Install-Software &#34;Git&#34;</title>
+				<title>Install Git</title>
 				<link>https://btklab.github.io/ja/getting-started/install-software-git/</link>
 				<pubDate>Tue, 18 Feb 2025 00:00:00 +0000</pubDate>
 				<guid>https://btklab.github.io/ja/getting-started/install-software-git/</guid>

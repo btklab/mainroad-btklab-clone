@@ -14,21 +14,21 @@
 		
 			<atom:link href="https://btklab.github.io/en/tags/name/git/index.xml" rel="self" type="application/rss+xml" />
 			<item>
-				<title>Launch-Software &#34;Execute Linux Commands on Windows&#34;</title>
+				<title>Run Linux Commands on Windows</title>
 				<link>https://btklab.github.io/en/solve-the-problem/launch-software_execute_git_bash_commands_on_windows/</link>
 				<pubDate>Sun, 15 Jun 2025 00:00:00 +0000</pubDate>
 				<guid>https://btklab.github.io/en/solve-the-problem/launch-software_execute_git_bash_commands_on_windows/</guid>
 				<description>&lt;h2 id=&#34;intro&#34;&gt;Introduction&lt;/h2&gt;&#xA;&lt;blockquote&gt;&#xA;&lt;p&gt;&lt;strong&gt;Summary&lt;/strong&gt;: This article introduces &amp;ldquo;&lt;a href=&#34;https://github.com/btklab/pwsh-sketches/blob/main/src/Invoke-GitBash_function.ps1&#34; target=&#34;_blank&#34;&gt;Invoke-GitBash&lt;/a&gt;&#xD;&#xA; (Alias: &lt;code&gt;gitbash&lt;/code&gt;)&amp;rdquo;, a PowerShell script designed to directly execute Git Bash commands (such as &lt;code&gt;diff&lt;/code&gt;, &lt;code&gt;sed&lt;/code&gt;, &lt;code&gt;grep&lt;/code&gt;, &lt;code&gt;awk&lt;/code&gt;, &lt;code&gt;xxd&lt;/code&gt;, &lt;code&gt;file&lt;/code&gt;) within PowerShell. This script caters to the need for easily utilizing Linux commands in a Windows environment.&lt;/p&gt;&#xA;&lt;/blockquote&gt;&#xA;&lt;p&gt;Do you ever find yourself working in a Windows environment and wishing you had access to Linux commands? I certainly do. Linux commands like &lt;code&gt;sed&lt;/code&gt; and &lt;code&gt;grep&lt;/code&gt; are incredibly useful for text processing, &lt;code&gt;diff&lt;/code&gt; is invaluable for comparing file differences, and &lt;code&gt;awk&lt;/code&gt; is powerful for data manipulation. While these frequently used commands are simple and single-purpose, implementing them from scratch as PowerShell scripts can be surprisingly complex and time-consuming—if not impossible.&lt;/p&gt;</description>
 			</item>
 			<item>
-				<title>Install-Software &#34;pwsh-sketches&#34;</title>
+				<title>Install pwsh-sketches</title>
 				<link>https://btklab.github.io/en/getting-started/install-software-pwsh-sketches/</link>
 				<pubDate>Fri, 07 Mar 2025 00:00:00 +0000</pubDate>
 				<guid>https://btklab.github.io/en/getting-started/install-software-pwsh-sketches/</guid>
 				<description>&lt;h2 id=&#34;intro&#34;&gt;Introduction&lt;/h2&gt;&#xA;&#xD;&#xA;&lt;figure style=&#34;float:right; margin:1em 1em 0 1em;&#34; &gt;&#xD;&#xA;    &lt;a href=&#34;../../../../img/2025/2025-02-12-powershell-scripting-as-an-open-ended-craft.svg&#34; data-lightbox=&#34;image-gallery&#34; data-title=&#34;fig. Pwsh as a Craft.&#34; &gt;&#xD;&#xA;        &lt;img src=&#34;../../../../img/2025/2025-02-12-powershell-scripting-as-an-open-ended-craft.svg&#34; width=150 /&gt;&#xD;&#xA;    &lt;/a&gt;&#xD;&#xA;    &lt;figcaption&gt;&#xD;&#xA;        fig. Pwsh as a Craft.&#xD;&#xA;    &lt;/figcaption&gt; &#xD;&#xA;&lt;/figure&gt;&#xD;&#xA;&#xA;&lt;p&gt;Install my personal script set: &amp;ldquo;&lt;a href=&#34;https://github.com/btklab/pwsh-sketches&#34; target=&#34;_blank&#34;&gt;pwsh-sketches&lt;/a&gt;&#xD;&#xA;,&amp;rdquo; which makes daily shell operations slightly more convenient and brings petit ideas to life. The script set is hosted on &lt;a href=&#34;https://github.com/&#34; target=&#34;_blank&#34;&gt;GitHub&lt;/a&gt;&#xD;&#xA; and can be installed on your PC using the version control system &lt;a href=&#34;https://git-scm.com/&#34; target=&#34;_blank&#34;&gt;Git&lt;/a&gt;&#xD;&#xA;.&lt;/p&gt;&#xA;&lt;blockquote&gt;&#xA;&lt;p&gt;&lt;strong&gt;Key point&lt;/strong&gt;: One of the interesting things about the shell is that you can easily craft useful tools tailored to your own work and level.&lt;/p&gt;&#xA;&lt;/blockquote&gt;</description>
 			</item>
 			<item>
-				<title>Install-Software &#34;Git&#34;</title>
+				<title>Install Git</title>
 				<link>https://btklab.github.io/en/getting-started/install-software-git/</link>
 				<pubDate>Tue, 18 Feb 2025 00:00:00 +0000</pubDate>
 				<guid>https://btklab.github.io/en/getting-started/install-software-git/</guid>

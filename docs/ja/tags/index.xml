@@ -10,7 +10,7 @@
 		
 		
 		
-			<lastBuildDate>Sun, 27 Dec 2026 00:00:00 +0000</lastBuildDate>
+			<lastBuildDate>Thu, 31 Dec 2026 00:00:00 +0000</lastBuildDate>
 		
 			<atom:link href="https://btklab.github.io/ja/tags/index.xml" rel="self" type="application/rss+xml" />
 			<item>
@@ -21,10 +21,10 @@
 				<description></description>
 			</item>
 			<item>
-				<title>Type/Dialogue</title>
-				<link>https://btklab.github.io/ja/tags/type/dialogue/</link>
+				<title>Type/Web</title>
+				<link>https://btklab.github.io/ja/tags/type/web/</link>
 				<pubDate>Sun, 27 Dec 2026 00:00:00 +0000</pubDate>
-				<guid>https://btklab.github.io/ja/tags/type/dialogue/</guid>
+				<guid>https://btklab.github.io/ja/tags/type/web/</guid>
 				<description></description>
 			</item>
 			<item>
@@ -32,6 +32,27 @@
 				<link>https://btklab.github.io/ja/tags/verb/think/</link>
 				<pubDate>Sun, 27 Dec 2026 00:00:00 +0000</pubDate>
 				<guid>https://btklab.github.io/ja/tags/verb/think/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Type/Hardware</title>
+				<link>https://btklab.github.io/ja/tags/type/hardware/</link>
+				<pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+				<guid>https://btklab.github.io/ja/tags/type/hardware/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Noun/Directory</title>
+				<link>https://btklab.github.io/ja/tags/noun/directory/</link>
+				<pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+				<guid>https://btklab.github.io/ja/tags/noun/directory/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Type/Directory</title>
+				<link>https://btklab.github.io/ja/tags/type/directory/</link>
+				<pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+				<guid>https://btklab.github.io/ja/tags/type/directory/</guid>
 				<description></description>
 			</item>
 			<item>
@@ -60,27 +81,6 @@
 				<link>https://btklab.github.io/ja/tags/name/pwsh-sketches/</link>
 				<pubDate>Sun, 15 Jun 2025 00:00:00 +0000</pubDate>
 				<guid>https://btklab.github.io/ja/tags/name/pwsh-sketches/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>Noun/Software</title>
-				<link>https://btklab.github.io/ja/tags/noun/software/</link>
-				<pubDate>Sun, 15 Jun 2025 00:00:00 +0000</pubDate>
-				<guid>https://btklab.github.io/ja/tags/noun/software/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>Type/Launcher</title>
-				<link>https://btklab.github.io/ja/tags/type/launcher/</link>
-				<pubDate>Sun, 15 Jun 2025 00:00:00 +0000</pubDate>
-				<guid>https://btklab.github.io/ja/tags/type/launcher/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>Verb/Launch</title>
-				<link>https://btklab.github.io/ja/tags/verb/launch/</link>
-				<pubDate>Sun, 15 Jun 2025 00:00:00 +0000</pubDate>
-				<guid>https://btklab.github.io/ja/tags/verb/launch/</guid>
 				<description></description>
 			</item>
 	</channel>

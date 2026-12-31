@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Type/PackageManager on BtkLab&#39;s Toolbox</title>
+		<link>https://btklab.github.io/en/tags/type/packagemanager/</link>
+		<description>Recent content in Type/PackageManager on BtkLab&#39;s Toolbox</description>
+		<generator>Hugo</generator>
+		<language>en-us</language>
+		
+		
+		
+		
+			<lastBuildDate>Sun, 20 Dec 2026 00:00:00 +0000</lastBuildDate>
+		
+			<atom:link href="https://btklab.github.io/en/tags/type/packagemanager/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Install WinGet</title>
+				<link>https://btklab.github.io/en/getting-started/install-software-winget/</link>
+				<pubDate>Sun, 02 Feb 2025 00:00:00 +0000</pubDate>
+				<guid>https://btklab.github.io/en/getting-started/install-software-winget/</guid>
+				<description>&lt;h2 id=&#34;introduction&#34;&gt;Introduction&lt;/h2&gt;&#xA;&lt;p&gt;Here, I will demonstrate the steps to install &lt;strong&gt;WinGet&lt;/strong&gt; on Windows. &lt;strong&gt;WinGet&lt;/strong&gt; is a command-line package management tool that operates on the Windows OS. The main tasks of a package management tool are software installation, uninstallation, listing, and updates.&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;WinGet&lt;/strong&gt; operations are performed by entering commands (strings) in the shell, not by clicking icons with a mouse. Since it&amp;rsquo;s not a visual operation, it might seem a bit daunting at first. However, the advantages of processing with string inputs include being able to explain through copy &amp;amp; paste of strings and not needing to search and visit the distribution source site during installation or updates.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

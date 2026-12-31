@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Type/Shell on BtkLab&#39;s Toolbox</title>
+		<link>https://btklab.github.io/ja/tags/type/shell/</link>
+		<description>Recent content in Type/Shell on BtkLab&#39;s Toolbox</description>
+		<generator>Hugo</generator>
+		<language>ja-jp</language>
+		
+		
+		
+		
+			<lastBuildDate>Sun, 20 Dec 2026 00:00:00 +0000</lastBuildDate>
+		
+			<atom:link href="https://btklab.github.io/ja/tags/type/shell/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Run PowerShell</title>
+				<link>https://btklab.github.io/ja/getting-started/launch-software-powershell/</link>
+				<pubDate>Sat, 15 Feb 2025 00:00:00 +0000</pubDate>
+				<guid>https://btklab.github.io/ja/getting-started/launch-software-powershell/</guid>
+				<description>&lt;h2 id=&#34;はじめに&#34;&gt;はじめに&lt;/h2&gt;&#xA;&lt;p&gt;PowerShellを起動してコマンド入力が可能な状態にする。標準ユーザとして起動する場合と、管理者として起動する場合の方法を示す。&#xA;当記事では「スタートメニューから開く」ケースを紹介するが、開き方は他にもある。&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>
