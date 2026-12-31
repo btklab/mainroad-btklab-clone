@@ -166,3 +166,168 @@
     height: 40px;
   }
 }
+
+/* ========================================
+   Reference Card
+   ======================================== */
+
+.ref-card {
+    --ref-card-accent: #b33440;
+
+    display: grid;
+    grid-template-columns: 112px minmax(0, 1fr);
+    gap: 16px;
+    align-items: start;
+
+    margin: 24px 0;
+    padding: 16px;
+
+    background: #fff;
+    border: 1px solid #ddd;
+    border-left: 4px solid var(--ref-card-accent);
+    border-radius: 4px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
+
+    color: #333;
+}
+
+/* Image */
+
+.ref-card__media {
+    width: 112px;
+    aspect-ratio: 4 / 5;
+    overflow: hidden;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: #f7f7f7;
+    border: 1px solid #eee;
+    border-radius: 3px;
+}
+
+.ref-card__media img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    max-width: 100%;
+    margin: 0;
+
+    object-fit: contain;
+    box-shadow: none;
+}
+
+.ref-card__media--empty {
+    color: #999;
+    font-size: 0.7rem;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+}
+
+/* Content */
+
+.ref-card__body {
+    min-width: 0;
+}
+
+.ref-card__eyebrow {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px;
+
+    margin: 0 0 5px;
+}
+
+.ref-card__type {
+    color: var(--ref-card-accent);
+    font-size: 0.7rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+}
+
+.ref-card__affiliate {
+    padding: 2px 6px;
+    background: #f5eded;
+    border-radius: 3px;
+
+    color: #8d3039;
+    font-size: 0.65rem;
+    font-weight: 600;
+}
+
+/* Title */
+
+.ref-card__title {
+    margin: 0 0 5px;
+    padding: 0;
+
+    color: #222;
+    font-size: 1.05rem;
+    line-height: 1.45;
+}
+
+/* Metadata */
+
+.ref-card__meta {
+    margin: 3px 0 7px;
+    color: #888;
+    font-size: 0.75rem;
+    line-height: 1.5;
+}
+
+/* Description */
+
+.ref-card__description {
+    margin: 7px 0;
+    font-size: 0.88rem;
+    line-height: 1.65;
+}
+
+/* Optional note */
+
+.ref-card__note {
+    margin: 7px 0;
+    color: #777;
+    font-size: 0.78rem;
+    line-height: 1.5;
+}
+
+/* Link */
+
+.ref-card__link {
+    display: inline-block;
+    margin-top: 6px;
+
+    color: var(--ref-card-accent);
+    font-size: 0.82rem;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.ref-card__link:hover {
+    text-decoration: underline;
+}
+
+/* Mobile */
+
+@media (max-width: 520px) {
+    .ref-card {
+        grid-template-columns: 84px minmax(0, 1fr);
+        gap: 12px;
+        padding: 12px;
+    }
+
+    .ref-card__media {
+        width: 84px;
+    }
+
+    .ref-card__title {
+        font-size: 0.98rem;
+    }
+
+    .ref-card__description {
+        font-size: 0.84rem;
+    }
+}
