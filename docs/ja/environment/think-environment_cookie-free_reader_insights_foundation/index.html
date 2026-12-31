@@ -1,0 +1,706 @@
+<!DOCTYPE html>
+<html class="no-js" lang="ja">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Cookieに頼らず、サイトの読者について知る - BtkLab&#39;s Toolbox</title>
+	<script>(function(d,e){d[e]=d[e].replace("no-js","js");})(document.documentElement,"className");</script>
+	<meta name="description" content="Cookieを使った訪問者追跡に頼らず、サイトの閲覧状況と検索需要を把握し、コンテンツ企画に役立てる仕組みを考える。">
+		<meta property="og:url" content="https://btklab.github.io/ja/environment/think-environment_cookie-free_reader_insights_foundation/">
+	<meta property="og:site_name" content="BtkLab&#39;s Toolbox">
+	<meta property="og:title" content="Cookieに頼らず、サイトの読者について知る">
+	<meta property="og:description" content="Cookieを使った訪問者追跡に頼らず、サイトの閲覧状況と検索需要を把握し、コンテンツ企画に役立てる仕組みを考える。">
+	<meta property="og:locale" content="ja_jp">
+	<meta property="og:type" content="article">
+		<meta property="article:section" content="environment">
+		<meta property="article:published_time" content="2026-12-27T00:00:00+00:00">
+		<meta property="article:modified_time" content="2026-12-31T00:00:00+00:00">
+		<meta property="article:tag" content="Verb/Think">
+		<meta property="article:tag" content="Noun/Environment">
+		<meta property="article:tag" content="Type/Web">
+
+		
+	<meta name="twitter:card" content="summary">
+	<meta name="twitter:title" content="Cookieに頼らず、サイトの読者について知る">
+	<meta name="twitter:description" content="Cookieを使った訪問者追跡に頼らず、サイトの閲覧状況と検索需要を把握し、コンテンツ企画に役立てる仕組みを考える。">
+
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link rel="dns-prefetch" href="//fonts.googleapis.com">
+	<link rel="dns-prefetch" href="//fonts.gstatic.com">
+	<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Open+Sans:400,400i,700">
+
+	<link rel="stylesheet" href="../../../css/style.css">
+	
+
+	<link rel="shortcut icon" href="../../../favicon.ico">
+		
+		
+</head>
+<body class="body">
+	<div class="container container--outer">
+		<header class="header">
+    <div class="container header__container">
+        
+	<div class="logo logo--mixed">
+		<a class="logo__link" href="../../../ja/index.html" title="BtkLab&#39;s Toolbox" rel="home">
+			<div class="logo__item logo__imagebox">
+					<img class="logo__img" src="../../../img/logo_an_owl_hood_boy.png">
+				</div><div class="logo__item logo__text">
+					<div class="logo__title">BtkLab&#39;s Toolbox</div>
+					<div class="logo__tagline">思考の流れを妨げない環境づくり。 🚀</div>
+				</div>
+		</a>
+	</div>
+        
+<nav class="menu">
+	<button class="menu__btn" aria-haspopup="true" aria-expanded="false" tabindex="0">
+		<span class="menu__btn-title" tabindex="-1">メニュー</span>
+	</button>
+	<ul class="menu__list">
+		<li class="menu__item">
+			<a class="menu__link" href="../../../ja/index.html">
+				
+				<span class="menu__text">Home</span>
+				
+			</a>
+		</li>
+		<li class="menu__item">
+			<a class="menu__link" href="../../../ja/getting-started/index.html">
+				
+				<span class="menu__text">はじめる</span>
+				
+			</a>
+		</li>
+		<li class="menu__item">
+			<a class="menu__link" href="../../../ja/solve-the-problem/index.html">
+				
+				<span class="menu__text">問題をとく</span>
+				
+			</a>
+		</li>
+		<li class="menu__item">
+			<a class="menu__link" href="../../../ja/environment/index.html">
+				
+				<span class="menu__text">環境を整える</span>
+				
+			</a>
+		</li>
+		<li class="menu__item">
+			<a class="menu__link" href="../../../ja/random-thoughts/index.html">
+				
+				<span class="menu__text">ランダムな考え</span>
+				
+			</a>
+		</li>
+		<li class="menu__item">
+			<a class="menu__link" href="../../../ja/about/index.html">
+				
+				<span class="menu__text">このサイトについて</span>
+				
+			</a>
+		</li>
+	</ul>
+</nav>
+
+    </div>
+    <div class="site-language-switch-wrap">
+    <a class="site-language-switch"
+       href="../../../en/environment/think-environment_cookie-free_reader_insights_foundation/"
+       hreflang="en"
+       lang="en"
+       aria-label="Switch to English"
+       title="Switch to English">
+        <span aria-hidden="true">🌐</span>
+        <span>EN</span>
+    </a>
+</div>
+    <link rel="stylesheet" href="https://btklab.github.io/lightbox2/css/lightbox.css" type="text/css" />
+    <link rel="stylesheet" href="https://btklab.github.io/css/custom.css" type="text/css" media="all" />
+    <link rel="stylesheet" href="https://btklab.github.io/css/bmc.css" type="text/css" media="all" />
+    <link rel="stylesheet" href="https://btklab.github.io/css/hub.css" type="text/css" media="all" />
+</header>
+
+		<div class="wrapper flex">
+			<div class="primary">
+			
+<main class="main" role="main">
+	<article class="post">
+		<div class="pager-top">
+			
+<nav class="pager flex">
+	<div class="pager__item pager__item--prev">
+		<a class="pager__link" href="../../../ja/environment/think_environment_a_square_display_for_reading_writing_and_thinking/index.html" rel="prev">
+			<span class="pager__subtitle">«&thinsp;前の投稿</span>
+			<p class="pager__title">「読む・書く・考える」ための正方形ディスプレイ</p>
+		</a>
+	</div>
+</nav>
+		</div>
+		<header class="post__header">
+			<h1 class="post__title">Cookieに頼らず、サイトの読者について知る</h1>
+			<p class="post__lead">Cookie同意ポップアップを設置せずに、読者の関心を知ることはできるだろうか。Cloudflare Web AnalyticsとGoogle Search Consoleを使い、プライバシーに配慮したサイト分析の土台を作る。</p>
+			<div class="post__meta meta">
+<div class="meta__item-datetime meta__item">
+	<svg class="meta__icon icon icon-time" width="16" height="14" viewBox="0 0 30 28"><path d="M15 0a14 14 0 1 1 0 28 1 1 0 0 1 0-28m0 3a3 3 0 1 0 0 22 3 3 0 0 0 0-22m1 4h-2v8.4l6.8 4.4L22 18l-6-3.8z"/></svg><time class="meta__text" datetime="2026-12-27T00:00:00Z">2026-12-27</time>
+	<time class="meta__text" datetime="2026-12-31T00:00:00Z">(最終更新: 2026-12-31)</time></div><div class="meta__item-categories meta__item"><svg class="meta__icon icon icon-category" width="16" height="16" viewBox="0 0 16 16"><path d="m7 2 1 2h8v11H0V2z"/></svg><span class="meta__text">
+                
+                <a class="meta__link" href="../../../ja/categories/environment/index.html" rel="category">Environment</a>
+    </span>
+</div>
+<div class="meta__item-translations meta__item">
+	<span class="meta__text">翻訳: <a class="meta__link" href="../../../en/environment/think-environment_cookie-free_reader_insights_foundation/index.html">EN</a>
+	</span>
+</div></div>
+		</header>
+		
+<div class="post__toc toc">
+	<details class="toc__details">
+		<summary class="toc__title">目次</summary>
+		<div class="toc__menu">
+			<nav id="TableOfContents">
+  <ul>
+    <li><a href="#前提条件とゴール">前提条件とゴール</a></li>
+    <li><a href="#先に全体像を見る">先に全体像を見る</a></li>
+    <li><a href="#登場人物">登場人物</a></li>
+    <li><a href="#act1--何を知りたいのか">ACT.1 — 何を知りたいのか</a></li>
+    <li><a href="#act2--cookieとプライバシー">ACT.2 — Cookieとプライバシー</a></li>
+    <li><a href="#act3--サイトに来た後を知る">ACT.3 — サイトに来た後を知る</a></li>
+    <li><a href="#act4--サイトに来る前を知る">ACT.4 — サイトに来る前を知る</a></li>
+    <li><a href="#act5--二つのデータを組み合わせる">ACT.5 — 二つのデータを組み合わせる</a></li>
+    <li><a href="#act6--ga4は今すぐ必要か">ACT.6 — GA4は今すぐ必要か</a></li>
+    <li><a href="#act7--実際に導入する">ACT.7 — 実際に導入する</a></li>
+    <li><a href="#act8--数字を次の記事につなげる">ACT.8 — 数字を次の記事につなげる</a></li>
+    <li><a href="#act9--まずは身軽に始める">ACT.9 — まずは身軽に始める</a></li>
+    <li><a href="#今回整えた分析基盤">今回整えた分析基盤</a></li>
+    <li><a href="#monthly-review">Monthly Review</a></li>
+    <li><a href="#おわりに">おわりに</a></li>
+    <li><a href="#参考文献">参考文献</a></li>
+  </ul>
+</nav>
+		</div>
+	</details>
+</div><div class="content post__content clearfix">
+			<p>ウェブサイトを運営していると、どの記事が読まれているのか気になる。どこから訪問してきたのか、どの国の読者が多いのか、どんな検索語で記事が見つかっているのか。そうした情報が分かれば、次の記事を考えるときにも役立ちそうだ。</p>
+<p>一方、アクセス解析を導入すると、Cookieの利用許可を求めるポップアップが表示されるサイトも多い。海外の読者も対象にするなら、GDPRなどのプライバシー規制についても考慮する必要がある。</p>
+<p>では、Cookieを使った訪問者追跡に頼らず、サイトのアクセス状況を把握することはできないだろうか。</p>
+<p>今回は、個人で運営している <code>btklab.com</code> （当サイト） を題材に、プライバシーに配慮しながら読者の関心を把握し、コンテンツ企画に役立てる仕組みを考える。まずは、分析の土台作りから始めよう。</p>
+<h2 id="前提条件とゴール">前提条件とゴール</h2>
+<p>今回の検討対象は、Hugoで構築した個人サイト <code>btklab.com</code> である。</p>
+<p>前提条件は次のとおり。</p>
+<ul>
+<li><strong>サイト</strong>：Hugo / Mainroad 製の静的サイト（<code>btklab.com</code>）、Cloudflare 経由で配信、日・英の2言語公開</li>
+<li><strong>読者</strong>：日本に加え、米国・英国など欧米を含む海外読者も積極的に獲得</li>
+<li><strong>UX・プライバシー</strong>：Cookie 同意ポップアップによる余計な操作を避けるため、Cookie や個人追跡は不使用</li>
+<li><strong>目的・運用</strong>：PV 稼ぎではなく読者の関心を把握して記事改善・企画に活かし、個人で無理なく維持できる低メンテナンス構成にする</li>
+</ul>
+<p>ここで目指すゴールを整理しておく。</p>
+<ol>
+<li><strong>プライバシーへの配慮：</strong> Cookieを使った訪問者追跡に頼らず、アクセス状況を把握する。</li>
+<li><strong>読者の関心の把握：</strong> どの記事が閲覧され、どのような検索需要があり、どの国から反応があるかを知る。</li>
+<li><strong>コンテンツ企画：</strong> 分析結果から既存記事の改善点や、新しい記事のテーマを発見する。</li>
+</ol>
+<p>今回は分析基盤の土台作りまでを対象とする。取得したCSVの集計や加工、Excelなどを使った分析環境の構築については、別のテーマとして考える。</p>
+<h2 id="先に全体像を見る">先に全体像を見る</h2>
+<p>今回考える仕組みは、二つの情報源を組み合わせるものだ。</p>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;tab-size:4;-webkit-text-size-adjust:none"><code class="language-text" data-lang="text"><span style="display:flex"><span>             btklab.com
+</span></span><span style="display:flex"><span>                  |
+</span></span><span style="display:flex"><span>          +-------+-------+
+</span></span><span style="display:flex"><span>          |               |
+</span></span><span style="display:flex"><span>          v               v
+</span></span><span style="display:flex"><span>  Cloudflare Web      Google Search
+</span></span><span style="display:flex"><span>     Analytics           Console
+</span></span><span style="display:flex"><span>          |               |
+</span></span><span style="display:flex"><span>          v               v
+</span></span><span style="display:flex"><span>   サイトの閲覧状況    検索パフォーマンス
+</span></span><span style="display:flex"><span>          |               |
+</span></span><span style="display:flex"><span>          +-------+-------+
+</span></span><span style="display:flex"><span>                  |
+</span></span><span style="display:flex"><span>                  v
+</span></span><span style="display:flex"><span>           Monthly Review
+</span></span><span style="display:flex"><span>                  |
+</span></span><span style="display:flex"><span>          +-------+-------+
+</span></span><span style="display:flex"><span>          |       |       |
+</span></span><span style="display:flex"><span>          v       v       v
+</span></span><span style="display:flex"><span>      Discovery Learning Direction
+</span></span><span style="display:flex"><span>                  |
+</span></span><span style="display:flex"><span>                  v
+</span></span><span style="display:flex"><span>          Content Planning
+</span></span></code></pre></div><p>Cloudflare Web Analyticsでは、サイトに到達した後の閲覧状況を把握する。Google Search Consoleでは、Google検索でどのような言葉からサイトが見つけられているかを把握する。</p>
+<p>それぞれ得意分野が異なる。両方を使うことで、サイトの現状と読者の関心を別の角度から観察できるようにする。</p>
+<h2 id="登場人物">登場人物</h2>
+<blockquote>
+<p><strong>🙄Maker</strong> — 個人サイトを運営する実践者。小さな疑問や不便を出発点に、仕組みを考えて改善していく。</p>
+<p><strong>🚀AI</strong> — Makerの対話相手。技術的な情報や別の視点を提示しながら、考えを整理する。</p>
+</blockquote>
+<hr>
+<h2 id="act1--何を知りたいのか">ACT.1 — 何を知りたいのか</h2>
+<p><strong>🙄Maker:</strong> 最近、サイトのアクセス状況が気になっている。記事を書いて公開しているけれど、実際にどれくらい読まれているのか、どんな人が何に関心を持っているのか、もう少し知りたいんだよね。</p>
+<p><strong>🚀AI:</strong> 一般的には、アクセス解析サービスを導入して、訪問者数やページビュー、流入元などを確認します。</p>
+<p><strong>🙄Maker:</strong> そうだね。<strong>Google Analytics</strong>も候補に考えていた。ただ、Cookieの利用許可を求めるポップアップが、どうも好きではないんだよね。</p>
+<p><strong>🚀AI:</strong> 海外の読者も対象にするのであれば、Cookieの利用や個人データの取り扱いについて、GDPRなどの規制も考える必要があります。</p>
+<p><strong>🙄Maker:</strong> そう。<code>btklab.com</code>は日本語だけでなく英語でも公開しているから、海外の読者も積極的に獲得したい。特に欧米も対象にしたいと思っている。そうなると、アクセス解析のためにCookie同意の仕組みまで追加するのが、本当に必要なのか気になるんだ。</p>
+<p><strong>🚀AI:</strong> では、アクセス解析を導入する目的を、もう少し絞ってみましょうか。</p>
+<p><strong>🙄Maker:</strong> うーん。別に、訪問者一人ひとりを識別したいわけじゃないんだ。何回訪問したかを個人単位で追いかけたいわけでもない。知りたいのは、どの記事が読まれているのか、どんな検索語でたどり着いたのか、海外のどの地域から反応があるのか、ということだね。</p>
+<p><strong>🚀AI:</strong> それなら、訪問者を個別に識別するような仕組みを使わなくても、目的の一部は達成できそうです。</p>
+<p><strong>🙄Maker:</strong> そういうこと。まず、何を知りたいのかをはっきりさせたい。アクセス解析サービスを入れること自体が目的になってしまうのは避けたいね。</p>
+<h2 id="act2--cookieとプライバシー">ACT.2 — Cookieとプライバシー</h2>
+<p><strong>🚀AI:</strong> Cookieを使うアクセス解析について、少し整理してみましょう。EUでは<strong>GDPR</strong>に加えて、<strong>ePrivacy Directive</strong>（電子プライバシー指令）も関係します。</p>
+<p><strong>🙄Maker:</strong> <strong>GDPR</strong>と<strong>ePrivacy</strong>は別のものなんだね。</p>
+<p><strong>🚀AI:</strong> はい。GDPRは個人データの処理を規律する規則です。一方、ePrivacy Directiveは、利用者の端末に情報を保存したり、端末に保存された情報へアクセスしたりすることについても定めています。Cookieに限らず、端末への情報の保存・アクセスが対象になります。原則として事前の同意が必要ですが、通信の伝達に必要な場合や、利用者が明示的に要求したサービスの提供に厳密に必要な場合などには例外があります。また、各国の国内法や規制当局の運用も考慮する必要があります。</p>
+<p><strong>🙄Maker:</strong> なるほど。Cookieを使う解析だからといって、すべて同じ扱いになるわけではないんだね。</p>
+<p><strong>🚀AI:</strong> そうです。アクセス解析用のCookieについても、一定の条件を満たす場合に同意を免除する制度を設けている国や規制当局があります。ただし、条件はそれぞれ異なります。単にCookieの取得情報を匿名化すればよい、という話ではありません。また、端末へのアクセスに同意が不要な場合でも、個人データを処理するならGDPR上の別の要件が関係することがあります。</p>
+<p><strong>🙄Maker:</strong> そうなると、Cookieを使うアクセス解析を導入する場合は、解析サービスの設定だけでなく、同意管理やプライバシーポリシーも含めて考える必要があるね。</p>
+<p><strong>🚀AI:</strong> そのとおりです。ちなみに、<strong>Google Analytics 4</strong>（GA4）は標準的な設定でファーストパーティCookieを使用します。代表的なものは次の二つです。</p>
+<table>
+	<thead>
+			<tr>
+					<th style="text-align: left">Cookie</th>
+					<th style="text-align: left">主な用途</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td style="text-align: left"><code>_ga</code></td>
+					<td style="text-align: left">ユーザーの識別</td>
+			</tr>
+			<tr>
+					<td style="text-align: left"><code>_ga_&lt;container-id&gt;</code></td>
+					<td style="text-align: left">セッション状態の維持</td>
+			</tr>
+	</tbody>
+</table>
+<p><strong>🚀AI:</strong> Googleの説明でも、これらはユーザーやセッションを区別するために使われています。</p>
+<p><strong>🙄Maker:</strong> わかった。ただ、GA4が悪いサービスだと言っているわけではないよ。今のサイトでそこまでの計測が必要なのか、という話だね。Cookieの同意管理まで含めると、個人サイトとしては少し重たい。</p>
+<p><strong>🚀AI:</strong> Cookieを使わない、あるいはCookieに依存しない計測方法もあります。</p>
+<p><strong>🙄Maker:</strong> それなら、まずはそちらを調べてみよう。必要な情報が足りなくなったら、そのときに別の方法を考えればいい。</p>
+<h2 id="act3--サイトに来た後を知る">ACT.3 — サイトに来た後を知る</h2>
+<p><strong>🚀AI:</strong> Cookieを使わずにサイトの閲覧状況を把握するなら、<strong>Cloudflare Web Analytics</strong>が候補になります。</p>
+<p><strong>🙄Maker:</strong> Cloudflareにもアクセス解析があるんだね。</p>
+<p><strong>🚀AI:</strong> はい。Cloudflare Web Analyticsは、Webサイトの閲覧状況やパフォーマンスを計測するサービスです。ページビュー、訪問、参照元、国、端末、ブラウザなどを確認できます。</p>
+<p><strong>🙄Maker:</strong> それなら、今回知りたい情報にかなり近いね。Cookieは使うの？</p>
+<p><strong>🚀AI:</strong> <a href="https://developers.cloudflare.com/web-analytics/about/" target="_blank">Cloudflareの公式ドキュメント</a>
+によると、Web AnalyticsはブラウザのPerformance APIなどから計測データを取得するJavaScriptビーコンを使用します。ビーコンはCookie、localStorage、sessionStorageなどのブラウザ内の保存領域を利用しません。Cloudflareは訪問者の個人データを収集・利用しないと説明しています。</p>
+<p>ただし、ビーコンへの通常のHTTPリクエストでは、送信元IPアドレスがCloudflareに届きます。Cloudflareの説明では、そのIPアドレスは最寄りのデータセンターで破棄され、コアデータベースやログには保存されません。仕組みの詳細は<a href="https://developers.cloudflare.com/web-analytics/data-metrics/data-origin-and-collection/" target="_blank">Data origin and collection</a>
+と<a href="https://developers.cloudflare.com/web-analytics/get-started/rum-beacon/" target="_blank">RUM beacon for Web Analytics</a>
+に記載されています。</p>
+<p><strong>🙄Maker:</strong> ふーん&hellip;。ブラウザに識別用のCookieを保存して訪問者を追跡するのとは、仕組みが違うわけだ。</p>
+<p><strong>🚀AI:</strong> そうです。今回のように、個人を追跡することよりもサイト全体の状況を把握したい場合には、検討する価値があります。</p>
+<p><strong>🙄Maker:</strong> 具体的に、どんな情報が見られるのかな。</p>
+<p><strong>🚀AI:</strong> 主な指標は次のとおりです。</p>
+<table>
+	<thead>
+			<tr>
+					<th style="text-align: left">指標</th>
+					<th style="text-align: left">内容</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td style="text-align: left"><strong>Visits</strong></td>
+					<td style="text-align: left">外部サイトからのリンクや直接リンクをきっかけに発生した訪問。1回のVisitに複数のページビューが含まれる場合があります。</td>
+			</tr>
+			<tr>
+					<td style="text-align: left"><strong>Page views</strong></td>
+					<td style="text-align: left">HTMLコンテンツを返した正常なHTTPレスポンスの回数。</td>
+			</tr>
+			<tr>
+					<td style="text-align: left"><strong>Page load time</strong></td>
+					<td style="text-align: left">ページの読み込みにかかった時間。</td>
+			</tr>
+			<tr>
+					<td style="text-align: left"><strong>Core Web Vitals</strong></td>
+					<td style="text-align: left">ページの表示や操作性を評価する指標。</td>
+			</tr>
+	</tbody>
+</table>
+<p><strong>🚀AI:</strong> さらに、国、ページのパス、参照元、端末、ブラウザ、OSなどで絞り込めます。</p>
+<p><strong>🙄Maker:</strong> ページごとの閲覧数が分かるなら、人気記事を把握できるね。海外からのアクセスも国別に確認できる。</p>
+<p><strong>🚀AI:</strong> はい。加えて、Botのアクセスを除外するためのフィルターも用意されています。</p>
+<p><strong>🙄Maker:</strong> それは重要だね。Cloudflareのセキュリティ画面を見ていると、実際の読者とは思えないアクセスもたくさんある。WordPressの管理画面を探していたり、存在しない機密ファイルを探していたり。ああいうものまで読者として数えてしまったら、分析にならないからね。</p>
+<p>例えば、CloudflareのセキュリティイベントをPowerShellで確認すると、こんなリクエストが並んでいる。</p>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;tab-size:4;-webkit-text-size-adjust:none"><code class="language-powershell" data-lang="powershell"><span style="display:flex"><span>Get-Content ./firewall-events-<span style="color:#ae81ff">2026</span>-<span style="color:#ae81ff">12</span>-26T01_46_28Z-<span style="color:#ae81ff">2026</span>-<span style="color:#ae81ff">12</span>-27T01_46_28Z.json -Raw -Encoding UTF8 `
+</span></span><span style="display:flex"><span>  | ConvertFrom-Json `
+</span></span><span style="display:flex"><span>  | Select-Object -First <span style="color:#ae81ff">5</span> -Property datetime,clientRequestPath,action,source,clientCountryName `
+</span></span><span style="display:flex"><span>  | Format-Table -AutoSize
+</span></span></code></pre></div><p>Output</p>
+<pre tabindex="0"><code>datetime           clientRequestPath                action             source            clientCountryName
+--------           -----------------                ------             ------            -----------------
+2026/12/27 1:42:58 /en/tags/type/launcher/index.xml skip               firewallCustom    US
+2026/12/27 1:41:54 /TEST                            link_maze_injected linkMaze          KR
+2026/12/27 1:41:52 /wp-admin/css/                   block              firewallCustom    IN
+2026/12/27 1:39:47 /                                managed_challenge  botFight          US
+2026/12/27 1:34:04 /cdn-cgi/content                 link_maze_visited  linkMaze          CN
+</code></pre><p><strong>🙄Maker:</strong> こういうのを見ていると、単純なリクエスト数を読者数だと思うのは危ないね。もちろん、このセキュリティイベントの一覧とWeb Analyticsの集計は別物だけれど、サイトには読者以外のリクエストも届いていることがよく分かる。</p>
+<p><strong>🚀AI:</strong> Cloudflare Web Analyticsには <code>Exclude Bots</code> というディメンションがあります。これを <code>Yes</code> に設定するとBotのトラフィックを除外でき、実際の利用者のアクセスに近いデータになります。</p>
+<p><strong>🙄Maker:</strong> それなら、まずはBotを除外した状態を基本にしてみよう。ただし、人間とBotを完全に判定できるわけではないだろうから、数字をそのまま実際の人間の訪問者数だとは考えないほうがよさそうだね。</p>
+<p><strong>🚀AI:</strong> そのとおりです。<code>Exclude Bots</code> は分析時に使うフィルターであり、すべての自動アクセスを完全に識別できる保証ではありません。また、広告ブロッカーなどによってJavaScriptビーコンが遮断されることもあります。すべてのアクセスを漏れなく計測する仕組みではありません。</p>
+<p><strong>🙄Maker:</strong> うん。完全なアクセスログを作りたいわけではないから、まずは傾向が分かれば十分だ。</p>
+<h2 id="act4--サイトに来る前を知る">ACT.4 — サイトに来る前を知る</h2>
+<p><strong>🙄Maker:</strong> ところで、<strong>Cloudflare Web Analytics</strong>では、どのページが見られているかは分かるけれど、読者が何を探してそのページにたどり着いたのかまでは分からないよね。</p>
+<p><strong>🚀AI:</strong> そのとおりです。検索から訪問したことや参照元は確認できますが、検索エンジンに入力した具体的な検索語を詳しく調べることはできません。</p>
+<p><strong>🙄Maker:</strong> そこが知りたいんだよね。例えば、私がPowerShellのスクリプトを書いたとして、読者はどんな問題を解決したくて、その記事にたどり着いたのか。自分では想定していなかった検索語が見つかれば、それが次の記事のヒントになるかもしれない。</p>
+<p><strong>🚀AI:</strong> それなら<strong>Google Search Console</strong>を組み合わせるとよさそうです。</p>
+<p><strong>🙄Maker:</strong> Search Consoleか。これは検索順位を確認するためのツールというイメージだったけれど。</p>
+<p><strong>🚀AI:</strong> 検索順位だけではありません。Google検索におけるサイトの表示回数やクリック数、検索語、掲載ページ、国などを確認できます。主な指標は次の四つです。</p>
+<table>
+	<thead>
+			<tr>
+					<th>指標</th>
+					<th>内容</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td><strong>Clicks</strong></td>
+					<td>Google検索結果からサイトがクリックされた回数</td>
+			</tr>
+			<tr>
+					<td><strong>Impressions</strong></td>
+					<td>Google検索結果にサイトが表示された回数</td>
+			</tr>
+			<tr>
+					<td><strong>CTR</strong></td>
+					<td>表示回数に対するクリック数の割合</td>
+			</tr>
+			<tr>
+					<td><strong>Average Position</strong></td>
+					<td>検索結果における平均掲載順位</td>
+			</tr>
+	</tbody>
+</table>
+<p><strong>🚀AI:</strong> 分析の切り口には、<code>Queries</code>、<code>Pages</code>、<code>Countries</code>、<code>Devices</code>、<code>Dates</code>などがあります。</p>
+<p><strong>🙄Maker:</strong> なるほど。これなら、検索需要そのものを調べられるね。例えば、ある記事の表示回数が多いのにクリックされていなければ、タイトルを見直す余地があるかもしれない。それに、想定していなかった検索語で表示されていたら、そのテーマをもう少し掘り下げた記事を書けるかもしれない。</p>
+<p><strong>🚀AI:</strong> そうですね。特に<code>Queries</code>と<code>Pages</code>を組み合わせると、記事と検索需要の関係を考えやすくなります。</p>
+<p><strong>🙄Maker:</strong> 海外向けの記事についても同じことができるのかな。</p>
+<p><strong>🚀AI:</strong> はい。<code>Countries</code>で米国や英国などを選び、<code>Pages</code>で英語版のURLを絞り込めば、どの国からどの記事が検索されているかを確認できます。</p>
+<p><strong>🙄Maker:</strong> それはいいね。英語版の記事を増やすにしても、実際にどのテーマが海外で見つけられているのかを見てから考えたい。</p>
+<p><strong>🚀AI:</strong> ただし、検索クエリにはプライバシー保護のために匿名化され、一覧に表示されないものもあります。さらに、Search Consoleの画面に表示されるクエリ一覧には行数などの制約もあり、すべての検索語が表示されるわけではありません。</p>
+<p><strong>🙄Maker:</strong> そうか。検索語の一覧に出てこないからといって、需要がないとは限らないわけだね。あくまで観察できる範囲のデータとして扱えばいい。</p>
+<h2 id="act5--二つのデータを組み合わせる">ACT.5 — 二つのデータを組み合わせる</h2>
+<p><strong>🚀AI:</strong> ここまでを整理すると、<strong>Cloudflare Web Analytics</strong>と<strong>Google Search Console</strong>は、異なる情報を提供しています。</p>
+<p><strong>🙄Maker:</strong> つまり、片方だけで全部を分析しようとしなくていいわけだね。</p>
+<p><strong>🚀AI:</strong> そうです。例えば、次のように役割を分けられます。</p>
+<table>
+	<thead>
+			<tr>
+					<th>知りたいこと</th>
+					<th>Cloudflare Web Analytics</th>
+					<th>Google Search Console</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td><strong>ページビュー</strong></td>
+					<td>✅</td>
+					<td>❌</td>
+			</tr>
+			<tr>
+					<td><strong>訪問・参照元</strong></td>
+					<td>✅</td>
+					<td>❌</td>
+			</tr>
+			<tr>
+					<td><strong>閲覧ページ</strong></td>
+					<td>✅</td>
+					<td>✅（検索結果からの流入）</td>
+			</tr>
+			<tr>
+					<td><strong>国別の傾向</strong></td>
+					<td>✅</td>
+					<td>✅（Google検索）</td>
+			</tr>
+			<tr>
+					<td><strong>端末・ブラウザ</strong></td>
+					<td>✅</td>
+					<td>🟡（端末区分）</td>
+			</tr>
+			<tr>
+					<td><strong>検索クエリ</strong></td>
+					<td>❌</td>
+					<td>✅</td>
+			</tr>
+			<tr>
+					<td><strong>検索結果の表示回数</strong></td>
+					<td>❌</td>
+					<td>✅</td>
+			</tr>
+			<tr>
+					<td><strong>CTR・平均掲載順位</strong></td>
+					<td>❌</td>
+					<td>✅</td>
+			</tr>
+			<tr>
+					<td><strong>ページの読み込み性能</strong></td>
+					<td>✅</td>
+					<td>❌</td>
+			</tr>
+	</tbody>
+</table>
+<p><strong>🙄Maker:</strong> なるほど。Cloudflareでは<strong>実際にサイトに到達した後の状況</strong>、Search Consoleでは<strong>Google検索で見つけられるまでの状況</strong>を見る。こうして分けると分かりやすいね。</p>
+<p><strong>🚀AI:</strong> はい。二つのデータを照らし合わせれば、例えば次のような発見が期待できます。</p>
+<ul>
+<li>検索表示回数は多いのに、サイトへのクリックが少ない記事。</li>
+<li>ある国で検索されているものの、サイト内で閲覧される記事が少ないテーマ。</li>
+<li>検索以外からも安定して訪問されている記事。</li>
+<li>検索需要が増えているのに、関連記事が不足している分野。</li>
+</ul>
+<p><strong>🙄Maker:</strong> ただ、数字を完全に突き合わせることはできないよね。Search Consoleのクリック数とCloudflareのページビューは、そもそも集計方法が違うから。</p>
+<p><strong>🚀AI:</strong> そのとおりです。検索結果のクリック数はサイト全体の訪問数ではありませんし、Cloudflareの <code>Visits</code> もGA4のセッション数やユニークユーザー数と同じ定義ではありません。両サービスの集計条件や計測漏れも異なります。絶対値を一致させるのではなく、異なる視点から傾向を把握するために使うのがよいでしょう。</p>
+<p>また、Cloudflareの現行ドキュメントでは、FreeプランのRUMは既定でEEA（欧州経済領域）・英国・スイスの訪問者データを除外すると説明されています。英国や欧州の閲覧状況も分析したい場合は、Cloudflare Web Analyticsの「Manage site」で現在の設定を確認する必要があります。除外設定のままなら、Cloudflare側の国別データにはこれらの地域のRUMデータが含まれません。一方、Search Consoleでは、これらの地域からGoogle検索で発生した表示やクリックを引き続き確認できます。ただし、こちらもサイト全体の訪問数ではありません。</p>
+<p><strong>🙄Maker:</strong> あ、それは確認しておかないといけないね。海外読者を増やしたいと言っているのに、Cloudflare側で英国や欧州のデータを除外したままだと、見たい情報が取れない。まず設定を確認しよう。</p>
+<p><strong>🚀AI:</strong> そうですね。プライバシー保護のための設定と、分析したい地域の範囲が合っているかを確認しておくことが大切です。</p>
+<p><strong>🙄Maker:</strong> うん。数字を一つにまとめることより、それぞれの数字が何を意味しているかを理解するほうが大切だね。</p>
+<h2 id="act6--ga4は今すぐ必要か">ACT.6 — GA4は今すぐ必要か</h2>
+<p><strong>🚀AI:</strong> ところで、<strong>Google Analytics 4</strong>を完全に候補から外す必要はあるでしょうか。GA4を使えば、サイト内の行動をさらに詳しく分析できます。</p>
+<p><strong>🙄Maker:</strong> いや、GA4を否定しているわけではないよ。便利なサービスだと思う。ただ、今の目的を考えると、<strong>Cloudflare Web Analytics</strong>と<strong>Search Console</strong>で、まずは必要な情報がかなり集まりそうなんだ。</p>
+<p><strong>🚀AI:</strong> では、GA4の導入は見送るという判断でしょうか。</p>
+<p><strong>🙄Maker:</strong> そうだね。今は導入しない。Cookie同意の仕組みやプライバシー対応を考えてまで、訪問者の行動を詳しく追跡する必要性を、まだ感じていないからね。</p>
+<p><strong>🚀AI:</strong> 将来、サイト内の回遊やコンバージョンなど、より詳細な分析が必要になれば、改めて検討できます。</p>
+<p><strong>🙄Maker:</strong> そう。必要になったときに考えればいい。最初から全部の機能を揃えようとしなくていいと思う。それに、GA4以外にも計測方法はあるだろうし、その時点でプライバシー面も含めて比較すればいい。</p>
+<p><strong>🚀AI:</strong> まずは、現在の二つのサービスで得られる情報を使い切るわけですね。</p>
+<p><strong>🙄Maker:</strong> そういうこと。今は身軽に始めたい。</p>
+<h2 id="act7--実際に導入する">ACT.7 — 実際に導入する</h2>
+<p><strong>🙄Maker:</strong> 方針は決まったので、実際に設定してみよう。まずはCloudflare Web Analytics。これはCloudflare側で自動セットアップできるので、既存のHugoサイトに大きな変更を加えずに始められる。</p>
+<p><strong>🚀AI:</strong> 有効化した後は、ページビューや参照元、国別の傾向などを確認できます。Botを除外した集計も見ておくとよいでしょう。</p>
+<p><strong>🙄Maker:</strong> よし。こちらは設定できた。次はSearch Consoleだね。</p>
+<p><strong>🚀AI:</strong> Search Consoleでは、ドメインプロパティとして <code>btklab.com</code> を登録する方法が適しています。ドメイン全体をまとめて管理できます。</p>
+<p><strong>🙄Maker:</strong> CloudflareでDNSを管理しているから、TXTレコードを追加すれば所有権を確認できるはずだね。</p>
+<p><strong>🚀AI:</strong> はい。Search Consoleで発行された <code>google-site-verification</code> の文字列をCloudflareのDNSに追加し、所有権を確認します。</p>
+<p><strong>🙄Maker:</strong> 認証は成功した。次はサイトマップだね。</p>
+<p><strong>🚀AI:</strong> Hugoのサイトマップを確認して、Search Consoleから送信しましょう。日本語版と英語版を含むサイトマップインデックスが生成されていれば、基本的にはルートのサイトマップを登録すれば十分です。</p>
+<p><strong>🙄Maker:</strong> <code>/sitemap.xml</code> を送信して、こちらも成功した。これで、両方の土台ができたね。</p>
+<p><strong>🚀AI:</strong> はい。あとはデータが蓄積されるのを待ち、定期的に傾向を確認していく段階です。</p>
+<p><strong>🙄Maker:</strong> すぐに細かな数字を追いかける必要はないと思う。まずは何が見えるようになるのか、しばらく眺めてみよう。</p>
+<h2 id="act8--数字を次の記事につなげる">ACT.8 — 数字を次の記事につなげる</h2>
+<p><strong>🚀AI:</strong> データが集まってきたら、どのように活用しますか。</p>
+<p><strong>🙄Maker:</strong> 単にアクセス数のランキングを眺めるだけでは、少しもったいないね。毎月、同じ視点で振り返る仕組みを作りたい。</p>
+<p><strong>🚀AI:</strong> 例えば、次の5項目を確認するのはどうでしょう。</p>
+<h3 id="btklabcom-monthly-review">btklab.com Monthly Review</h3>
+<table>
+	<thead>
+			<tr>
+					<th>項目</th>
+					<th>確認すること</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td><strong>1. 伸びた記事</strong></td>
+					<td>クリック数が増加した記事は何か。</td>
+			</tr>
+			<tr>
+					<td><strong>2. 意外な検索語</strong></td>
+					<td>想定していなかった検索需要はあるか。</td>
+			</tr>
+			<tr>
+					<td><strong>3. 未開拓テーマ</strong></td>
+					<td>表示回数が多いのに、関連記事が不足していないか。</td>
+			</tr>
+			<tr>
+					<td><strong>4. 海外読者</strong></td>
+					<td>米国・英国などで反応が出ている記事は何か。</td>
+			</tr>
+			<tr>
+					<td><strong>5. 次の記事</strong></td>
+					<td>データからどんな記事を作るべきか。</td>
+			</tr>
+	</tbody>
+</table>
+<p><strong>🙄Maker:</strong> いいね。特に、意外な検索語は面白そうだ。自分では当たり前だと思っていたことが、誰かにとっては知りたい情報だったりする。そういう発見があれば、記事を書く動機にもなる。</p>
+<p><strong>🚀AI:</strong> その発見を次の記事の企画につなげるわけですね。</p>
+<p><strong>🙄Maker:</strong> そう。ただ、毎月5つの項目を順番に確認するだけでは、数字を眺めて終わりになってしまうかもしれない。もう少し、レビューの流れを整理したい。</p>
+<p><strong>🚀AI:</strong> では、三つの段階に分けてみましょう。</p>
+<ol>
+<li><strong>Discovery</strong> — 読者は何を探してbtklabにたどり着いたか。</li>
+<li><strong>Learning</strong> — 自分が想定していなかった需要は何か。</li>
+<li><strong>Direction</strong> — その発見を次の記事やサイトの方向性にどう反映するか。</li>
+</ol>
+<p><strong>🙄Maker:</strong> なるほど。数字を見るだけでなく、そこから何を発見したのかを考えて、次の行動につなげるわけだ。例えば、ある記事の表示回数が増えていたとする。まず、どんな検索語で表示されたのかを見る。そこから、既存記事の説明が足りないのか、関連する新しいテーマがあるのかを考える。そのうえで、次の記事を書くのか、既存記事を直すのか、何もしないのかを決める。</p>
+<p><strong>🚀AI:</strong> そうすれば、検索数が多いという理由だけで記事を増やすことも避けられますね。</p>
+<p><strong>🙄Maker:</strong> うん。アクセス数を増やすために、自分が興味のない記事まで書くつもりはないからね。データは、自分が次に何を考えるかのヒントとして使いたい。</p>
+<p><strong>🚀AI:</strong> 最初の3か月は実験期間として、数字の増減に一喜一憂せず、傾向を観察するのもよさそうです。</p>
+<p><strong>🙄Maker:</strong> そうしよう。毎月同じフォーマットで記録しておけば、単月の数字だけでは見えない変化も分かるはずだ。</p>
+<h2 id="act9--まずは身軽に始める">ACT.9 — まずは身軽に始める</h2>
+<p><strong>🚀AI:</strong> 今回の仕組みで、Cookieを利用した訪問者追跡に頼らずに、サイトの閲覧状況や検索需要を把握するための土台ができましたね。</p>
+<p><strong>🙄Maker:</strong> そうだね。ただ、「Cookieを使わなければ、プライバシーに関する対応は何も必要ない」と考えるのは違うと思う。</p>
+<p><strong>🚀AI:</strong> そのとおりです。Cookieを使わなくても、IPアドレスなどの情報を扱う可能性や、サービス提供者へのデータ送信などは、別途確認する必要があります。Cloudflareが公表している計測仕様も、実際の設定と合わせて確認しておくのがよいでしょう。</p>
+<p><strong>🙄Maker:</strong> 今回は、必要以上に個人を追跡しないことを優先した。何でも計測すればよいわけではないからね。</p>
+<p><strong>🚀AI:</strong> これで、サイトの閲覧状況と検索需要を観察するための土台は整いましたね。次は、集めたデータをどう活用するかですね。</p>
+<p><strong>🙄Maker:</strong> そうだね。ただ、ダッシュボードを開いて、PVやクリック数の増減を眺めるだけでは、あまり意味がないと思うんだ。数字が増えた、減ったということだけで一喜一憂しても、次の記事を書くヒントにはなりにくい。</p>
+<p><strong>🚀AI:</strong> では、定期的にデータを振り返り、そこから発見したことを記録していくのはどうでしょう。</p>
+<p><strong>🙄Maker:</strong> うん。例えば、伸びた記事を確認したり、意外な検索語を見つけたり、まだ記事にしていないテーマを探したり。海外の読者がどんな記事に反応しているかも気になるね。ただ、数字を集計して一覧にするだけではなく、そこから何を考え、次に何をするかまでつなげたい。</p>
+<p><strong>🚀AI:</strong> 数字を見るだけでなく、発見を次の行動に結びつけるわけですね。</p>
+<p><strong>🙄Maker:</strong> そう。毎月一度、同じ視点で振り返ってみようか。読者が何を探していたのか。自分が何を発見したのか。そして、それを次の記事や既存記事の改善にどう生かすのか。</p>
+<p><strong>🚀AI:</strong> 月次レビューの仕組みですね。</p>
+<p><strong>🙄Maker:</strong> そうだね。「数字を見る → 発見する → 次の記事を決める」。まずはこの流れを習慣にしてみたい。</p>
+<p>具体的に何を確認し、どう記録していくかは、別の記事で考えてみよう。</p>
+<p><strong>🚀AI:</strong> 分析基盤を整えることと、その情報を活用すること。二つに分けて考えるわけですね。</p>
+<p><strong>🙄Maker:</strong> うん。まずはデータを観察できるようになった。次は、そこから何を読み取れるかを楽しんでみよう。</p>
+<h2 id="今回整えた分析基盤">今回整えた分析基盤</h2>
+<p>今回の取り組みで導入したのは、次の二つである。</p>
+<table>
+	<thead>
+			<tr>
+					<th>サービス</th>
+					<th>役割</th>
+					<th>主な情報</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td><strong>Cloudflare Web Analytics</strong></td>
+					<td>サイトの閲覧状況</td>
+					<td>ページビュー、Visits、参照元、国、端末、Bot除外</td>
+			</tr>
+			<tr>
+					<td><strong>Google Search Console</strong></td>
+					<td>検索パフォーマンス</td>
+					<td>クリック数、表示回数、CTR、検索語、掲載ページ、国</td>
+			</tr>
+	</tbody>
+</table>
+<p><strong>Cloudflare Web Analytics</strong>は、ブラウザのPerformance APIから得られるデータを使うJavaScriptビーコンで計測する。Cloudflareは、訪問者の個人データを収集・利用しないと説明している。ビーコンへの通常のHTTPリクエストでは送信元IPアドレスが届くが、Cloudflareの説明では最寄りのデータセンターで破棄され、コアデータベースやログには保存されない。</p>
+<p>ただし、CloudflareのFreeプランでは、RUMのデータ収集からEEA・英国・スイスの訪問者を除外する設定が既定になっている。海外、特に欧州の閲覧傾向も知りたい場合は、Cloudflare Web Analyticsの「Manage site」で現在の設定を確認する必要がある。</p>
+<p>また、Cloudflareの <code>Visits</code> は、外部サイトからのリンクや直接リンクをきっかけに発生したページビューを基準とする指標で、GA4のセッション数やユニークユーザー数と<strong>同じものではない</strong>。<code>Exclude Bots</code> を有効にしたデータも、すべての自動アクセスを完全に除外できるわけではない。</p>
+<p><strong>Google Search Console</strong>は、Google検索におけるサイトのパフォーマンスを確認するサービスであり、サイトにアクセス解析用のCookieや追跡タグを設置するものではない。ただし、検索結果上のクリックを計測するもので、サイト全体の訪問数や訪問後の行動を測るものではない。</p>
+<p>今回の目的に照らして、必要な情報を取得するための最小限の構成から始める。</p>
+<h2 id="monthly-review">Monthly Review</h2>
+<p>毎月のレビューでは、次の5項目を確認する。</p>
+<ol>
+<li><strong>伸びた記事</strong> — クリック数が増加した記事は何か。</li>
+<li><strong>意外な検索語</strong> — 想定していなかった検索需要はあるか。</li>
+<li><strong>未開拓テーマ</strong> — 表示回数が多いのに、関連記事が不足していないか。</li>
+<li><strong>海外読者</strong> — 米国・英国などで反応が出ている記事は何か。</li>
+<li><strong>次の記事</strong> — データからどんな記事を作るべきか。</li>
+</ol>
+<p>レビューは「数字を見る → 発見する → 次の記事を決める」の流れで進める。</p>
+<ul>
+<li><strong>Discovery</strong> — 読者は何を探してbtklabにたどり着いたか。</li>
+<li><strong>Learning</strong> — 自分が想定していなかった需要は何か。</li>
+<li><strong>Direction</strong> — その発見を次の記事やサイトの方向性にどう反映するか。</li>
+</ul>
+<p>最初の3か月は実験期間とし、毎月同じ形式で記録して傾向を観察する。</p>
+<h2 id="おわりに">おわりに</h2>
+<p>アクセス解析を導入すること自体が目的ではない。読者の関心を知り、その発見を次の記事につなげることが目的だ。</p>
+<p>今回は、Cookieを利用した訪問者追跡に頼らず、Cloudflare Web AnalyticsとGoogle Search Consoleを使って、そのための土台を整えた。</p>
+<p>すべての訪問者の行動を把握する必要はない。知りたいことに対して、必要な情報だけを集めればよい。</p>
+<p>まずは小さく始めて、データを見ながら考える。サイトの成長を観察すること自体も、ひとつの楽しみにしていきたい。</p>
+<p>なお、毎月のデータをどのように取り込み、集計・比較し、レビューに利用できる形に整えるかについては、別の記事で考えてみたい。</p>
+<h2 id="参考文献">参考文献</h2>
+<h3 id="プライバシーとcookie">プライバシーとCookie</h3>
+<ul>
+<li><a href="https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng/" target="_blank">Regulation (EU) 2016/679 — General Data Protection Regulation (GDPR)</a>
+ — EUにおける個人データの処理と保護に関する規則。</li>
+<li><a href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32002L0058" target="_blank">Directive 2002/58/EC — ePrivacy Directive</a>
+ — 電子通信分野におけるプライバシー保護。端末への情報の保存・アクセスについては第5条第3項を参照。</li>
+<li><a href="https://www.cnil.fr/fr/node/677" target="_blank">CNIL — Use analytics on your websites and applications</a>
+ — フランスのデータ保護監督機関によるアクセス解析とCookieの同意免除条件の説明。</li>
+</ul>
+<h3 id="cloudflare-web-analytics">Cloudflare Web Analytics</h3>
+<ul>
+<li><a href="https://developers.cloudflare.com/web-analytics/about/" target="_blank">Cloudflare Web Analytics — About</a>
+ — サービスの概要とプライバシーに関する説明。</li>
+<li><a href="https://developers.cloudflare.com/web-analytics/data-metrics/data-origin-and-collection/" target="_blank">Cloudflare Web Analytics — Data origin and collection</a>
+ — 計測データの取得方法とJavaScriptビーコンの仕組み。</li>
+<li><a href="https://developers.cloudflare.com/web-analytics/get-started/rum-beacon/" target="_blank">Cloudflare Web Analytics — RUM beacon</a>
+ — ブラウザ側のデータ収集、IPアドレスの処理、EEA・英国・スイスの除外設定。</li>
+<li><a href="https://developers.cloudflare.com/web-analytics/data-metrics/high-level-metrics/" target="_blank">Cloudflare Web Analytics — High-level metrics</a>
+ — Visits、Page views、Page load timeなどの指標。</li>
+<li><a href="https://developers.cloudflare.com/web-analytics/data-metrics/dimensions/" target="_blank">Cloudflare Web Analytics — Dimensions</a>
+ — 国、ページ、参照元、端末、ブラウザ、Bot除外などの分析軸。</li>
+<li><a href="https://developers.cloudflare.com/web-analytics/faq/" target="_blank">Cloudflare Web Analytics — FAQs</a>
+ — 自動セットアップ、計測の制約、広告ブロッカーによる影響など。</li>
+</ul>
+<h3 id="google-search-consoleとga4">Google Search ConsoleとGA4</h3>
+<ul>
+<li><a href="https://support.google.com/webmasters/answer/7576553" target="_blank">Google Search Console — Performance report</a>
+ — 検索結果におけるクリック数、表示回数、CTR、平均掲載順位などの説明。</li>
+<li><a href="https://support.google.com/webmasters/answer/17011259" target="_blank">Google Search Console — Dimensions and data groupings</a>
+ — 検索語、ページ、国、端末などの集計方法とデータの制約。</li>
+<li><a href="https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap" target="_blank">Google Search Central — Build and submit a sitemap</a>
+ — サイトマップの作成と送信方法。</li>
+<li><a href="https://support.google.com/analytics/answer/11397207" target="_blank">Google Analytics — Cookie usage on websites</a>
+ — GA4が使用するCookieの種類と目的。</li>
+</ul>
+
+		</div>
+		
+		<footer class="post__footer">
+			
+<div class="post__tags tags clearfix">
+	<svg class="tags__badge icon icon-tag" width="16" height="16" viewBox="0 0 32 32"><path d="M4 0h8s2 0 4 2l15 15s2 2 0 4L21 31s-2 2-4 0L2 16s-2-2-2-4V3s0-3 4-3m3 10a3 3 0 0 0 0-6 3 3 0 0 0 0 6"/></svg>
+	<ul class="tags__list">
+		<li class="tags__item">
+			<a class="tags__link btn" href="../../../ja/tags/verb/think/index.html" rel="tag">Verb / Think</a>
+		</li>
+		<li class="tags__item">
+			<a class="tags__link btn" href="../../../ja/tags/noun/environment/index.html" rel="tag">Noun / Environment</a>
+		</li>
+		<li class="tags__item">
+			<a class="tags__link btn" href="../../../ja/tags/type/web/index.html" rel="tag">Type / Web</a>
+		</li>
+	</ul>
+</div>
+		</footer>
+		
+
+		
+<nav class="pager flex">
+	<div class="pager__item pager__item--prev">
+		<a class="pager__link" href="../../../ja/environment/think_environment_a_square_display_for_reading_writing_and_thinking/index.html" rel="prev">
+			<span class="pager__subtitle">«&thinsp;前の投稿</span>
+			<p class="pager__title">「読む・書く・考える」ための正方形ディスプレイ</p>
+		</a>
+	</div>
+</nav>
+		
+	</article>
+</main>
+
+			</div>
+			
+				
+			
+		</div>
+		<footer class="footer">
+    <div class="container footer__container flex">
+        
+        <div class="footer__copyright">
+            &copy; 2026 BtkLab&#39;s Toolbox.
+            [<a href="../../../ja/about/">
+                ライセンス
+            </a>].
+            <span class="footer__copyright-credits">このサイトは <a href="https://gohugo.io/" rel="nofollow noopener" target="_blank">Hugo</a> と <a href="https://github.com/Vimux/Mainroad/" rel="nofollow noopener" target="_blank">Mainroad</a> テーマ、それから、 <a href="https://posit.co/downloads/" rel="nofollow noopener" target="_blank">RStudio IDE</a> と <a href="https://pkgs.rstudio.com/blogdown/" rel="nofollow noopener" target="_blank">blogdown</a> パッケージ を用いて生成されています。</span>
+        </div>
+    </div>
+    <script src="https://btklab.github.io/lightbox2/js/lightbox-plus-jquery.min.js"></script>
+</footer>
+	</div>
+<script async defer src="../../../js/menu.js"></script>
+<a class="floating-top" href="#top" aria-label="ページトップへ戻る" title="ページトップへ戻る">
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+    <path d="M12 19V5M5 12l7-7 7 7" />
+  </svg>
+</a>
+<div class="bmc-float" aria-label="Buy Me a Coffee">
+  
+  <a
+    class="bmc-float__btn"
+    href="https://buymeacoffee.com/btklab"
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Buy me a coffee"
+  >
+    <svg class="bmc-float__icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" >
+      <path d="M18 8h1a4 4 0 0 1 0 8h-1"></path>
+      <path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"></path>
+      <line x1="6" y1="1" x2="6" y2="4"></line>
+      <line x1="10" y1="1" x2="10" y2="4"></line>
+      <line x1="14" y1="1" x2="14" y2="4"></line>
+    </svg>
+    <span class="bmc-float__label">Buy me a coffee</span>
+  </a>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Type/PackageManager on BtkLab&#39;s Toolbox</title>
+		<link>https://btklab.github.io/ja/tags/type/packagemanager/</link>
+		<description>Recent content in Type/PackageManager on BtkLab&#39;s Toolbox</description>
+		<generator>Hugo</generator>
+		<language>ja-jp</language>
+		
+		
+		
+		
+			<lastBuildDate>Sun, 20 Dec 2026 00:00:00 +0000</lastBuildDate>
+		
+			<atom:link href="https://btklab.github.io/ja/tags/type/packagemanager/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Install WinGet</title>
+				<link>https://btklab.github.io/ja/getting-started/install-software-winget/</link>
+				<pubDate>Sun, 02 Feb 2025 00:00:00 +0000</pubDate>
+				<guid>https://btklab.github.io/ja/getting-started/install-software-winget/</guid>
+				<description>&lt;h2 id=&#34;はじめに&#34;&gt;はじめに&lt;/h2&gt;&#xA;&lt;p&gt;ここでは、Windowsに&lt;strong&gt;WinGet&lt;/strong&gt;をインストールする手順を示す。&lt;strong&gt;WinGet&lt;/strong&gt;は、Windows OS上で動作する、コマンドライン操作型のパッケージ管理ツール。パッケージ管理ツールのおもな仕事はソフトウェアのインストール・アンインストール・リストアップ・アップデート。&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

@@ -10,36 +10,22 @@
 		
 		
 		
-			<lastBuildDate>Sun, 27 Dec 2026 00:00:00 +0000</lastBuildDate>
+			<lastBuildDate>Thu, 31 Dec 2026 00:00:00 +0000</lastBuildDate>
 		
 			<atom:link href="https://btklab.github.io/en/tags/noun/environment/index.xml" rel="self" type="application/rss+xml" />
 			<item>
-				<title>Think-Environment &#34;Understanding Your Readers Without Cookie-Based Tracking&#34;</title>
-				<link>https://btklab.github.io/en/solve-the-problem/think-environment_cookie-free_reader_insights_foundation/</link>
+				<title>Understanding Your Readers Without Cookie-Based Tracking</title>
+				<link>https://btklab.github.io/en/environment/think-environment_cookie-free_reader_insights_foundation/</link>
 				<pubDate>Sun, 27 Dec 2026 00:00:00 +0000</pubDate>
-				<guid>https://btklab.github.io/en/solve-the-problem/think-environment_cookie-free_reader_insights_foundation/</guid>
+				<guid>https://btklab.github.io/en/environment/think-environment_cookie-free_reader_insights_foundation/</guid>
 				<description>&lt;p&gt;When you run a website, it&amp;rsquo;s natural to wonder which articles people are reading. Where do they come from? Which countries are they in? What search terms lead them to your pages? Knowing a little more about these things could help you decide what to write next.&lt;/p&gt;&#xA;&lt;p&gt;At the same time, many websites show a pop-up asking visitors to accept cookies as soon as they arrive. If you want to reach readers outside your own country, you also need to think about privacy rules such as the GDPR.&lt;/p&gt;</description>
 			</item>
 			<item>
-				<title>Think-Environment &#34;A Square-ish Display for Reading, Writing, and Thinking&#34;</title>
-				<link>https://btklab.github.io/en/solve-the-problem/think_environment_a_square_display_for_reading_writing_and_thinking/</link>
+				<title>A Square-ish Display for Reading, Writing, and Thinking</title>
+				<link>https://btklab.github.io/en/environment/think_environment_a_square_display_for_reading_writing_and_thinking/</link>
 				<pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
-				<guid>https://btklab.github.io/en/solve-the-problem/think_environment_a_square_display_for_reading_writing_and_thinking/</guid>
+				<guid>https://btklab.github.io/en/environment/think_environment_a_square_display_for_reading_writing_and_thinking/</guid>
 				<description>&lt;p&gt;Widescreen monitors are the default today. Even so, let’s put into words why I still love working on a near-square display (&lt;strong&gt;the Dell Pro P 19 Monitor - P1917S&lt;/strong&gt;) from the standpoint of comfort, focus, and posture.&lt;/p&gt;&#xA;&lt;h2 id=&#34;about-this-article&#34;&gt;About This Article&lt;/h2&gt;&#xA;&lt;p&gt;When choosing a PC monitor, most of us assume “wider is better.” Wide screens are undeniably convenient for placing two windows side by side, watching videos in full size, or seeing many columns in a spreadsheet at once.&lt;/p&gt;</description>
-			</item>
-			<item>
-				<title>Think-Environment &#34;Project Directory Structure&#34;</title>
-				<link>https://btklab.github.io/en/solve-the-problem/think-environment_project_directory_structure/</link>
-				<pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
-				<guid>https://btklab.github.io/en/solve-the-problem/think-environment_project_directory_structure/</guid>
-				<description>&lt;p&gt;How can we leave project information in a form that the next person can understand? Let’s use directory structure as a starting point for thinking about how information is collected, classified, searched, and reused.&lt;/p&gt;&#xA;&lt;h2 id=&#34;about-this-article&#34;&gt;About This Article&lt;/h2&gt;&#xA;&lt;p&gt;Creating a directory for each project or case is still a common way to manage work. But creating a project directory and organizing the files that accumulate inside it are two different problems.&lt;/p&gt;</description>
-			</item>
-			<item>
-				<title>Think-Environment &#34;Working Directory Structure&#34;</title>
-				<link>https://btklab.github.io/en/solve-the-problem/think-environment_working_directory_structure/</link>
-				<pubDate>Fri, 07 Mar 2025 00:00:00 +0000</pubDate>
-				<guid>https://btklab.github.io/en/solve-the-problem/think-environment_working_directory_structure/</guid>
-				<description>&lt;h2 id=&#34;introduction&#34;&gt;Introduction&lt;/h2&gt;&#xA;&lt;p&gt;When working with a shell, it is important to first create a safe and efficient workspace. One might initially think of using the user&amp;rsquo;s home directory as a workspace, but this is not very safe. This is because the home directory already contains many directories and files managed by the system. There is a risk of &lt;strong&gt;accidentally deleting these files&lt;/strong&gt; due to command operation mistakes. Here, we create a working directory under the home directory and perform shell operations in that environment. The benefits of this structure are as follows:&lt;/p&gt;</description>
 			</item>
 	</channel>
 </rss>
