@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Random Thoughts on BtkLab&#39;s Toolbox</title>
+		<link>http://localhost:1313/en/categories/random-thoughts/</link>
+		<description>Recent content in Random Thoughts on BtkLab&#39;s Toolbox</description>
+		<generator>Hugo</generator>
+		<language>en-us</language>
+		
+		
+		
+		
+			<lastBuildDate>Thu, 31 Dec 2026 00:00:00 +0000</lastBuildDate>
+		
+			<atom:link href="http://localhost:1313/en/categories/random-thoughts/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>2026-12-31 Notes for Living</title>
+				<link>http://localhost:1313/en/random-thoughts/2026-12-31-notes-for-living/</link>
+				<pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
+				<guid>http://localhost:1313/en/random-thoughts/2026-12-31-notes-for-living/</guid>
+				<description>&lt;h2 id=&#34;choose-for-yourself&#34;&gt;Choose for Yourself&lt;/h2&gt;&#xA;&lt;!-- TODO: Add a quotation from the book that inspired this thought. --&gt;&#xD;&#xA;&lt;!-- Source: Author, Book Title, Publisher, Year, p. xx --&gt;&#xD;&#xA;&lt;p&gt;Waiting around won&amp;rsquo;t change things. Letting someone else choose for you doesn&amp;rsquo;t mean you&amp;rsquo;ll be happy with the choice.&lt;/p&gt;&#xA;&lt;p&gt;Think for yourself and make your own choices. If things don&amp;rsquo;t turn out as expected, you can always reconsider and choose again.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>
