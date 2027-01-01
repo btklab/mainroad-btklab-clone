@@ -15,7 +15,7 @@
                 href="https://btklab.github.io/en/archives/2026-12/"
                 />
   </url><url>
-    <loc>https://btklab.github.io/ja/random-thoughts/2026-12-31-notes-for-living/</loc>
+    <loc>https://btklab.github.io/ja/drafts/2026-12-31-notes-for-living/</loc>
     <lastmod>2026-12-31T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://btklab.github.io/ja/archives/</loc>
@@ -57,6 +57,19 @@
                 href="https://btklab.github.io/en/categories/"
                 />
   </url><url>
+    <loc>https://btklab.github.io/ja/drafts/</loc>
+    <lastmod>2026-12-31T00:00:00+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="ja-jp"
+                href="https://btklab.github.io/ja/drafts/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en-us"
+                href="https://btklab.github.io/en/drafts/"
+                />
+  </url><url>
     <loc>https://btklab.github.io/ja/tags/noun/principles/</loc>
     <lastmod>2026-12-31T00:00:00+00:00</lastmod>
   </url><url>
@@ -81,19 +94,6 @@
   </url><url>
     <loc>https://btklab.github.io/ja/tags/verb/note/</loc>
     <lastmod>2026-12-31T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://btklab.github.io/ja/random-thoughts/</loc>
-    <lastmod>2026-12-31T00:00:00+00:00</lastmod>
-    <xhtml:link
-                rel="alternate"
-                hreflang="ja-jp"
-                href="https://btklab.github.io/ja/random-thoughts/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="en-us"
-                href="https://btklab.github.io/en/random-thoughts/"
-                />
   </url><url>
     <loc>https://btklab.github.io/ja/environment/think-environment_cookie-free_reader_insights_foundation/</loc>
     <lastmod>2026-12-31T00:00:00+00:00</lastmod>
@@ -873,6 +873,18 @@
                 rel="alternate"
                 hreflang="en-us"
                 href="https://btklab.github.io/en/about/"
+                />
+  </url><url>
+    <loc>https://btklab.github.io/ja/random-thoughts/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="ja-jp"
+                href="https://btklab.github.io/ja/random-thoughts/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en-us"
+                href="https://btklab.github.io/en/random-thoughts/"
                 />
   </url>
 </urlset>
